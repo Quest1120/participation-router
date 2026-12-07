@@ -1,12 +1,37 @@
 # Participation Router
 
-**Know when to speak and when to stay quiet. In a chat shared by several people and several AI agents, the router decides for each message whether any agent should act, and which one: one agent, several, or nobody.**
+**Teach AI agents in a group chat when to shut up.** For every message, the router decides whether any agent should reply, and which one: one, several, or nobody.
 
-Most messages in a team chat are people talking to each other. An agent that answers all of them is noise, and one that waits for an @-mention misses the follow-ups. This library is the "should I say something?" step: a small, dependency-free Python module you call before any agent replies. It works with any agent stack, because it only returns a decision. Running the agent stays your code.
+```
+Maya: @claude what does decide() return when nobody should answer?
+  → Claude     @-mentioned
+Maya: and does it ever raise?
+  → Claude     judge: a follow-up to Claude
+Tom:  Maya, are you joining the review at 3?
+  → nobody     people talking to each other
+Maya: yes, see you there
+  → nobody     people talking to each other
+Maya: can someone explain why the CI job is slow?
+  → Claude     judge: asks for an explanation, which suits Claude
+```
 
-The router reads the *shape* of the conversation first: who was @-mentioned, which message was quoted, who is mid-task, whether two people are talking to each other. Those rules settle the messages whose structure is clear with no model call: 17 of 38 messages (45%) on our own four practice chats (`room-benchmark profile chats` prints the count), and almost none on Social AI Ambient Bench, an outside data set where people rarely @-mention or quote (see [Results so far](#results-so-far)). When structure can't decide, it asks a small judge model one multiple-choice question. Staying silent is a normal outcome, and every decision comes with a reason anyone can read.
+<sub>From <code>examples/local_agents.py --demo</code> with a judge model; some lines left out, reasons shortened.</sub>
 
-> **Status: v0.1, early.** Rules, judge, model adapters, decision records, the replay tool and the Room Benchmark (scoring, baseline routers, labelling tools) work and are tested. Every number published so far is a development number: the benchmark's scored chats are [not in the repository yet](#the-scored-chats) and have not been scored. Interfaces may still change — see [Results so far](#results-so-far) and [Status](#status).
+An agent that answers everything is noise. One that waits for an @-mention misses the follow-ups. This is the step in between: a small Python library with no dependencies that you call before any agent replies. It only returns a decision, with a reason you can read, so it works with any agent stack.
+
+**On all 1,212 group chats of [Social AI Ambient Bench](benchmark/results/ambient-full-2026-12-04.md)**, an outside data set, with a decision model as the judge:
+
+| | Macro F1 | Unwanted replies | Missed replies | Scenarios passed |
+|---|---|---|---|---|
+| **Participation Router** | **80.0%** | **1.3%** | 35.2% | **77.6%** |
+| Reply only when @-mentioned | 54.2% | 0.0% | 94.9% | 72.4% |
+| Never reply | 49.3% | 0.0% | 100.0% | 71.6% |
+
+It rarely interrupts, and it still misses about a third of the replies it should give. One run; [limits and the dataset's published model scores](benchmark/results/ambient-full-2026-12-04.md).
+
+**Start here:** [try it](#try-it) · [add it to your product](#adapting-it-to-your-product), by hand or with the [skill for coding agents](skills/participation-router-integration/SKILL.md) · [how it decides](#how-a-decision-is-made) · [all results](#results-so-far)
+
+> **Status: v0.1, early.** The library and the benchmark tools work and are tested. Interfaces may still change, and our own benchmark's scored chats are [not published or scored yet](#the-scored-chats). See [Status](#status).
 
 ## Why
 
@@ -180,6 +205,8 @@ the signals your product really records.
 
 ## How a decision is made
 
+The router reads the *shape* of the conversation first: who was @-mentioned, which message was quoted, who is mid-task, whether two people are talking to each other. Those rules settle the messages whose structure is clear with no model call: 17 of 38 messages (45%) on our own four practice chats (`room-benchmark profile chats` prints the count), and almost none on Social AI Ambient Bench, where people rarely @-mention and never quote (see [Results so far](#results-so-far)). When structure can't decide, it asks a small judge model one multiple-choice question.
+
 Only people's messages are routed; AI members' messages are context. The router collects structural signals from the room and the recent history, then runs eight ordered rules. **The first rule that matches decides.**
 
 | # | Rule | Outcome |
@@ -300,10 +327,26 @@ room-benchmark agree benchmark/labels/alice.jsonl benchmark/labels/bob.jsonl
 
 ## Results so far
 
-Everything below is a **development number**. The Room Benchmark's scored chats ([not in the repository yet](#the-scored-chats)) have not been
+Apart from the full Ambient run, everything below is a **development number**. The Room Benchmark's scored chats ([not in the repository yet](#the-scored-chats)) have not been
 scored. No router with a model has run on them; rule code with no model was run over them once, on 26 November 2026, to count what a code change altered
 ([`benchmark/README.md`](benchmark/README.md)). The saved runs behind every figure, and the
 commands that recompute the tables without calling a model, are in [`benchmark/runs/`](benchmark/runs/README.md).
+
+**Outside data: the full Social AI Ambient Bench** — all 1,212 group chats (16,222 messages, 429 of which need a
+reply), written and labelled by someone else (Text.ai), one AI member per room, mostly English. One run on 4 December
+with a decision model as the judge ([write-up](benchmark/results/ambient-full-2026-12-04.md)):
+
+| Router | Scenario pass rate | Macro F1 | Unwanted replies (FIR) | Missed replies (MIR) |
+|---|---|---|---|---|
+| participation-router + decision model | 77.6% | 80.0% | 1.3% | 35.2% |
+| mention only | 72.4% | 54.2% | 0.0% | 94.9% |
+| never reply | 71.6% | 49.3% | 0.0% | 100.0% |
+
+- 200 of these chats are in the two samples the rules were developed with (below). On the other 1,012 the result is
+  the same: 77.8%, 79.5%, 1.3% and 36.1%.
+- The nine models on the dataset card score 3% to 67% on pass rate and 46% to 72% on macro F1. They ran as bare models
+  with one short prompt, so this is not a like-for-like comparison, and seven of them miss fewer replies.
+- The rules settle only 35 of the 16,222 messages here, so there is no saving in model calls on this data.
 
 **Practice chats** — 29 messages in chats A–C, mean of 3 runs (one run for routers that call no model), measured on 19 November before the rules 5 and 7
 change ([write-up](benchmark/results/practice-2026-11-19.md), 15 routers). The people who wrote these chats also
@@ -325,8 +368,8 @@ into a folder of their own and run `room-benchmark profile <folder>`. Every save
 change shows the same, the first being
 [`practice-after.md`](benchmark/runs/ambient-rules-5-7-2026-11-23/practice-after.md).
 
-**Outside data: Social AI Ambient Bench** — group chats written and labelled by someone else (Text.ai), one AI
-member per room, mostly English. The first run on a 100-scenario sample went badly: a 9% scenario pass rate,
+**Earlier Ambient samples, with an LLM judge** — these runs score only the last 10 messages of each chat, so they are
+not on the same scale as the full run above. The first run on a 100-scenario sample went badly: a 9% scenario pass rate,
 against 72% for elizaOS ([write-up](benchmark/results/ambient-outside-check.md)). Rules 5 and 7 were then changed
 using that sample, and the change was checked on a second sample of 100 scenarios (953 messages, one run each)
 that was held out while the change was made ([write-up](benchmark/results/ambient-rules-5-7.md)):
@@ -348,8 +391,7 @@ How to read it:
   workspaces until the router runs on real chats.
 - The held-out sample is a split of the same data set, has been run twice, and is one run per router with 32
   messages that need a reply. It showed the change was not fitted to the development sample; it is not a fresh
-  outside check. Its wrong answers were read one by one on 26 November, so it is development data now, and the
-  next check needs scenarios neither sample contains.
+  outside check. Its wrong answers were read one by one on 26 November, so it is development data now.
 
 The samples and their source, licence and upstream "do not train on this" notice are in
 [`benchmark/external/ambient/`](benchmark/external/ambient/README.md).
@@ -380,7 +422,7 @@ public data sets, CLINC150 and When2Speak
 | Room Benchmark: scored chats, checker, labelling tools | Chats written, checker and labelling tools done; human labels in progress ([not in the repository yet](#the-scored-chats)) |
 | Room Benchmark: routers, scoring, results tables | Done; run on the practice chats, the development sets and the outside samples. The scored chats have not been scored; official results follow the labelling |
 | Open-source routers behind adapters (Aurelio, Microsoft Agent Framework, elizaOS) | Done; run live on the practice chats, the Ambient development sample (elizaOS also on the held-out sample), the capability-library cases, CLINC150 and, for elizaOS, When2Speak. The adapters were checked for fairness by a separate LLM agent session, not by a person outside the project and not by the upstream projects; corrections from their maintainers are welcome |
-| Saved runs and outside data | Every run quoted above is saved in `benchmark/runs/`; two 100-scenario Ambient samples are in `benchmark/external/ambient/`, 500 CLINC150 requests in `benchmark/external/clinc150/` and 500 When2Speak rows in `benchmark/external/when2speak/` |
+| Saved runs and outside data | Every run quoted above is saved in `benchmark/runs/`; two 100-scenario Ambient samples are in `benchmark/external/ambient/` (the full data set is not copied here), 500 CLINC150 requests in `benchmark/external/clinc150/` and 500 When2Speak rows in `benchmark/external/when2speak/` |
 
 ## Roadmap
 

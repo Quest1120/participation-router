@@ -1,0 +1,128 @@
+{
+ "all": {
+  "participation-router + decision model": {
+   "scenario_pass_rate": 0.7764,
+   "scenarios_passed": 941,
+   "scenarios": 1212,
+   "macro_f1": 0.7995,
+   "fir": 0.0129,
+   "mir": 0.352,
+   "turn_accuracy": 0.9781,
+   "tp": 278,
+   "tn": 15589,
+   "fp": 204,
+   "fn": 151
+  },
+  "mention only": {
+   "scenario_pass_rate": 0.7244,
+   "scenarios_passed": 878,
+   "scenarios": 1212,
+   "macro_f1": 0.5424,
+   "fir": 0.0,
+   "mir": 0.9487,
+   "turn_accuracy": 0.9749,
+   "tp": 22,
+   "tn": 15793,
+   "fp": 0,
+   "fn": 407
+  },
+  "never reply": {
+   "scenario_pass_rate": 0.7162,
+   "scenarios_passed": 868,
+   "scenarios": 1212,
+   "macro_f1": 0.4933,
+   "fir": 0.0,
+   "mir": 1.0,
+   "turn_accuracy": 0.9736,
+   "tp": 0,
+   "tn": 15793,
+   "fp": 0,
+   "fn": 429
+  },
+  "always reply": {
+   "scenario_pass_rate": 0.0,
+   "scenarios_passed": 0,
+   "scenarios": 1212,
+   "macro_f1": 0.0258,
+   "fir": 1.0,
+   "mir": 0.0,
+   "turn_accuracy": 0.0264,
+   "tp": 429,
+   "tn": 0,
+   "fp": 15793,
+   "fn": 0
+  }
+ },
+ "not_in_samples": {
+  "participation-router + decision model": {
+   "scenario_pass_rate": 0.7777,
+   "scenarios_passed": 787,
+   "scenarios": 1012,
+   "macro_f1": 0.7954,
+   "fir": 0.0131,
+   "mir": 0.3606,
+   "turn_accuracy": 0.9778,
+   "tp": 227,
+   "tn": 12992,
+   "fp": 172,
+   "fn": 128
+  },
+  "mention only": {
+   "scenario_pass_rate": 0.7292,
+   "scenarios_passed": 738,
+   "scenarios": 1012,
+   "macro_f1": 0.5445,
+   "fir": 0.0,
+   "mir": 0.9465,
+   "turn_accuracy": 0.9751,
+   "tp": 19,
+   "tn": 13164,
+   "fp": 0,
+   "fn": 336
+  },
+  "never reply": {
+   "scenario_pass_rate": 0.7204,
+   "scenarios_passed": 729,
+   "scenarios": 1012,
+   "macro_f1": 0.4933,
+   "fir": 0.0,
+   "mir": 1.0,
+   "turn_accuracy": 0.9737,
+   "tp": 0,
+   "tn": 13164,
+   "fp": 0,
+   "fn": 355
+  },
+  "always reply": {
+   "scenario_pass_rate": 0.0,
+   "scenarios_passed": 0,
+   "scenarios": 1012,
+   "macro_f1": 0.0256,
+   "fir": 1.0,
+   "mir": 0.0,
+   "turn_accuracy": 0.0263,
+   "tp": 355,
+   "tn": 0,
+   "fp": 13164,
+   "fn": 0
+  }
+ },
+ "scenarios_with_a_respond_turn": {
+  "scenarios": 344,
+  "passed": 136
+ },
+ "scenarios_all_silent": {
+  "scenarios": 868,
+  "passed": 805
+ },
+ "run": {
+  "turns": 16222,
+  "judged": 16187,
+  "settled_by_rules": 35,
+  "failed_calls": {
+   "timeout": 1
+  },
+  "decision_ms_median": 388,
+  "decision_ms_p95": 458
+ }
+}

@@ -312,7 +312,8 @@ choice and `signals["decision"]["also"] == responders[1:]`. A host that answers 
 
 ### Accuracy on the development sets
 
-One decision model has been run as the judge, on the four development sets (the practice chats, the
+One decision model has been run as the judge. Its run on an outside data set is in
+[`ambient-full-2026-12-04.md`](../benchmark/results/ambient-full-2026-12-04.md). This section covers the four development sets (the practice chats, the
 capability-library cases, the one-person chats and the names-and-quotes cases): 348 labelled messages, of which
 the rules settle 81 and hand 267 to the judge. The saved runs are in
 [`benchmark/runs/decision-judge-2026-12-01/`](../benchmark/runs/decision-judge-2026-12-01/); `rescore.py` there
