@@ -40,6 +40,7 @@ What that means for a reader:
 | [`review-fixes-2026-11-26/`](review-fixes-2026-11-26/) | 26 Nov | Capability-library cases, one-person chats, practice chats and When2Speak, after the fixes from two code reviews | `d0d2733` | [`review-fixes-2026-11-26.md`](../results/review-fixes-2026-11-26.md) |
 | [`names-and-quotes-2026-11-26/`](names-and-quotes-2026-11-26/) | 26 Nov | Names-and-quotes cases (117 messages), before and after rule 3 stopped answering a quote that is handed to someone else | `9a4c04e` (before) and `e8b6336` (after); the two alternatives it also holds ran on code that was not committed | [`names-and-quotes-2026-11-26.md`](../results/names-and-quotes-2026-11-26.md) |
 | [`decision-judge-2026-12-01/`](decision-judge-2026-12-01/) | 1 Dec | Capability-library cases, practice chats, one-person chats and names-and-quotes cases (348 messages), with a decision model as the judge. This is not the shared judge model of the other rows, so it is not compared with them | `d1a8719` | [`docs/JUDGE.md`](../../docs/JUDGE.md#accuracy-on-the-development-sets) |
+| [`ambient-full-2026-12-04/`](ambient-full-2026-12-04/) | 4 Dec | The full Social AI Ambient Bench, 16,222 messages, with the same decision model as the judge | `7e579f1` | [`ambient-full-2026-12-04.md`](../results/ambient-full-2026-12-04.md) |
 
 The Ambient samples themselves are in [`../external/ambient/`](../external/ambient/), with the dataset's licence
 and its "do not include in training corpora" notice in
@@ -61,6 +62,14 @@ router's decision per scenario and turn id and none of the dataset's message tex
 | Aurelio Semantic Router | 34–45% | 110 |
 
 These chats were written by the same people who wrote the rules, so the figures say little about other data.
+
+**Ambient, full data set** (1,212 scenarios, 16,222 messages, one run; from `ambient-full-2026-12-04/rescore.py`):
+
+| Router | Scenario pass rate | Macro F1 | Unwanted replies (FIR) | Missed replies (MIR) |
+|---|---|---|---|---|
+| participation-router + decision model | 77.6% | 80.0% | 1.3% | 35.2% |
+| mention only | 72.4% | 54.2% | 0.0% | 94.9% |
+| never reply | 71.6% | 49.3% | 0.0% | 100.0% |
 
 **Ambient, held-out sample** (100 scenarios, 953 messages, one run each):
 
@@ -113,9 +122,9 @@ Each `.json` has a `.md` next to it: the table `room-benchmark run` printed for 
 
 ## Recompute the tables
 
-The folders from 26 November carry their own scripts, and the command is at the top of each script:
-`side-checks-2026-11-26/recount.py` and `solo-room-2026-11-26/rescore.py` (the two `routing_changes.py` scripts
-are the exception: see [Code versions](#code-versions)). For the earlier folders:
+These folders carry their own scripts, and the command is at the top of each script:
+`side-checks-2026-11-26/recount.py`, `solo-room-2026-11-26/rescore.py` and `ambient-full-2026-12-04/rescore.py` (the
+two `routing_changes.py` scripts are the exception: see [Code versions](#code-versions)). For the earlier folders:
 
 From the repository root, with the package installed (`pip install -e .`):
 
@@ -154,6 +163,14 @@ room-benchmark run --chats benchmark/solo-room/chats --labels benchmark/solo-roo
     --judge decision:perplexity/pplx-decider-v1.2-20261016 \
     --decision-provider '{"zdr": true, "allow_fallbacks": false, "only": ["perplexity"]}' --save solo.json
 ```
+
+### `ambient-full-2026-12-04/`
+
+| File | What it is |
+|---|---|
+| `router.json` | The router with a decision model as the judge, one run on all 1,212 scenarios (eight parallel parts, merged). Each judged message carries every option's probability and the member's yes probability; no message text |
+| `baselines.json` | "mention only" and "always default" on the same messages |
+| `rescore.py`, `rescore.json` | The dataset's metrics for all scenarios and for the 1,012 outside our two samples, recomputed without a model call or the dataset |
 
 ## Not here
 

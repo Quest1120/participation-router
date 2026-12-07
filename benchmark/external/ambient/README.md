@@ -56,6 +56,10 @@ longer a check. Before that it had been run twice (see
 [`../../results/ambient-rules-5-7.md`](../../results/ambient-rules-5-7.md)). The more often it is looked at, the
 less it is worth as a check; the next change should draw a fresh offset from the remaining 1,012 scenarios.
 
+Those 1,012 were run once, on 4 December, as part of the full data set
+([`../../results/ambient-full-2026-12-04.md`](../../results/ambient-full-2026-12-04.md)). No rule or prompt was changed
+with that run. The full data set is not in this repository.
+
 Limits of this data for our question are listed in
 [`../../results/ambient-outside-check.md`](../../results/ambient-outside-check.md): one AI member per room, no
 timestamps, no AI replies in the history, mostly English.

@@ -15,6 +15,9 @@ Everything in the repository so far (development from 2026-11-17).
 
 ### Added
 
+- Results on the full Social AI Ambient Bench (1,212 scenarios) with a decision model as the judge: the write-up
+  `benchmark/results/ambient-full-2026-12-04.md` and the saved run in `benchmark/runs/ambient-full-2026-12-04/`. The
+  README opens with an example and these numbers.
 - `room-benchmark run --decision-key-env VAR`: the environment variable that holds the key for
   `--judge decision:<model>@<base_url>`, so a decision model can be measured on a server other than OpenRouter that
   needs a key. The key goes only to that base URL: `decision:<model>` without one keeps reading
