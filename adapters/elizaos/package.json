@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Room Benchmark bridge to elizaOS shouldRespond. Install with: npm ci --ignore-scripts",
   "dependencies": {
-    "@anthropic-ai/sdk": "1.13.0",
+    "@anthropic-ai/sdk": "1.17.0",
     "@elizaos/core": "1.7.2",
     "@elizaos/plugin-bootstrap": "1.7.2"
   }
