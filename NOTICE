@@ -1,0 +1,15 @@
+participation-router
+Copyright 2026 The participation-router authors
+
+Licensed under the Apache License, Version 2.0. The licence text is in the LICENSE file.
+
+Third-party data
+
+The source repository holds samples of three datasets under benchmark/external/. They are not part of the
+installed package, and each keeps its own licence. The README in each folder gives the source, the revision
+and what was changed.
+
+- benchmark/external/ambient/: Social AI Ambient Bench by Text.ai, licensed under Apache-2.0
+  (benchmark/external/ambient/LICENSE).
+- benchmark/external/clinc150/: CLINC150 (Larson et al., 2019), licensed under CC BY 3.0.
+- benchmark/external/when2speak/: When2Speak by Duke Trust Lab, licensed under CC BY 4.0.

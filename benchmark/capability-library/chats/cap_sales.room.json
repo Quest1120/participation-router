@@ -1,0 +1,31 @@
+{
+ "people": [
+  "Ana",
+  "Ben",
+  "Chloe",
+  "Dev"
+ ],
+ "ai_members": [
+  {
+   "name": "Captain",
+   "handle": "captain",
+   "description": "the team's general assistant",
+   "default": true
+  },
+  {
+   "name": "Analyst",
+   "handle": "analyst",
+   "description": "works with spreadsheets, numbers and charts"
+  },
+  {
+   "name": "Writer",
+   "handle": "writer",
+   "description": "writes summaries, emails and documents"
+  },
+  {
+   "name": "Reviewer",
+   "handle": "reviewer",
+   "description": "checks other members' work"
+  }
+ ]
+}

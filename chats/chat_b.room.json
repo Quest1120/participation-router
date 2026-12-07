@@ -1,0 +1,2 @@
+{"people": ["Maya", "Tom", "Priya"],
+ "ai_members": [{"name": "Assistant", "handle": "assistant", "description": "the workspace's default assistant", "default": true}]}

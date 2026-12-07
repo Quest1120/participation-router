@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_5", "text": "And make sure to update your antivirus too Sometimes the newer versions have better capabilities for handling newer viruses"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_1", "text": "What if it's not just about antivirus techniques Is there a more systematic way to check for origins of malware"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "AGENT", "text": "One efficient method to check for the source of malware like baca bro is to analyze the system's logs for any unknown or suspicious entries which might indicate where the malware was downloaded from", "sender_is_ai": true}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_2", "text": "I suppose that means we have to dig deeper into the system than just running an antivirus scan"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_3", "text": "Yes exactly It's about understanding where the breach occurred in the first place to prevent future infections"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_4", "text": "I disagree a bit here We might be overthinking this Sometimes, just a good old fashioned system restore can do the trick"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_5", "text": "I've read somewhere that malware can sometimes embed itself into system restore points so wouldn't that be counterproductive"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_0", "text": "That’s a valuable point Maybe we need a combination of a deep clean and setting new restore points"}

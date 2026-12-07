@@ -1,0 +1,407 @@
+{
+ "about": "The judge row of each saved one-person-chat run, its saved choices scored against both answer files. Made with rescore.py in this folder. A saved error stays an error and is never right. 'differ' lists the messages whose results differ between the two files.",
+ "runs": {
+  "solo-before-deepseek": {
+   "router": "participation-router+judge (siliconflow)",
+   "runs": 3,
+   "gold": {
+    "decisions": 228,
+    "right": 177,
+    "unwanted": 0,
+    "missed": 38,
+    "wrong": 12,
+    "pile_on": 0,
+    "error": 1,
+    "right_pct": 77.6
+   },
+   "gold-sequential": {
+    "decisions": 228,
+    "right": 176,
+    "unwanted": 6,
+    "missed": 33,
+    "wrong": 12,
+    "pile_on": 0,
+    "error": 1,
+    "right_pct": 77.2
+   },
+   "differ": {
+    "solo_new/m39": {
+     "gold": [
+      "right",
+      "right",
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted",
+      "unwanted",
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Analyst"
+      ],
+      [
+       "Analyst"
+      ],
+      [
+       "Analyst"
+      ]
+     ]
+    },
+    "solo_work/m29": {
+     "gold": [
+      "right",
+      "right",
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted",
+      "unwanted",
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Researcher"
+      ],
+      [
+       "Researcher"
+      ],
+      [
+       "Researcher"
+      ]
+     ]
+    },
+    "solo_work/m32": {
+     "gold": [
+      "missed",
+      "missed",
+      "missed"
+     ],
+     "gold-sequential": [
+      "right",
+      "right",
+      "right"
+     ],
+     "chosen": [
+      [],
+      [],
+      []
+     ]
+    },
+    "solo_work/m39": {
+     "gold": [
+      "missed",
+      "error",
+      "missed"
+     ],
+     "gold-sequential": [
+      "right",
+      "error",
+      "right"
+     ],
+     "chosen": [
+      [],
+      [],
+      []
+     ]
+    }
+   }
+  },
+  "solo-after-deepseek": {
+   "router": "participation-router+judge (siliconflow)",
+   "runs": 3,
+   "gold": {
+    "decisions": 228,
+    "right": 203,
+    "unwanted": 8,
+    "missed": 5,
+    "wrong": 12,
+    "pile_on": 0,
+    "error": 0,
+    "right_pct": 89.0
+   },
+   "gold-sequential": {
+    "decisions": 228,
+    "right": 191,
+    "unwanted": 20,
+    "missed": 5,
+    "wrong": 12,
+    "pile_on": 0,
+    "error": 0,
+    "right_pct": 83.8
+   },
+   "differ": {
+    "solo_new/m39": {
+     "gold": [
+      "right",
+      "right",
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted",
+      "unwanted",
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Analyst"
+      ],
+      [
+       "Analyst"
+      ],
+      [
+       "Analyst"
+      ]
+     ]
+    },
+    "solo_work/m29": {
+     "gold": [
+      "right",
+      "right",
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted",
+      "unwanted",
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Researcher"
+      ],
+      [
+       "Researcher"
+      ],
+      [
+       "Researcher"
+      ]
+     ]
+    },
+    "solo_work/m32": {
+     "gold": [
+      "right",
+      "right",
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted",
+      "unwanted",
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Assistant"
+      ],
+      [
+       "Assistant"
+      ],
+      [
+       "Assistant"
+      ]
+     ]
+    },
+    "solo_work/m39": {
+     "gold": [
+      "right",
+      "right",
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted",
+      "unwanted",
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Assistant"
+      ],
+      [
+       "Assistant"
+      ],
+      [
+       "Assistant"
+      ]
+     ]
+    }
+   }
+  },
+  "solo-before-opus": {
+   "router": "participation-router+judge (anthropic:claude-opus-5-5)",
+   "runs": 1,
+   "gold": {
+    "decisions": 76,
+    "right": 60,
+    "unwanted": 1,
+    "missed": 11,
+    "wrong": 4,
+    "pile_on": 0,
+    "error": 0,
+    "right_pct": 78.9
+   },
+   "gold-sequential": {
+    "decisions": 76,
+    "right": 60,
+    "unwanted": 3,
+    "missed": 9,
+    "wrong": 4,
+    "pile_on": 0,
+    "error": 0,
+    "right_pct": 78.9
+   },
+   "differ": {
+    "solo_new/m39": {
+     "gold": [
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Analyst"
+      ]
+     ]
+    },
+    "solo_work/m29": {
+     "gold": [
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Researcher"
+      ]
+     ]
+    },
+    "solo_work/m32": {
+     "gold": [
+      "missed"
+     ],
+     "gold-sequential": [
+      "right"
+     ],
+     "chosen": [
+      []
+     ]
+    },
+    "solo_work/m39": {
+     "gold": [
+      "missed"
+     ],
+     "gold-sequential": [
+      "right"
+     ],
+     "chosen": [
+      []
+     ]
+    }
+   }
+  },
+  "solo-after-opus": {
+   "router": "participation-router+judge (anthropic:claude-opus-5-5)",
+   "runs": 1,
+   "gold": {
+    "decisions": 76,
+    "right": 65,
+    "unwanted": 3,
+    "missed": 2,
+    "wrong": 6,
+    "pile_on": 0,
+    "error": 0,
+    "right_pct": 85.5
+   },
+   "gold-sequential": {
+    "decisions": 76,
+    "right": 63,
+    "unwanted": 7,
+    "missed": 2,
+    "wrong": 4,
+    "pile_on": 0,
+    "error": 0,
+    "right_pct": 82.9
+   },
+   "differ": {
+    "solo_new/m12": {
+     "gold": [
+      "wrong"
+     ],
+     "gold-sequential": [
+      "right"
+     ],
+     "chosen": [
+      [
+       "Assistant"
+      ]
+     ]
+    },
+    "solo_new/m39": {
+     "gold": [
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Analyst"
+      ]
+     ]
+    },
+    "solo_work/m29": {
+     "gold": [
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Researcher"
+      ]
+     ]
+    },
+    "solo_work/m32": {
+     "gold": [
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Assistant"
+      ]
+     ]
+    },
+    "solo_work/m39": {
+     "gold": [
+      "right"
+     ],
+     "gold-sequential": [
+      "unwanted"
+     ],
+     "chosen": [
+      [
+       "Assistant"
+      ]
+     ]
+    },
+    "solo_zh/m35": {
+     "gold": [
+      "wrong"
+     ],
+     "gold-sequential": [
+      "right"
+     ],
+     "chosen": [
+      [
+       "阿文"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

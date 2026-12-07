@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_1", "text": "Thats where [AGENT] could help us It can give an efficient mathematical formula or an algorithm if it has such capabilities"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_2", "text": "So if its something like F14 because the top step is the 14th step right how do we begin with F0 and F1 What are the base values"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "AGENT", "text": "The base values for Fibonacci sequence typically start with F0 as 0 and F1 as 1 You then progress by adding the two previous numbers to find the next one In this scenario since he can start on the first step as well you would consider F1 which is 1 and then calculate up to F14", "sender_is_ai": true}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_3", "text": "That does clear some confusion so we just need to calculate up to 14th term"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_4", "text": "Still kind of lost Can you imagine remembering all these terms off the top of your head"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_1", "text": "Not at all But thats the beauty of math You follow simple rules to solve seemingly complex problems"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_0", "text": "Exactly With F0=0 and F1=1 its not hard to progress Speaker 3 do you mind calculating it real quick"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_3", "text": "Sure give me a sec F2 would be 1 since its F1 + F0 and it goes on like that Let me sketch this down"}

@@ -1,0 +1,5 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_0", "text": "Hey folks, I finally got secondark.org live, but when I search for it on Yahoo, it's like it doesn't exist. I've filled in all the meta name information, search words, and descriptions. Thought that'd do the trick."}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_1", "text": "Did you submit your site to Yahoo specifically? Sometimes it takes search engines a while to crawl and index new sites."}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_2", "text": "That's a good point. Also, have you looked into whether Yahoo has a specific tool for site submission? Google has Google Search Console for that."}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_0", "text": "Site submission tools? I focused solely on the HTML part. How do these tools work?"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_1", "text": "Basically, they allow you to submit your website's URL directly to the search engine. It helps them discover your site faster than waiting for a crawler to find it organically."}

@@ -1,0 +1,43 @@
+{"id": "m01", "ts": "2026-11-26T09:01:10", "sender": "Nora", "text": "morning. launch is next wednesday and the complaint backlog is still at 63 tickets, so today is triage day"}
+{"id": "m02", "ts": "2026-11-26T09:02:00", "sender": "Theo", "text": "yep. i'll take the shipping delay ones, you take the damaged items?"}
+{"id": "m03", "ts": "2026-11-26T09:04:20", "sender": "Nora", "text": "Support Agent, pull every ticket tagged damaged and group them by cause. Data Analyst, count how many orders from the october batch came back as returns."}
+{"id": "m04", "ts": "2026-11-26T09:05:05", "sender": "Support Agent", "sender_is_ai": true, "text": "Pulled 21 damaged tickets. Causes: chipped corners (12), crushed box (6), wrong item (3)."}
+{"id": "m05", "ts": "2026-11-26T09:05:40", "sender": "Data Analyst", "sender_is_ai": true, "text": "October batch: 412 orders, 31 returned (7.5%)."}
+{"id": "m06", "ts": "2026-11-26T09:12:30", "sender": "Theo", "text": "Copy Writer or Reviewer, whoever is free: can one of you proofread the sizing table on the tote page? i keep seeing cm and inches mixed"}
+{"id": "m07", "ts": "2026-11-26T09:13:10", "sender": "Reviewer", "sender_is_ai": true, "text": "Taking it. Rows 4, 5 and 9 are in inches while the rest are in cm. Fixes listed below the table."}
+{"id": "m08", "ts": "2026-11-26T09:20:00", "sender": "Nora", "text": "Theo did you see the 14 'never arrived' tickets from the weekend?"}
+{"id": "m09", "ts": "2026-11-26T09:31:00", "sender": "Nora", "text": "analyst goes first: return rate by product for October. Support Agent can write the apology macro once those numbers are in."}
+{"id": "m10", "ts": "2026-11-26T09:32:15", "sender": "Data Analyst", "sender_is_ai": true, "text": "October return rate: Mug Set 12.4%, Linen Tote 6.9%, Candle Trio 2.1%. Mug Set returns are mostly chipped corners."}
+{"id": "m11", "ts": "2026-11-26T09:33:00", "sender": "Nora", "text": "ok so the mug set is the one. Support Agent go ahead, and keep it short"}
+{"id": "m12", "ts": "2026-11-26T09:33:50", "sender": "Support Agent", "sender_is_ai": true, "text": "Draft macro: \"Hi {name}, sorry your mug set arrived chipped. A replacement ships today and you can keep the original.\" Want a refund version too?"}
+{"id": "m13", "ts": "2026-11-26T09:50:00", "sender": "Theo", "text": "Copy Writer, write 5 subject line options for the launch email. Reviewer, check the unsubscribe wording on the template we used last week."}
+{"id": "m14", "ts": "2026-11-26T09:50:50", "sender": "Copy Writer", "sender_is_ai": true, "text": "1. The launch is on 2. Something new next Wednesday 3. Meet the new Linen Tote range 4. Doors open Wednesday 5. Our biggest launch yet, 20% off day one"}
+{"id": "m15", "ts": "2026-11-26T09:51:30", "sender": "Reviewer", "sender_is_ai": true, "text": "The footer only says 'manage preferences', there is no direct opt-out. I'd add 'Unsubscribe' as its own link."}
+{"id": "m16", "ts": "2026-11-26T10:03:00", "sender": "Nora", "text": "Reviewer, go through Copy Writer's subject lines and cut anything that sounds spammy"}
+{"id": "m17", "ts": "2026-11-26T10:03:50", "sender": "Reviewer", "sender_is_ai": true, "text": "Cut #5 (discount claim) and #2 (vague). Keeping 1, 3 and 4."}
+{"id": "m18", "ts": "2026-11-26T10:10:00", "sender": "Theo", "text": "nora do you want to move the sale banner to friday? wed feels too crowded"}
+{"id": "m19", "ts": "2026-11-26T10:24:00", "sender": "Nora", "text": "friday it is. quick round for the banner: analyst - last year's friday sale click numbers; copy - three banner lines for this year; support - the 5 most asked questions from last sale"}
+{"id": "m20", "ts": "2026-11-26T10:25:10", "sender": "Data Analyst", "sender_is_ai": true, "text": "Last year's Friday sale: 8,420 banner clicks, 3.1% converted."}
+{"id": "m21", "ts": "2026-11-26T10:25:40", "sender": "Copy Writer", "sender_is_ai": true, "text": "Banner lines: 'Friday only: the new range, 15% off' / 'Launch week starts early' / 'Friday drop, while it lasts'"}
+{"id": "m22", "ts": "2026-11-26T10:26:30", "sender": "Support Agent", "sender_is_ai": true, "text": "Top questions last sale: delivery times (31%), sizing (22%), returns window (17%), gift wrapping, discount stacking."}
+{"id": "m23", "ts": "2026-11-26T10:31:00", "sender": "Theo", "text": "honestly Support Agent and Data Analyst did more this morning than i did all week 😅"}
+{"id": "m24", "ts": "2026-11-26T10:40:00", "sender": "Nora", "text": "ugh, Copy Writer's banner lines are pushy again and Reviewer waved the old ones through too. let's talk about it at the 3pm sync"}
+{"id": "m25", "ts": "2026-11-26T11:02:00", "sender": "Theo", "text": "nora fyi analyst already did the return chart and support drafted the mug apology, so you only need to approve the macro"}
+{"id": "m26", "ts": "2026-11-26T11:15:00", "sender": "Nora", "text": "Copy Writer, use what Data Analyst found about the mug returns in the returns page intro. chipped corners, the 12%"}
+{"id": "m27", "ts": "2026-11-26T11:15:50", "sender": "Copy Writer", "sender_is_ai": true, "text": "Intro: \"Some of our mug sets have arrived with chipped corners. If yours did, we'll send a replacement right away.\""}
+{"id": "m28", "ts": "2026-11-26T11:30:00", "sender": "Theo", "text": "assistant or support, whoever has a minute: can one of you dig the courier's contact email out of the old tickets?"}
+{"id": "m29", "ts": "2026-11-26T11:30:40", "sender": "Support Agent", "sender_is_ai": true, "text": "Found it in ticket 4402: dispatch@courier.example.com"}
+{"id": "m30", "ts": "2026-11-26T11:45:00", "sender": "Nora", "text": "Theo, copy me on the courier email? i can support you on the call if they push back"}
+{"id": "m31", "ts": "2026-11-26T13:20:00", "sender": "Nora", "text": "Reviewer should read the new refund policy before Copy Writer puts it on the site. Copy Writer, hold off until then.", "attachments": ["refund_policy_v2.docx"]}
+{"id": "m32", "ts": "2026-11-26T13:20:50", "sender": "Reviewer", "sender_is_ai": true, "text": "Reading refund_policy_v2.docx. Clause 3 says returns within 30 days but the FAQ says 14. Which is right?"}
+{"id": "m33", "ts": "2026-11-26T13:22:10", "sender": "Theo", "text": "30 days, we settled that last week", "quote_of": "m32"}
+{"id": "m34", "ts": "2026-11-26T13:22:50", "sender": "Reviewer", "sender_is_ai": true, "text": "Thanks. Then only the FAQ line needs fixing; the rest is fine to publish."}
+{"id": "m35", "ts": "2026-11-26T14:05:00", "sender": "Nora", "text": "Support Agent, answer the open mug tickets with the macro, and Data Analyst, refresh the stock sheet for the candle trio. Reviewer already signed off the refund text so leave that alone."}
+{"id": "m36", "ts": "2026-11-26T14:05:50", "sender": "Support Agent", "sender_is_ai": true, "text": "Replying to the 9 open mug tickets with the macro now."}
+{"id": "m37", "ts": "2026-11-26T14:06:30", "sender": "Data Analyst", "sender_is_ai": true, "text": "Stock sheet refreshed: Candle Trio 140 units, about 11 days at current sales."}
+{"id": "m38", "ts": "2026-11-26T14:20:00", "sender": "Theo", "text": "i need the weekly refund totals from Data Analyst by 4, and Copy Writer to rewrite the shipping page intro by then too"}
+{"id": "m39", "ts": "2026-11-26T14:20:40", "sender": "Data Analyst", "sender_is_ai": true, "text": "Weekly refunds: 1,860 total, 1,120 of it mug sets."}
+{"id": "m40", "ts": "2026-11-26T14:21:30", "sender": "Copy Writer", "sender_is_ai": true, "text": "Shipping intro: \"Orders leave our warehouse within 2 working days. Delays happen, and we'll tell you before you have to ask.\""}
+{"id": "m41", "ts": "2026-11-26T14:50:00", "sender": "Nora", "text": "@analyst can you pull the courier delay rate for the 14 late orders, support start on apologies for those customers"}
+{"id": "m42", "ts": "2026-11-26T14:50:45", "sender": "Data Analyst", "sender_is_ai": true, "text": "Courier delay: 14 of 112 orders this week (12.5%), all on the same carrier."}
+{"id": "m43", "ts": "2026-11-26T14:51:20", "sender": "Support Agent", "sender_is_ai": true, "text": "Drafting apologies for the 14 customers now."}

@@ -1,0 +1,26 @@
+{
+ "people": [
+  "Ines",
+  "Dana",
+  "Marcus",
+  "Leo"
+ ],
+ "ai_members": [
+  {
+   "name": "Captain",
+   "handle": "captain",
+   "description": "the team's general assistant: coordinates tasks, chases people, drafts messages",
+   "default": true
+  },
+  {
+   "name": "Designer",
+   "handle": "designer",
+   "description": "makes posters, packaging artwork and other images"
+  },
+  {
+   "name": "Analyst",
+   "handle": "analyst",
+   "description": "works with spreadsheets, numbers and charts"
+  }
+ ]
+}

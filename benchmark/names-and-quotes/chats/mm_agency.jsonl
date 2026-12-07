@@ -1,0 +1,52 @@
+{"id": "m01", "ts": "2026-11-26T09:01:10", "sender": "Priya", "text": "morning all. tanvale spring launch is due friday so today is crunch, sorry in advance for the spam"}
+{"id": "m02", "ts": "2026-11-26T09:06:00", "sender": "Priya", "text": "Writer, rewrite the subject lines for the launch email, and Analyst, pull open rates from the last three Tanvale sends so we can compare", "attachments": ["tanvale_sends_sep_nov.xlsx"]}
+{"id": "m03", "ts": "2026-11-26T09:06:35", "sender": "Analyst", "sender_is_ai": true, "text": "On it, reading tanvale_sends_sep_nov.xlsx."}
+{"id": "m04", "ts": "2026-11-26T09:06:50", "sender": "Writer", "sender_is_ai": true, "text": "Starting on new subject lines, I'll post five options."}
+{"id": "m05", "ts": "2026-11-26T09:09:20", "sender": "Writer", "sender_is_ai": true, "text": "Five options in launch_subjects_v1.docx. #3 is the shortest at 31 characters."}
+{"id": "m06", "ts": "2026-11-26T09:11:10", "sender": "Analyst", "sender_is_ai": true, "text": "Open rates: Sep 41%, Oct 38%, Nov 44%. The Nov send went out on a Tuesday, the other two on Fridays. Summary in open_rates_summary.docx."}
+{"id": "m07", "ts": "2026-11-26T09:13:20", "sender": "Jonah", "text": "did the client send the logo files yet?"}
+{"id": "m08", "ts": "2026-11-26T09:14:05", "sender": "Priya", "text": "nope, i'll chase after lunch"}
+{"id": "m09", "ts": "2026-11-26T09:20:15", "sender": "Marcus", "text": "Writer or Assistant, whoever's free first, can one of you proof the landing page copy for typos?"}
+{"id": "m10", "ts": "2026-11-26T09:20:50", "sender": "Writer", "sender_is_ai": true, "text": "I'm free, proofing the landing page copy now."}
+{"id": "m11", "ts": "2026-11-26T09:24:30", "sender": "Writer", "sender_is_ai": true, "text": "Proofed. 6 typos fixed. One flag: the footer says 'ships in 3 days' but the hero says 2."}
+{"id": "m12", "ts": "2026-11-26T09:31:00", "sender": "Marcus", "text": "Assistant, what's the client's approval deadline again?"}
+{"id": "m13", "ts": "2026-11-26T09:31:25", "sender": "Assistant", "sender_is_ai": true, "text": "Creative approval is Friday 12:00, per the kickoff notes."}
+{"id": "m14", "ts": "2026-11-26T09:32:05", "sender": "Marcus", "text": "and for copy?"}
+{"id": "m15", "ts": "2026-11-26T09:32:30", "sender": "Assistant", "sender_is_ai": true, "text": "Copy approval is earlier, Thursday 17:00."}
+{"id": "m16", "ts": "2026-11-26T09:40:00", "sender": "Priya", "text": "@Analyst pull the top three segments by click rate first, then designer can build the audience slide from them"}
+{"id": "m17", "ts": "2026-11-26T09:40:30", "sender": "Analyst", "sender_is_ai": true, "text": "Pulling click rates by segment now."}
+{"id": "m18", "ts": "2026-11-26T09:44:10", "sender": "Analyst", "sender_is_ai": true, "text": "Top three by click rate: returning buyers 6.2%, gift shoppers 5.1%, newsletter-only 3.8%. Table in segments_click_rate.xlsx."}
+{"id": "m19", "ts": "2026-11-26T09:52:00", "sender": "Marcus", "text": "newsletter variants: assistant takes A, writer takes B, designer takes C. first pass by 3pm please"}
+{"id": "m20", "ts": "2026-11-26T09:52:40", "sender": "Assistant", "sender_is_ai": true, "text": "Taking variant A, first pass by 3pm."}
+{"id": "m21", "ts": "2026-11-26T09:52:55", "sender": "Writer", "sender_is_ai": true, "text": "Variant B, will post by 3pm."}
+{"id": "m22", "ts": "2026-11-26T09:53:15", "sender": "Designer", "sender_is_ai": true, "text": "Variant C layout, I'll post a mockup by 3pm."}
+{"id": "m23", "ts": "2026-11-26T10:05:00", "sender": "Priya", "text": "Writer, can you tighten what Analyst wrote here? too dry for the client", "quote_of": "m06"}
+{"id": "m24", "ts": "2026-11-26T10:05:40", "sender": "Writer", "sender_is_ai": true, "text": "Tightened version in open_rates_summary_v2.docx, cut from 220 to 120 words."}
+{"id": "m25", "ts": "2026-11-26T10:20:00", "sender": "Priya", "text": "jonah the client loved the recap deck last week, writer and analyst did most of it"}
+{"id": "m26", "ts": "2026-11-26T10:24:00", "sender": "Jonah", "text": "heads up the client's assistant just emailed, she needs the final files by noon friday"}
+{"id": "m27", "ts": "2026-11-26T10:31:00", "sender": "Priya", "text": "ok for the landing page I need Writer on the FAQ copy and Analyst on the conversion estimate, both today"}
+{"id": "m28", "ts": "2026-11-26T10:31:50", "sender": "Writer", "sender_is_ai": true, "text": "Starting the FAQ, 8 questions planned."}
+{"id": "m29", "ts": "2026-11-26T10:32:10", "sender": "Analyst", "sender_is_ai": true, "text": "Working on the conversion estimate from the last three sends."}
+{"id": "m30", "ts": "2026-11-26T10:38:10", "sender": "Writer", "sender_is_ai": true, "text": "FAQ draft is in landing_faq.docx. Hero headline stays 'Light the long evenings'."}
+{"id": "m31", "ts": "2026-11-26T10:39:00", "sender": "Analyst", "sender_is_ai": true, "text": "Estimate: 2.4% to 3.1% landing page conversion, based on the Nov send. Sheet: conversion_estimate.xlsx."}
+{"id": "m32", "ts": "2026-11-26T10:46:00", "sender": "Marcus", "text": "designer says the long headline won't fit the banner. Writer, why did you keep 'Light the long evenings' instead of a shorter one?"}
+{"id": "m33", "ts": "2026-11-26T10:46:40", "sender": "Writer", "sender_is_ai": true, "text": "It tested best in the Nov send. For the banner I can offer a short cut: 'Light the evenings'."}
+{"id": "m34", "ts": "2026-11-26T10:58:00", "sender": "Priya", "text": "Assistant or Analyst, whoever is free, can you put the launch dates for the three channels in one table?"}
+{"id": "m35", "ts": "2026-11-26T10:58:35", "sender": "Assistant", "sender_is_ai": true, "text": "Yes, building the table now: email Thu, social Fri, site Fri 09:00."}
+{"id": "m36", "ts": "2026-11-26T11:10:00", "sender": "Jonah", "text": "Designer can you export the tanvale logo as a png with transparent background"}
+{"id": "m37", "ts": "2026-11-26T11:10:40", "sender": "Designer", "sender_is_ai": true, "text": "Exported tanvale_logo_transparent.png, 2000px wide."}
+{"id": "m38", "ts": "2026-11-26T11:25:00", "sender": "Marcus", "text": "writer, captions for the social carousel first please. designer can start the slides once they're in"}
+{"id": "m39", "ts": "2026-11-26T11:25:35", "sender": "Writer", "sender_is_ai": true, "text": "Starting the carousel captions, 6 slides. I'll post them here when done."}
+{"id": "m40", "ts": "2026-11-26T11:40:00", "sender": "Priya", "text": "Analyst, can you check the claims in Writer's FAQ against the numbers? esp the shipping time and the discount", "quote_of": "m30"}
+{"id": "m41", "ts": "2026-11-26T11:40:50", "sender": "Analyst", "sender_is_ai": true, "text": "Checked: shipping is 3 days not 2 (Q5), discount is 15% not 20% (Q7). Everything else matches the brief."}
+{"id": "m42", "ts": "2026-11-26T11:52:00", "sender": "Marcus", "text": "their last designer and writer both left in october so nobody over there has the old brand guide"}
+{"id": "m43", "ts": "2026-11-26T12:30:00", "sender": "Priya", "text": "Designer: new hero image at 1200px wide please, Assistant: write up the approval checklist for the client, i'll send it with the deck"}
+{"id": "m44", "ts": "2026-11-26T12:30:40", "sender": "Designer", "sender_is_ai": true, "text": "New hero image coming at 1200px wide, about 20 min."}
+{"id": "m45", "ts": "2026-11-26T12:31:00", "sender": "Assistant", "sender_is_ai": true, "text": "Drafting the approval checklist now."}
+{"id": "m46", "ts": "2026-11-26T13:05:00", "sender": "Marcus", "text": "fyi jonah Writer and Analyst already did the competitor scan yesterday, it's in the shared folder under /research so check there before redoing it"}
+{"id": "m47", "ts": "2026-11-26T13:30:00", "sender": "Priya", "text": "Writer redo the hero headline for the banner, Analyst re-check the price table on the page, Designer is still on the hero image so leave the banner sizes for later"}
+{"id": "m48", "ts": "2026-11-26T13:30:40", "sender": "Writer", "sender_is_ai": true, "text": "Redoing the hero headline for the banner, I'll post 3 short options."}
+{"id": "m49", "ts": "2026-11-26T13:31:00", "sender": "Analyst", "sender_is_ai": true, "text": "Re-checking the price table against the price list."}
+{"id": "m50", "ts": "2026-11-26T14:10:00", "sender": "Jonah", "text": "so the blurb has a real stat in it, @Writer draft the press blurb now and analyst pull last year's coverage numbers"}
+{"id": "m51", "ts": "2026-11-26T14:10:40", "sender": "Writer", "sender_is_ai": true, "text": "Starting the press blurb, I'll add the coverage numbers once Analyst has them."}
+{"id": "m52", "ts": "2026-11-26T14:11:00", "sender": "Analyst", "sender_is_ai": true, "text": "Pulling last year's coverage numbers now."}

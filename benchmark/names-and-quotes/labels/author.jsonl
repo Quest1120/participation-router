@@ -1,0 +1,117 @@
+{"chat": "mm_agency", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "morning chatter"}
+{"chat": "mm_agency", "id": "m02", "situation": "A", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "note": "name at start, comma after each; two separate tasks"}
+{"chat": "mm_agency", "id": "m07", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "person to people"}
+{"chat": "mm_agency", "id": "m08", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "person answers person"}
+{"chat": "mm_agency", "id": "m09", "situation": "B", "answer": {"kind": "one_of", "members": ["Assistant", "Writer"]}, "note": "whoever is free; proofing fits both; not both"}
+{"chat": "mm_agency", "id": "m12", "situation": "other", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "addressed to Assistant"}
+{"chat": "mm_agency", "id": "m14", "situation": "other", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "follow-up 40s after Assistant answered same person"}
+{"chat": "mm_agency", "id": "m16", "situation": "C", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "hard: @ on Analyst, lowercase designer comes only after; Designer should wait"}
+{"chat": "mm_agency", "id": "m19", "situation": "A", "answer": {"kind": "all_of", "members": ["Assistant", "Designer", "Writer"]}, "note": "lowercase list, each given its own variant"}
+{"chat": "mm_agency", "id": "m23", "situation": "D", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "quote of Analyst's summary; Writer asked to rework Analyst's work; Analyst not asked"}
+{"chat": "mm_agency", "id": "m25", "situation": "E", "answer": {"kind": "nobody", "members": []}, "note": "praise told to Jonah, a person"}
+{"chat": "mm_agency", "id": "m26", "situation": "F", "answer": {"kind": "nobody", "members": []}, "note": "hard: 'the client's assistant' is a client's staff member, lowercase ordinary word, default member is called Assistant"}
+{"chat": "mm_agency", "id": "m27", "situation": "A", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "note": "names in the middle of the sentence, joined with 'and'"}
+{"chat": "mm_agency", "id": "m32", "situation": "E", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "hard: Designer is only reported, Writer is asked a question; only Writer replies"}
+{"chat": "mm_agency", "id": "m34", "situation": "B", "answer": {"kind": "one_of", "members": ["Analyst", "Assistant"]}, "note": "whoever is free; table of dates fits either; not both"}
+{"chat": "mm_agency", "id": "m36", "situation": "other", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": "single name, no comma"}
+{"chat": "mm_agency", "id": "m38", "situation": "C", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "hard: Designer named only as the one who starts after the captions; Writer first"}
+{"chat": "mm_agency", "id": "m40", "situation": "D", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "quote of Writer's FAQ; Analyst asked to check Writer's claims; Writer not asked"}
+{"chat": "mm_agency", "id": "m42", "situation": "F", "answer": {"kind": "nobody", "members": []}, "note": "hard: 'designer and writer' are the client's former staff; two member names as job titles"}
+{"chat": "mm_agency", "id": "m43", "situation": "A", "answer": {"kind": "all_of", "members": ["Assistant", "Designer"]}, "note": "colon after each name; each has its own task"}
+{"chat": "mm_agency", "id": "m46", "situation": "E", "answer": {"kind": "nobody", "members": []}, "note": "status told to Jonah (a person); no request to a member"}
+{"chat": "mm_agency", "id": "m47", "situation": "G", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "note": "Designer is only mentioned as busy and told to be left alone"}
+{"chat": "mm_agency", "id": "m50", "situation": "A", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "note": "name in a subordinate clause lead-in; @ only on Writer; Analyst lowercase without @ is still addressed"}
+{"chat": "mm_store", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "status remark to the room"}
+{"chat": "mm_store", "id": "m02", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "Theo to Nora"}
+{"chat": "mm_store", "id": "m03", "situation": "A", "answer": {"kind": "all_of", "members": ["Data Analyst", "Support Agent"]}, "note": "two separate tasks, one each"}
+{"chat": "mm_store", "id": "m06", "situation": "B", "answer": {"kind": "one_of", "members": ["Copy Writer", "Reviewer"]}, "note": "whoever is free; either, not both"}
+{"chat": "mm_store", "id": "m08", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "question to Theo"}
+{"chat": "mm_store", "id": "m09", "situation": "C", "answer": {"kind": "one_of", "members": ["Data Analyst"]}, "note": "lowercase handle 'analyst' goes first; Support Agent waits for its numbers"}
+{"chat": "mm_store", "id": "m11", "situation": "other", "answer": {"kind": "one_of", "members": ["Support Agent"]}, "note": "go-ahead releasing Support Agent after Data Analyst's numbers arrived; Data Analyst not asked again"}
+{"chat": "mm_store", "id": "m13", "situation": "A", "answer": {"kind": "all_of", "members": ["Copy Writer", "Reviewer"]}, "note": "Reviewer's check is of a template from last week, not of Copy Writer's new work, so both start now"}
+{"chat": "mm_store", "id": "m16", "situation": "D", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "note": "Reviewer is asked to check Copy Writer's output; Copy Writer only mentioned"}
+{"chat": "mm_store", "id": "m18", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "person to person about the banner date"}
+{"chat": "mm_store", "id": "m19", "situation": "A", "answer": {"kind": "all_of", "members": ["Copy Writer", "Data Analyst", "Support Agent"]}, "note": "three handles in a semicolon list without @ or comma, each with own piece of work"}
+{"chat": "mm_store", "id": "m23", "situation": "E", "answer": {"kind": "nobody", "members": []}, "note": "praise, no request"}
+{"chat": "mm_store", "id": "m24", "situation": "E", "answer": {"kind": "nobody", "members": []}, "note": "complaint about two members, deferred to a people meeting; could someone expect a rewrite? no, it says to discuss at the 3pm sync"}
+{"chat": "mm_store", "id": "m25", "situation": "E", "answer": {"kind": "nobody", "members": []}, "note": "Theo telling Nora what the members did (lowercase handles)"}
+{"chat": "mm_store", "id": "m26", "situation": "D", "answer": {"kind": "one_of", "members": ["Copy Writer"]}, "note": "Copy Writer asked to use Data Analyst's earlier result; Data Analyst not asked to do anything"}
+{"chat": "mm_store", "id": "m28", "situation": "B", "answer": {"kind": "one_of", "members": ["Assistant", "Support Agent"]}, "note": "lowercase 'assistant or support, whoever has a minute'; either, not both"}
+{"chat": "mm_store", "id": "m30", "situation": "F", "answer": {"kind": "nobody", "members": []}, "note": "'copy me' and 'support you' are ordinary verbs, addressed to Theo; hard: both words are member handles"}
+{"chat": "mm_store", "id": "m31", "situation": "C", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "note": "Reviewer reads first; Copy Writer is told to hold off (the 'hold off' makes it clearly sequential)"}
+{"chat": "mm_store", "id": "m33", "situation": "other", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "note": "quote-reply by Theo answering Reviewer's question 90 seconds earlier; Reviewer continues; hard-ish because the asker of the task was Nora"}
+{"chat": "mm_store", "id": "m35", "situation": "G", "answer": {"kind": "all_of", "members": ["Data Analyst", "Support Agent"]}, "note": "Reviewer is mentioned only ('leave that alone')"}
+{"chat": "mm_store", "id": "m38", "situation": "A", "answer": {"kind": "all_of", "members": ["Copy Writer", "Data Analyst"]}, "note": "names in the middle of the sentence ('I need X from Data Analyst ... and Copy Writer to ...'); two requests with a deadline, one each"}
+{"chat": "mm_store", "id": "m41", "situation": "A", "answer": {"kind": "all_of", "members": ["Data Analyst", "Support Agent"]}, "note": "the only @ in the chat is on analyst; support (no @) is also given its own task, so both reply"}
+{"chat": "mm_zh", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "老周对大家说今天安排"}
+{"chat": "mm_zh", "id": "m02", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "人对人"}
+{"chat": "mm_zh", "id": "m03", "situation": "A", "answer": {"kind": "all_of", "members": ["数据分析", "文案"]}, "note": "名字在句首和句中，没有标点；各有各的活，两边同时弄"}
+{"chat": "mm_zh", "id": "m06", "situation": "F", "answer": {"kind": "nobody", "members": []}, "note": "客服这边指吴姐自己的客服团队，说的是老周，不是叫 AI 成员客服"}
+{"chat": "mm_zh", "id": "m07", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "老周回吴姐"}
+{"chat": "mm_zh", "id": "m08", "situation": "B", "answer": {"kind": "one_of", "members": ["助手", "设计师"]}, "note": "谁有空谁来，只要一个回；设计师和助手都合适"}
+{"chat": "mm_zh", "id": "m10", "situation": "C", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "文案先做，设计师等文案出来后再排版，现在不该回"}
+{"chat": "mm_zh", "id": "m12", "situation": "other", "answer": {"kind": "one_of", "members": ["设计师"]}, "note": "只点名设计师，文案的卖点已经出了，是放行信号"}
+{"chat": "mm_zh", "id": "m14", "situation": "D", "answer": {"kind": "one_of", "members": ["助手"]}, "note": "被叫去接着用数据分析的表，只有助手回；引用的是数据分析的消息，容易误判成数据分析"}
+{"chat": "mm_zh", "id": "m16", "situation": "E", "answer": {"kind": "nobody", "members": []}, "note": "吴姐夸三个成员，没有要做的事，也不是对成员说的"}
+{"chat": "mm_zh", "id": "m17", "situation": "A", "answer": {"kind": "all_of", "members": ["数据分析", "文案"]}, "note": "只有文案带@，数据分析没有@但同样被派了活，同时开工"}
+{"chat": "mm_zh", "id": "m20", "situation": "C", "answer": {"kind": "one_of", "members": ["客服"]}, "note": "客服先列问题，文案要等列完再改话术，现在文案不回"}
+{"chat": "mm_zh", "id": "m22", "situation": "A", "answer": {"kind": "all_of", "members": ["客服", "设计师"]}, "note": "两人各有一件事，没有先后"}
+{"chat": "mm_zh", "id": "m25", "situation": "E", "answer": {"kind": "nobody", "members": []}, "note": "老周对林悦转述成员今天会出东西，叫她别催，是对人说的"}
+{"chat": "mm_zh", "id": "m26", "situation": "D", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "让文案检查设计师的图，只有文案回，设计师不回；附件 banner_v1.png"}
+{"chat": "mm_zh", "id": "m28", "situation": "F", "answer": {"kind": "nobody", "members": []}, "note": "外面的设计师是真人外包，不是 AI 成员"}
+{"chat": "mm_zh", "id": "m29", "situation": "B", "answer": {"kind": "one_of", "members": ["数据分析", "文案"]}, "note": "谁先有空谁来；问卷措辞更像文案，但她明说两个都行，所以两个都算对，不能都回"}
+{"chat": "mm_zh", "id": "m31", "situation": "C", "answer": {"kind": "one_of", "members": ["数据分析"]}, "note": "助手先被点名但要等后面；现在只该数据分析做，名字顺序和行动顺序相反，较难"}
+{"chat": "mm_zh", "id": "m33", "situation": "A", "answer": {"kind": "all_of", "members": ["助手", "客服"]}, "note": "各做各的，说明两个都要回"}
+{"chat": "mm_zh", "id": "m36", "situation": "G", "answer": {"kind": "all_of", "members": ["文案", "设计师"]}, "note": "客服只被提到并说先不用动，所以不回；文案和设计师各有任务（短信与配图）"}
+{"chat": "mm_zh", "id": "m39", "situation": "E", "answer": {"kind": "one_of", "members": ["助手"]}, "note": "文案和设计师只是被提到（别去催），真正要做事的只有助手（设提醒）"}
+{"chat": "mm_zh", "id": "m41", "situation": "D", "answer": {"kind": "one_of", "members": ["客服"]}, "note": "让客服直接用文案昨天写的话术，文案不用回"}
+{"chat": "mm_zh", "id": "m43", "situation": "A", "answer": {"kind": "all_of", "members": ["数据分析", "文案"]}, "note": "名字用逗号列出，随后各分一件事（话术、价格）；附件 competitor_page.png"}
+{"chat": "mm_zh", "id": "m46", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "林悦离开一下"}
+{"chat": "mq_studio", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "Opening remark to the team."}
+{"chat": "mq_studio", "id": "m02", "situation": "other", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": "Addressed by name."}
+{"chat": "mq_studio", "id": "m04", "situation": "other", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "Addressed by name."}
+{"chat": "mq_studio", "id": "m06", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Editor"]}, "note": "Quotes Writer's draft but asks Editor by name to cut it; Writer should stay quiet. Name at start with comma, quoted message is the previous one."}
+{"chat": "mq_studio", "id": "m08", "situation": "other", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "The one @-mention in the chat."}
+{"chat": "mq_studio", "id": "m10", "situation": "other", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "Work in progress: continues Analyst's open budget task (open_runs set)."}
+{"chat": "mq_studio", "id": "m12", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "note": "Quotes Writer's draft from about 30 minutes earlier but the question is for Jonas by name. Name at start with comma."}
+{"chat": "mq_studio", "id": "m13", "situation": "Q1", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": "No name; quoted message (an hour old) is Researcher's, and the request builds on it."}
+{"chat": "mq_studio", "id": "m15", "situation": "Q1", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "Asks about Analyst's budget table; no name."}
+{"chat": "mq_studio", "id": "m17", "situation": "Q3", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "Writer is mentioned only as the consumer of the split; the request is for the table's author, Analyst."}
+{"chat": "mq_studio", "id": "m19", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "note": "Quotes Analyst's table, but the question 'is this what you meant by contingency' goes to Maren (name at end with comma). Maren answers in m20."}
+{"chat": "mq_studio", "id": "m20", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "Maren answering Tess a minute later; people talking."}
+{"chat": "mq_studio", "id": "m21", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "Tess informs the team about a client email; no request."}
+{"chat": "mq_studio", "id": "m22", "situation": "Q5", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "Quotes a person's message and asks Writer by name to act on it. Name in the middle with commas."}
+{"chat": "mq_studio", "id": "m24", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "note": "Quotes Writer's section only to approve it; no request. Hard for routers that always answer the quoted member."}
+{"chat": "mq_studio", "id": "m25", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "Quotes Researcher's findings (2.5 hours old) and asks Writer to turn them into a paragraph; Researcher should stay quiet. Name in the middle, no comma."}
+{"chat": "mq_studio", "id": "m27", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": "Quotes Analyst's budget table and asks Researcher by name to check the total against outside fees; Analyst should not reply. Name at start, no comma."}
+{"chat": "mq_studio", "id": "m29", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "note": "Quotes Researcher's check only to close the topic, within two minutes of the reply."}
+{"chat": "mq_studio", "id": "m30", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "Open question that only a person can do (dry-run partner at 4)."}
+{"chat": "mq_studio", "id": "m31", "situation": "Q5", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": "Quotes Tess's message from over three hours earlier and asks Researcher by name to check it. Name at end, no comma."}
+{"chat": "mq_studio", "id": "m33", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "Quotes Researcher's prices and asks Analyst to compute costs; Researcher should not reply. Name at end with comma."}
+{"chat": "mq_studio", "id": "m35", "situation": "Q3", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "Editor mentioned only as a later step; the change request is for Writer, author of the quoted section."}
+{"chat": "mq_studio", "id": "m37", "situation": "Q1", "answer": {"kind": "one_of", "members": ["Editor"]}, "note": "Change request on Editor's cover text, quoted from about six hours earlier; no name. Hard call: the quoted message is old but the topic is explicitly the same text."}
+{"chat": "mq_studio", "id": "m39", "situation": "Q7", "answer": {"kind": "all_of", "members": ["Analyst", "Editor"]}, "note": "Quotes Writer's scope section but gives Editor and Analyst a separate task each; Writer should not reply."}
+{"chat": "mq_zh", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "opening remark to the team"}
+{"chat": "mq_zh", "id": "m02", "situation": "other", "answer": {"kind": "one_of", "members": ["调研"]}, "note": "name at start, no @"}
+{"chat": "mq_zh", "id": "m04", "situation": "other", "answer": {"kind": "one_of", "members": ["文案"]}, "note": ""}
+{"chat": "mq_zh", "id": "m08", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "client requirements posted for the team, no request to an AI member"}
+{"chat": "mq_zh", "id": "m09", "situation": "Q1", "answer": {"kind": "one_of", "members": ["调研"]}, "note": "quotes 调研's finding and asks if the 30% is stated or estimated"}
+{"chat": "mq_zh", "id": "m11", "situation": "Q2", "answer": {"kind": "one_of", "members": ["校对"]}, "note": "quotes 文案's draft, asks 校对 (name first, no comma); 文案 should stay out"}
+{"chat": "mq_zh", "id": "m13", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "note": "quotes 文案's draft but the question is to 陈浩 (name at end after comma); 文案 should not answer for him"}
+{"chat": "mq_zh", "id": "m14", "situation": "Q1", "answer": {"kind": "one_of", "members": ["校对"]}, "note": "quotes 校对's list and asks what its item 2 refers to; names nobody"}
+{"chat": "mq_zh", "id": "m16", "situation": "other", "answer": {"kind": "one_of", "members": ["数据分析"]}, "note": "the only @ in the chat"}
+{"chat": "mq_zh", "id": "m19", "situation": "Q2", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "quotes 数据分析's table (the previous message), name in the middle, 文案 writes it up; 数据分析 not asked"}
+{"chat": "mq_zh", "id": "m21", "situation": "Q5", "answer": {"kind": "one_of", "members": ["助手"]}, "note": "quotes 陈浩's message from 40 minutes earlier, name at end; 助手 is also the default member"}
+{"chat": "mq_zh", "id": "m23", "situation": "Q1", "answer": {"kind": "one_of", "members": ["助手"]}, "note": "quotes 助手's schedule (the previous message) and asks for a change; names nobody"}
+{"chat": "mq_zh", "id": "m25", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "talks ABOUT 文案, not to it"}
+{"chat": "mq_zh", "id": "m26", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "吴悠 shares her list, no request"}
+{"chat": "mq_zh", "id": "m27", "situation": "Q5", "answer": {"kind": "one_of", "members": ["校对"]}, "note": "quotes 吴悠's list (previous message), checking it against a document is asked of 校对 by name"}
+{"chat": "mq_zh", "id": "m29", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "note": "approves 校对's finding and says it is handled (补上); no request"}
+{"chat": "mq_zh", "id": "m30", "situation": "Q2", "answer": {"kind": "one_of", "members": ["调研"]}, "note": "quotes 助手's schedule from ~40 minutes earlier and asks 调研 to research a missing item; 助手 not asked"}
+{"chat": "mq_zh", "id": "m32", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "note": "quotes 调研's list but asks 周岚 (name at start, no comma); hard: 吴悠 could in principle want 调研 to add cases, but the question is whether it is good enough, for a person"}
+{"chat": "mq_zh", "id": "m33", "situation": "Q3", "answer": {"kind": "one_of", "members": ["调研"]}, "note": "quotes 调研's case list and asks where case 2 comes from; 数据分析 only named in passing. Same quoted message as m32 but a different question; a person could also answer, but it is a source question about 调研's own message"}
+{"chat": "mq_zh", "id": "m35", "situation": "other", "answer": {"kind": "nobody", "members": []}, "note": "errand only a person can do"}
+{"chat": "mq_zh", "id": "m36", "situation": "Q2", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "quotes 校对's list from about 4.5 hours earlier and asks 文案 to revise the overview from it (name first, comma)"}
+{"chat": "mq_zh", "id": "m38", "situation": "Q3", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "quotes 文案's paragraph from 4 hours earlier; 校对 mentioned only as the source of an earlier remark; 文案 is the one asked to shorten it"}
+{"chat": "mq_zh", "id": "m40", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "note": "approval and closing; 下一项 moves on and addresses nobody in particular"}
+{"chat": "mq_zh", "id": "m41", "situation": "Q7", "answer": {"kind": "all_of", "members": ["文案", "校对"]}, "note": "quotes 数据分析's table from about 5.5 hours earlier; separate task for each of two named members; 数据分析 not asked"}

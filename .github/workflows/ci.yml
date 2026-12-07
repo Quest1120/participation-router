@@ -1,0 +1,131 @@
+name: CI
+
+# No job in this workflow needs a secret or a model API key, so it is safe to run on pull requests from forks.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install
+        run: python -m pip install -e '.[dev]'
+      - name: Lint
+        run: ruff check .
+      - name: Unit tests
+        # The coverage table is printed for information; there is no minimum that fails the job.
+        run: pytest -q --cov --cov-report=term
+      - name: Replay the practice chats
+        run: participation-router chats/
+      - name: Quickstart runs
+        run: python examples/quickstart.py
+      - name: Local agents example runs
+        run: python examples/local_agents.py --demo
+      - name: Scored chats are well formed
+        # The scored chats are published once their labels are frozen. Until then there is nothing to check.
+        if: hashFiles('benchmark/scored/*.room.json') != ''
+        run: room-benchmark check
+      - name: Benchmark runs on the practice chats
+        run: room-benchmark run
+
+  package:
+    name: Build and install the package
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Build sdist and wheel
+        run: |
+          python -m pip install build twine
+          python -m build
+      - name: Check the package metadata
+        run: twine check --strict dist/*
+      - name: The sdist holds the source tree only
+        # pyproject.toml lists what goes into the sdist. This fails if the benchmark corpus, saved runs,
+        # labelling sheets or logs get into it again.
+        run: |
+          python - <<'PY'
+          import glob, tarfile
+
+          (path,) = glob.glob("dist/*.tar.gz")
+          names = [n.split("/", 1)[1] for n in tarfile.open(path).getnames() if "/" in n]
+          allowed = ("src/", "tests/", "examples/", "chats/", "docs/", "scripts/", "skills/", "benchmark/practice/")
+          extra = [n for n in names if "/" in n and not n.startswith(allowed)]
+          print(f"{path}: {len(names)} entries")
+          if extra:
+              raise SystemExit("unexpected files in the sdist:\n  " + "\n  ".join(extra))
+          PY
+      - name: Install the wheel into a clean environment outside the checkout
+        run: |
+          python -m venv "$RUNNER_TEMP/wheel-venv"
+          "$RUNNER_TEMP/wheel-venv/bin/python" -m pip install dist/*.whl
+      - name: Console scripts and import work from the installed wheel
+        working-directory: ${{ runner.temp }}
+        run: |
+          wheel-venv/bin/participation-router --help
+          wheel-venv/bin/room-benchmark --help
+          wheel-venv/bin/python - <<'PY'
+          import participation_router
+          from participation_router import benchmark, label_page, replay, router, routers, scoring
+          from participation_router.external import ambient, clinc150, when2speak
+
+          where = participation_router.__file__
+          print(where)
+          assert "site-packages" in where, "the smoke test must import the installed wheel, not the checkout"
+          PY
+          wheel-venv/bin/python "$GITHUB_WORKSPACE/examples/quickstart.py"
+          wheel-venv/bin/participation-router "$GITHUB_WORKSPACE/chats/"
+
+  adapter-elizaos:
+    name: elizaOS bridge (offline)
+    # Runs the real Node bridge with the model call replaced by canned replies (tests/test_adapter_elizaos.py).
+    # No model API is called. npm install scripts are not run.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+      - name: Install
+        run: |
+          python -m pip install -e '.[dev]'
+          npm ci --ignore-scripts --no-audit --no-fund --prefix adapters/elizaos
+      - name: The pinned elizaOS packages are installed
+        # Without them the bridge tests skip, and the job would pass without testing anything.
+        run: test -d adapters/elizaos/node_modules/@elizaos/core
+      - name: Bridge tests
+        run: pytest -q -rs tests/test_adapter_elizaos.py

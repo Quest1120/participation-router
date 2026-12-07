@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_0", "text": "Oh like the Wayback Machine that archival service"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_1", "text": "Yes exactly that one but I’m not sure it’ll have everything"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "AGENT", "text": "Actually the Wayback Machine can be quite useful it archives web pages and might have saved the image you’re looking for but it depends on whether Yahoo Images was crawled regularly", "sender_is_ai": true}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_0", "text": "But what if it wasn’t saved at all do we just give up then"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_1", "text": "I’d hate to think that there’s just no way to find what we need"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "AGENT", "text": "There’s still hope if you remember the specific keywords or the page where the image was located you can try searching for that", "sender_is_ai": true}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_0", "text": "That makes sense but even then can we rely on search engines to pick up something that might be buried"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_1", "text": "Yeah sometimes it feels like you’ll get a million similar images but not the one you want"}

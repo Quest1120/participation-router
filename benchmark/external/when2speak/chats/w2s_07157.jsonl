@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_1", "text": "Have you tried using a VPN a lot of people use those to bypass restrictions"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_2", "text": "But VPNs can be detected by some filters right"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_1", "text": "They can but if you find a good one it can work"}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_0", "text": "What about using a proxy server isn't that another option"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_2", "text": "Proxies can work but they're not always reliable especially if the filter is really strict"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_1", "text": "Yeah it depends on how savvy your IT team is"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_2", "text": "I think if it's built in from a school or work then the only way around it is to find the range of IPs it uses and pick one that it doesn't but the chance of that happening is slim to none"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_0", "text": "That makes sense I just wonder if there's a more straightforward way"}

@@ -1,0 +1,28 @@
+{
+ "people": [
+  "Marta"
+ ],
+ "ai_members": [
+  {
+   "name": "Assistant",
+   "handle": "assistant",
+   "description": "the workspace's general assistant",
+   "default": true
+  },
+  {
+   "name": "Analyst",
+   "handle": "analyst",
+   "description": "works with spreadsheets, numbers and charts"
+  },
+  {
+   "name": "Writer",
+   "handle": "writer",
+   "description": "writes messages, emails, posts and documents"
+  },
+  {
+   "name": "Researcher",
+   "handle": "researcher",
+   "description": "looks things up from public sources: markets, competitors, rules and funding"
+  }
+ ]
+}

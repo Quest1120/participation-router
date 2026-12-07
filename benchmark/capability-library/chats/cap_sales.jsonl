@@ -1,0 +1,40 @@
+{"id": "m01", "ts": "2026-11-25T09:02:10", "sender": "Ana", "text": "morning. qbr prep all day today, apologies in advance for the spam 🙃"}
+{"id": "m02", "ts": "2026-11-25T09:05:00", "sender": "Ana", "text": "Revenue by country for July to September, please.", "attachments": ["sales_by_country.xlsx"]}
+{"id": "m03", "ts": "2026-11-25T09:05:30", "sender": "Analyst", "sender_is_ai": true, "text": "On it, reading sales_by_country.xlsx."}
+{"id": "m04", "ts": "2026-11-25T09:06:20", "sender": "Chloe", "text": "Also show Austria on its own.", "open_runs": ["Analyst"]}
+{"id": "m05", "ts": "2026-11-25T09:08:40", "sender": "Analyst", "sender_is_ai": true, "text": "Jul-Sep revenue by country: Germany 1.42M, France 0.88M, Netherlands 0.51M, Switzerland 0.37M, others 0.29M. Austria on its own: 0.19M (it was inside 'others'). Table is in revenue_by_country_q3.xlsx."}
+{"id": "m06", "ts": "2026-11-25T09:09:30", "sender": "Ben", "text": "chloe did harbourline send back the signed renewal yet?"}
+{"id": "m07", "ts": "2026-11-25T09:10:40", "sender": "Chloe", "text": "not yet.. their legal wants another pass on clause 7, chasing them today"}
+{"id": "m08", "ts": "2026-11-25T09:24:00", "sender": "Ana", "text": "Can someone give me the three main points of this?", "attachments": ["partnership_agreement_draft_v3.pdf"]}
+{"id": "m09", "ts": "2026-11-25T09:24:40", "sender": "Writer", "sender_is_ai": true, "text": "Three main points: 1) two-year reseller partnership, exclusive in DACH; 2) 18% margin to the partner, paid quarterly; 3) either side can exit with 90 days' notice."}
+{"id": "m10", "ts": "2026-11-25T09:25:50", "sender": "Ana", "text": "which section has the payment deadlines + late penalty? need the exact amounts"}
+{"id": "m11", "ts": "2026-11-25T09:26:30", "sender": "Writer", "sender_is_ai": true, "text": "Section 6: invoices due within 30 days; 6.3 sets a late penalty of 1.5% per month, capped at 10% of the invoice."}
+{"id": "m12", "ts": "2026-11-25T09:41:00", "sender": "Ben", "text": "", "attachments": ["signed_nda_harbourline.pdf"]}
+{"id": "m13", "ts": "2026-11-25T09:58:00", "sender": "Ana", "text": "Analyst, at the rate we're selling when do we run out of starter kits?", "attachments": ["stock_levels_w47.xlsx"]}
+{"id": "m14", "ts": "2026-11-25T09:58:10", "sender": "Ben", "text": "@writer can you turn these into a proper project report, formal tone", "attachments": ["pilot_notes_raw.docx", "pilot_timeline.png"]}
+{"id": "m15", "ts": "2026-11-25T09:58:45", "sender": "Writer", "sender_is_ai": true, "text": "Draft is up: pilot_report_draft.docx, 4 pages (background, timeline, results, next steps)."}
+{"id": "m16", "ts": "2026-11-25T09:59:20", "sender": "Analyst", "sender_is_ai": true, "text": "At about 38 kits a day the 530 left run out around Dec 9. Reorder lead time is 10 days, so the order needs to go out this week."}
+{"id": "m17", "ts": "2026-11-25T10:00:10", "sender": "Ben", "text": "make it 2 pages max, drop the background bit"}
+{"id": "m18", "ts": "2026-11-25T10:01:00", "sender": "Writer", "sender_is_ai": true, "text": "Cut to 2 pages, background removed: pilot_report_draft_v2.docx."}
+{"id": "m19", "ts": "2026-11-25T10:14:00", "sender": "Dev", "text": "@Writer draft a note to the packaging supplier asking for an updated delivery date on the kits. polite but firm"}
+{"id": "m20", "ts": "2026-11-25T10:14:50", "sender": "Writer", "sender_is_ai": true, "text": "Draft: \"Hi Marta, could you confirm an updated delivery date for PO 2271 (starter kit packaging)? We expect to run out of stock around Dec 9, so we need a firm date by Friday. Thanks, Dev\""}
+{"id": "m21", "ts": "2026-11-25T10:16:30", "sender": "Dev", "text": "@Ben ok if I send this as is? it mentions the dec 9 stockout"}
+{"id": "m22", "ts": "2026-11-25T10:18:00", "sender": "Ben", "text": "approved 👍 send it", "quote_of": "m21"}
+{"id": "m23", "ts": "2026-11-25T10:31:00", "sender": "Ben", "text": "can someone get rid of the duplicate customers in here, it's a mess", "attachments": ["crm_export_nov.csv"]}
+{"id": "m24", "ts": "2026-11-25T10:32:20", "sender": "Analyst", "sender_is_ai": true, "text": "Done: removed 212 exact duplicates, see crm_export_nov_clean.csv. 9 pairs share an email but have different company names. Merge each pair into the newer record, or leave both?"}
+{"id": "m25", "ts": "2026-11-25T10:33:10", "sender": "Chloe", "text": "dev can you summarise where we are on kestrel for me before the 11:30?"}
+{"id": "m26", "ts": "2026-11-25T10:33:50", "sender": "Ben", "text": "merge into the newer one"}
+{"id": "m27", "ts": "2026-11-25T10:34:30", "sender": "Analyst", "sender_is_ai": true, "text": "Merged the 9 pairs into the newer records. 3,418 customers left."}
+{"id": "m28", "ts": "2026-11-25T10:35:30", "sender": "Dev", "text": "yep. short version: they want net 60, we offered net 45, waiting on their cfo"}
+{"id": "m29", "ts": "2026-11-25T10:52:00", "sender": "Dev", "text": "anyone able to boil this down to a few bullets? got 5 min before I dial in", "attachments": ["kestrel_call_notes.pdf"]}
+{"id": "m30", "ts": "2026-11-25T10:52:40", "sender": "Captain", "sender_is_ai": true, "text": "- Kestrel wants net 60, we offered net 45\n- Their CFO signs off, decision expected next week\n- They asked for a 3-year price lock\n- Open question: onboarding in January or March"}
+{"id": "m31", "ts": "2026-11-25T10:54:10", "sender": "Chloe", "text": "tbh Captain's bullets are better than the notes I took on that call 😂"}
+{"id": "m32", "ts": "2026-11-25T11:05:00", "sender": "Chloe", "text": "need the amounts, dates and vendors pulled out of these for the offsite expense claim", "attachments": ["receipt_01.jpg", "receipt_02.jpg", "receipt_03.jpg"]}
+{"id": "m33", "ts": "2026-11-25T11:05:50", "sender": "Captain", "sender_is_ai": true, "text": "Nov 12, Cafe Linde, 86.40 EUR; Nov 12, CityCab, 23.00 EUR; Nov 13, Hotel Am Park, 412.00 EUR. Total 521.40 EUR."}
+{"id": "m34", "ts": "2026-11-25T11:20:00", "sender": "Ana", "text": "need these five suppliers compared on cost, quality and delivery time before the 2pm", "attachments": ["supplier_quotes_2027.xlsx"]}
+{"id": "m35", "ts": "2026-11-25T11:21:30", "sender": "Analyst", "sender_is_ai": true, "text": "Scored 1-5 on each, equal weights: Nordpack 4.3, Alpenbox 4.0, Kartonia 3.7, Foldwell 3.3, Brightpack 2.7. Details in supplier_scores.xlsx."}
+{"id": "m36", "ts": "2026-11-25T11:24:00", "sender": "Ana", "text": "Reviewer can you double check the Analyst's scores, Brightpack coming last looks off to me"}
+{"id": "m37", "ts": "2026-11-25T11:25:10", "sender": "Reviewer", "sender_is_ai": true, "text": "Checked supplier_scores.xlsx: Brightpack's delivery time was read as 21 weeks instead of 21 days. Corrected it scores 3.7, tied third with Kartonia. The other four are right."}
+{"id": "m38", "ts": "2026-11-25T11:40:00", "sender": "Chloe", "text": "anyone free to cover the 2pm kestrel demo? I'm double booked with harbourline legal"}
+{"id": "m39", "ts": "2026-11-25T11:41:10", "sender": "Dev", "text": "I can take it, send me the dial-in"}
+{"id": "m40", "ts": "2026-11-25T11:42:30", "sender": "Chloe", "text": "thx!! fyi their procurement alias is analyst@kestrel.example.com now, the old one bounces"}

@@ -1,0 +1,120 @@
+{
+ "about": "The decision-model judge on the four development sets, recomputed from the saved runs in this folder by rescore.py, with no model call. right_choice_only uses the choice question alone; right_with_also adds the members whose yes probability reached 0.975; right_at gives the same count at other thresholds (1.01 = never).",
+ "all": {
+  "messages": 348,
+  "judged": 267,
+  "answered_judged": 267,
+  "unanswered": 0,
+  "calls": 801,
+  "errors_first_run": 0,
+  "errors_all_runs": 0,
+  "error_reasons": {},
+  "stable_answered": 348,
+  "right_with_also": 317,
+  "right_choice_only": 300,
+  "right_at": {
+   "0.9": 311,
+   "0.95": 316,
+   "0.975": 317,
+   "0.99": 314,
+   "1.01": 300
+  },
+  "share_with_also": 91.1,
+  "share_choice_only": 86.2,
+  "stable_share_answered": 100.0
+ },
+ "by_set": {
+  "cap": {
+   "messages": 126,
+   "judged": 95,
+   "answered_judged": 95,
+   "unanswered": 0,
+   "calls": 285,
+   "errors_first_run": 0,
+   "errors_all_runs": 0,
+   "error_reasons": {},
+   "stable_answered": 126,
+   "right_with_also": 119,
+   "right_choice_only": 118,
+   "right_at": {
+    "0.9": 117,
+    "0.95": 119,
+    "0.975": 119,
+    "0.99": 118,
+    "1.01": 118
+   },
+   "share_with_also": 94.4,
+   "share_choice_only": 93.7,
+   "stable_share_answered": 100.0
+  },
+  "practice": {
+   "messages": 29,
+   "judged": 17,
+   "answered_judged": 17,
+   "unanswered": 0,
+   "calls": 51,
+   "errors_first_run": 0,
+   "errors_all_runs": 0,
+   "error_reasons": {},
+   "stable_answered": 29,
+   "right_with_also": 29,
+   "right_choice_only": 29,
+   "right_at": {
+    "0.9": 29,
+    "0.95": 29,
+    "0.975": 29,
+    "0.99": 29,
+    "1.01": 29
+   },
+   "share_with_also": 100.0,
+   "share_choice_only": 100.0,
+   "stable_share_answered": 100.0
+  },
+  "solo": {
+   "messages": 76,
+   "judged": 64,
+   "answered_judged": 64,
+   "unanswered": 0,
+   "calls": 192,
+   "errors_first_run": 0,
+   "errors_all_runs": 0,
+   "error_reasons": {},
+   "stable_answered": 76,
+   "right_with_also": 68,
+   "right_choice_only": 66,
+   "right_at": {
+    "0.9": 68,
+    "0.95": 68,
+    "0.975": 68,
+    "0.99": 67,
+    "1.01": 66
+   },
+   "share_with_also": 89.5,
+   "share_choice_only": 86.8,
+   "stable_share_answered": 100.0
+  },
+  "nq": {
+   "messages": 117,
+   "judged": 91,
+   "answered_judged": 91,
+   "unanswered": 0,
+   "calls": 273,
+   "errors_first_run": 0,
+   "errors_all_runs": 0,
+   "error_reasons": {},
+   "stable_answered": 117,
+   "right_with_also": 101,
+   "right_choice_only": 87,
+   "right_at": {
+    "0.9": 97,
+    "0.95": 100,
+    "0.975": 101,
+    "0.99": 100,
+    "1.01": 87
+   },
+   "share_with_also": 86.3,
+   "share_choice_only": 74.4,
+   "stable_share_answered": 100.0
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "people": [
+  "Speaker_1",
+  "Speaker_2",
+  "Speaker_3",
+  "Speaker_5",
+  "Speaker_0",
+  "Speaker_4"
+ ],
+ "ai_members": [
+  {
+   "name": "AGENT",
+   "handle": "agent",
+   "description": "the group chat's AI assistant",
+   "default": true
+  }
+ ]
+}

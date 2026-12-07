@@ -1,0 +1,5 @@
+# Aurelio Labs semantic-router adapter (src/participation_router/adapters/aurelio.py).
+# Install into the repo venv: uv pip install -p .venv -r adapters/aurelio/requirements.txt
+semantic-router==1.1.2
+openai==2.54.0
+tiktoken==0.14.0

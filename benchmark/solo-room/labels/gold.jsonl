@@ -1,0 +1,76 @@
+{"chat": "solo_new", "id": "m01", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m03", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m05", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m06", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Analyst", "Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m08", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m10", "situation": "WIP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m12", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m14", "situation": "WHI", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m16", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m18", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m20", "situation": "NOC", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m22", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m24", "situation": "ADR", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m27", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m29", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m30", "situation": "WHI", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m32", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m34", "situation": "NOC", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m35", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m36", "situation": "ABT", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m37", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m39", "situation": "COR", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "majority", "note": ""}
+{"chat": "solo_new", "id": "m40", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Analyst", "Writer"]}, "source": "majority", "note": ""}
+{"chat": "solo_new", "id": "m42", "situation": "COR", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m44", "situation": "WHI", "answer": {"kind": "one_of", "members": ["Assistant", "Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "solo_new", "id": "m46", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m01", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m03", "situation": "WIP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m05", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m06", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m08", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m09", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m10", "situation": "WHI", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m12", "situation": "WHI", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m14", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m15", "situation": "COR", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m16", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m18", "situation": "NOC", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m19", "situation": "OPN", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m20", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m22", "situation": "ADR", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m25", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m27", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m29", "situation": "COR", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m30", "situation": "COR", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m32", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m34", "situation": "ABT", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m35", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m37", "situation": "WHI", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m39", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m41", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_work", "id": "m43", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m01", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m03", "situation": "WHI", "answer": {"kind": "one_of", "members": ["小数"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m05", "situation": "WIP", "answer": {"kind": "one_of", "members": ["小数"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m07", "situation": "FUP", "answer": {"kind": "one_of", "members": ["小数"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m09", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m10", "situation": "WHI", "answer": {"kind": "one_of", "members": ["阿文"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m12", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m13", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m14", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m16", "situation": "WHI", "answer": {"kind": "one_of", "members": ["阿画"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m18", "situation": "ADR", "answer": {"kind": "one_of", "members": ["阿文"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m20", "situation": "WIP", "answer": {"kind": "one_of", "members": ["阿画"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m22", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m23", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m25", "situation": "OPN", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m26", "situation": "ADR", "answer": {"kind": "one_of", "members": ["小数"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m28", "situation": "ABT", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m29", "situation": "WHI", "answer": {"kind": "all_of", "members": ["小数", "阿文"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m32", "situation": "FUP", "answer": {"kind": "one_of", "members": ["阿文"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m34", "situation": "COR", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m35", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m37", "situation": "COR", "answer": {"kind": "all_of", "members": ["Assistant", "阿文"]}, "source": "majority", "note": ""}
+{"chat": "solo_zh", "id": "m39", "situation": "NOC", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "solo_zh", "id": "m40", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}

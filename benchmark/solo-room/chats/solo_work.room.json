@@ -1,0 +1,28 @@
+{
+ "people": [
+  "Nora"
+ ],
+ "ai_members": [
+  {
+   "name": "Assistant",
+   "handle": "assistant",
+   "description": "your general assistant",
+   "default": true
+  },
+  {
+   "name": "Analyst",
+   "handle": "analyst",
+   "description": "works with spreadsheets, numbers and charts"
+  },
+  {
+   "name": "Writer",
+   "handle": "writer",
+   "description": "writes emails, proposals and documents"
+  },
+  {
+   "name": "Researcher",
+   "handle": "researcher",
+   "description": "looks things up on the web: companies, markets, prices"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_1", "text": "I think there are websites that can give you a blue book value, which could help you figure that out"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_0", "text": "Right, but which website? There are so many, and I have no clue how to distinguish a credible source from a sketchy one"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "AGENT", "text": "You might consider using www.bb.com It is generally recognized for providing accurate assessments of used vehicle values, accommodating factors such as condition, year, model, and additional customizable questions", "sender_is_ai": true}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_1", "text": "Really, www.bb.com? That's the best, huh?"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "AGENT", "text": "Indeed, it offers a structured approximation by allowing you to specify criteria specific to your truck, such as model, year, and condition level This helps in acquiring a more precise value assessment", "sender_is_ai": true}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_1", "text": "Fair point, good to get a focused estimate then"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_0", "text": "And about adjustments for specific damages, how should that be approached in valuation?"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_1", "text": "Mostly, you'd look out for major points like engine condition, bodywork, mileage—that kind of thing I guess the more detailed the input, the more accurate the quote"}

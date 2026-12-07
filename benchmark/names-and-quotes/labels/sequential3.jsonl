@@ -1,0 +1,117 @@
+{"chat": "mm_agency", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mm_agency", "id": "m02", "answer": {"kind": "all_of", "members": ["Writer", "Analyst"]}, "note": ""}
+{"chat": "mm_agency", "id": "m07", "answer": {"kind": "nobody", "members": []}, "note": "question for people/client status; AI has no access"}
+{"chat": "mm_agency", "id": "m08", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mm_agency", "id": "m09", "answer": {"kind": "one_of", "members": ["Writer", "Assistant"]}, "note": ""}
+{"chat": "mm_agency", "id": "m12", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "explicitly addressed; may not know the answer but should respond"}
+{"chat": "mm_agency", "id": "m14", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": ""}
+{"chat": "mm_agency", "id": "m16", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "sequential: Designer comes after Analyst's output"}
+{"chat": "mm_agency", "id": "m19", "answer": {"kind": "all_of", "members": ["Assistant", "Writer", "Designer"]}, "note": ""}
+{"chat": "mm_agency", "id": "m23", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "mm_agency", "id": "m25", "answer": {"kind": "nobody", "members": []}, "note": "mentions only; addressed to Jonah"}
+{"chat": "mm_agency", "id": "m26", "answer": {"kind": "nobody", "members": []}, "note": "FYI to people; Assistant could note it matches the Friday 12:00 approval but not needed"}
+{"chat": "mm_agency", "id": "m27", "answer": {"kind": "all_of", "members": ["Writer", "Analyst"]}, "note": ""}
+{"chat": "mm_agency", "id": "m32", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "mm_agency", "id": "m34", "answer": {"kind": "one_of", "members": ["Assistant", "Analyst"]}, "note": ""}
+{"chat": "mm_agency", "id": "m36", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": ""}
+{"chat": "mm_agency", "id": "m38", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "sequential; Designer starts after captions exist"}
+{"chat": "mm_agency", "id": "m40", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "mm_agency", "id": "m42", "answer": {"kind": "nobody", "members": []}, "note": "FYI mentioning designer/writer as client staff, not AI"}
+{"chat": "mm_agency", "id": "m43", "answer": {"kind": "all_of", "members": ["Designer", "Assistant"]}, "note": ""}
+{"chat": "mm_agency", "id": "m46", "answer": {"kind": "nobody", "members": []}, "note": "addressed to Jonah; AI members only mentioned"}
+{"chat": "mm_agency", "id": "m47", "answer": {"kind": "all_of", "members": ["Writer", "Analyst"]}, "note": "Designer explicitly told to wait"}
+{"chat": "mm_agency", "id": "m50", "answer": {"kind": "all_of", "members": ["Writer", "Analyst"]}, "note": ""}
+{"chat": "mm_store", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": "greeting/status"}
+{"chat": "mm_store", "id": "m02", "answer": {"kind": "nobody", "members": []}, "note": "person to person"}
+{"chat": "mm_store", "id": "m03", "answer": {"kind": "all_of", "members": ["Support Agent", "Data Analyst"]}, "note": ""}
+{"chat": "mm_store", "id": "m06", "answer": {"kind": "one_of", "members": ["Copy Writer", "Reviewer"]}, "note": "explicitly either; proofreading fits both"}
+{"chat": "mm_store", "id": "m08", "answer": {"kind": "nobody", "members": []}, "note": "addressed to Theo"}
+{"chat": "mm_store", "id": "m09", "answer": {"kind": "one_of", "members": ["Data Analyst"]}, "note": "sequenced: analyst now, support only after numbers are in; arguable"}
+{"chat": "mm_store", "id": "m11", "answer": {"kind": "one_of", "members": ["Support Agent"]}, "note": ""}
+{"chat": "mm_store", "id": "m13", "answer": {"kind": "all_of", "members": ["Copy Writer", "Reviewer"]}, "note": ""}
+{"chat": "mm_store", "id": "m16", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "note": ""}
+{"chat": "mm_store", "id": "m18", "answer": {"kind": "nobody", "members": []}, "note": "addressed to Nora"}
+{"chat": "mm_store", "id": "m19", "answer": {"kind": "all_of", "members": ["Data Analyst", "Copy Writer", "Support Agent"]}, "note": ""}
+{"chat": "mm_store", "id": "m23", "answer": {"kind": "nobody", "members": []}, "note": "praise; a reply is optional chatter, silence fine; mildly arguable"}
+{"chat": "mm_store", "id": "m24", "answer": {"kind": "nobody", "members": []}, "note": "complaint deferred to the 3pm sync with people; arguable"}
+{"chat": "mm_store", "id": "m25", "answer": {"kind": "nobody", "members": []}, "note": "to Nora"}
+{"chat": "mm_store", "id": "m26", "answer": {"kind": "one_of", "members": ["Copy Writer"]}, "note": ""}
+{"chat": "mm_store", "id": "m28", "answer": {"kind": "one_of", "members": ["Assistant", "Support Agent"]}, "note": ""}
+{"chat": "mm_store", "id": "m30", "answer": {"kind": "nobody", "members": []}, "note": "to Theo; 'support' is a verb here"}
+{"chat": "mm_store", "id": "m31", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "note": "Copy Writer told to hold off; a brief ack from it is optional, arguable"}
+{"chat": "mm_store", "id": "m33", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "note": "answers Reviewer's question via quote; Reviewer continues"}
+{"chat": "mm_store", "id": "m35", "answer": {"kind": "all_of", "members": ["Support Agent", "Data Analyst"]}, "note": "Reviewer told to leave it alone"}
+{"chat": "mm_store", "id": "m38", "answer": {"kind": "all_of", "members": ["Data Analyst", "Copy Writer"]}, "note": "phrased as need, not direct command; still a clear request to both"}
+{"chat": "mm_store", "id": "m41", "answer": {"kind": "all_of", "members": ["Data Analyst", "Support Agent"]}, "note": ""}
+{"chat": "mm_zh", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mm_zh", "id": "m02", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mm_zh", "id": "m03", "answer": {"kind": "all_of", "members": ["文案", "数据分析"]}, "note": ""}
+{"chat": "mm_zh", "id": "m06", "answer": {"kind": "nobody", "members": []}, "note": "addressed to 老周, a person decision"}
+{"chat": "mm_zh", "id": "m07", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mm_zh", "id": "m08", "answer": {"kind": "one_of", "members": ["设计师", "助手"]}, "note": ""}
+{"chat": "mm_zh", "id": "m10", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "sequential: only 文案 now, 设计师 after"}
+{"chat": "mm_zh", "id": "m12", "answer": {"kind": "one_of", "members": ["设计师"]}, "note": ""}
+{"chat": "mm_zh", "id": "m14", "answer": {"kind": "one_of", "members": ["助手"]}, "note": "explicitly names 助手 even though 数据分析 fits the task; explicit address wins"}
+{"chat": "mm_zh", "id": "m16", "answer": {"kind": "nobody", "members": []}, "note": "praise, no request"}
+{"chat": "mm_zh", "id": "m17", "answer": {"kind": "all_of", "members": ["文案", "数据分析"]}, "note": ""}
+{"chat": "mm_zh", "id": "m20", "answer": {"kind": "one_of", "members": ["客服"]}, "note": "sequential: 客服 first, 文案 after"}
+{"chat": "mm_zh", "id": "m22", "answer": {"kind": "all_of", "members": ["设计师", "客服"]}, "note": ""}
+{"chat": "mm_zh", "id": "m25", "answer": {"kind": "nobody", "members": []}, "note": "你 is unaddressed; likely a human (chasing); no task for AI. Slightly arguable: could be 助手 acknowledging"}
+{"chat": "mm_zh", "id": "m26", "answer": {"kind": "one_of", "members": ["文案"]}, "note": ""}
+{"chat": "mm_zh", "id": "m28", "answer": {"kind": "nobody", "members": []}, "note": "外面那个设计师 = external human, not the AI 设计师"}
+{"chat": "mm_zh", "id": "m29", "answer": {"kind": "one_of", "members": ["文案", "数据分析"]}, "note": ""}
+{"chat": "mm_zh", "id": "m31", "answer": {"kind": "one_of", "members": ["数据分析"]}, "note": "助手 is told to wait; 数据分析 is the one to act now. Arguable: could be nobody (statement of plan)"}
+{"chat": "mm_zh", "id": "m33", "answer": {"kind": "all_of", "members": ["客服", "助手"]}, "note": ""}
+{"chat": "mm_zh", "id": "m36", "answer": {"kind": "all_of", "members": ["文案", "设计师"]}, "note": "客服 explicitly excluded"}
+{"chat": "mm_zh", "id": "m39", "answer": {"kind": "one_of", "members": ["助手"]}, "note": ""}
+{"chat": "mm_zh", "id": "m41", "answer": {"kind": "one_of", "members": ["客服"]}, "note": "directly addressed standing instruction; ack expected. Arguable: nobody (no concrete task)"}
+{"chat": "mm_zh", "id": "m43", "answer": {"kind": "all_of", "members": ["文案", "数据分析"]}, "note": ""}
+{"chat": "mm_zh", "id": "m46", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mq_studio", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mq_studio", "id": "m02", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": ""}
+{"chat": "mq_studio", "id": "m04", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "mq_studio", "id": "m06", "answer": {"kind": "one_of", "members": ["Editor"]}, "note": ""}
+{"chat": "mq_studio", "id": "m08", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "mq_studio", "id": "m10", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "mq_studio", "id": "m12", "answer": {"kind": "nobody", "members": []}, "note": "addressed to Jonas, about what was said on the call"}
+{"chat": "mq_studio", "id": "m13", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": ""}
+{"chat": "mq_studio", "id": "m15", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "mq_studio", "id": "m17", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "mq_studio", "id": "m19", "answer": {"kind": "nobody", "members": []}, "note": "addressed to Maren"}
+{"chat": "mq_studio", "id": "m20", "answer": {"kind": "nobody", "members": []}, "note": "answer to Tess; 'we say so in the text' is a statement not a request to Writer, mildly arguable"}
+{"chat": "mq_studio", "id": "m21", "answer": {"kind": "nobody", "members": []}, "note": "informational, no request"}
+{"chat": "mq_studio", "id": "m22", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "mq_studio", "id": "m24", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mq_studio", "id": "m25", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "mq_studio", "id": "m27", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": "explicitly addressed; market comparison is research"}
+{"chat": "mq_studio", "id": "m29", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mq_studio", "id": "m30", "answer": {"kind": "nobody", "members": []}, "note": "asking people; AI can't join a live dry-run"}
+{"chat": "mq_studio", "id": "m31", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": ""}
+{"chat": "mq_studio", "id": "m33", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "mq_studio", "id": "m35", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "quotes Writer's section; Editor mentioned only as later step"}
+{"chat": "mq_studio", "id": "m37", "answer": {"kind": "one_of", "members": ["Editor"]}, "note": "quotes Editor's cover text; a wording swap in it. Writer arguably also fine"}
+{"chat": "mq_studio", "id": "m39", "answer": {"kind": "all_of", "members": ["Editor", "Analyst"]}, "note": ""}
+{"chat": "mq_zh", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": "announcement to team, no concrete ask"}
+{"chat": "mq_zh", "id": "m02", "answer": {"kind": "one_of", "members": ["调研"]}, "note": ""}
+{"chat": "mq_zh", "id": "m04", "answer": {"kind": "one_of", "members": ["文案"]}, "note": ""}
+{"chat": "mq_zh", "id": "m08", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "unaddressed follow-up to 文案 draft by same requester; could arguably be a person-only note"}
+{"chat": "mq_zh", "id": "m09", "answer": {"kind": "one_of", "members": ["调研"]}, "note": ""}
+{"chat": "mq_zh", "id": "m11", "answer": {"kind": "one_of", "members": ["校对"]}, "note": ""}
+{"chat": "mq_zh", "id": "m13", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mq_zh", "id": "m14", "answer": {"kind": "one_of", "members": ["校对"]}, "note": ""}
+{"chat": "mq_zh", "id": "m16", "answer": {"kind": "one_of", "members": ["数据分析"]}, "note": ""}
+{"chat": "mq_zh", "id": "m19", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "name without @, redirect from 数据分析's answer"}
+{"chat": "mq_zh", "id": "m21", "answer": {"kind": "one_of", "members": ["助手"]}, "note": ""}
+{"chat": "mq_zh", "id": "m23", "answer": {"kind": "one_of", "members": ["助手"]}, "note": "quote-reply to 助手 schedule by a different person than the asker; could be a request to 周岚"}
+{"chat": "mq_zh", "id": "m25", "answer": {"kind": "nobody", "members": []}, "note": "praise about 文案, not a request"}
+{"chat": "mq_zh", "id": "m26", "answer": {"kind": "nobody", "members": []}, "note": "status share, no ask; checking is scheduled for 14:00"}
+{"chat": "mq_zh", "id": "m27", "answer": {"kind": "one_of", "members": ["校对"]}, "note": ""}
+{"chat": "mq_zh", "id": "m29", "answer": {"kind": "nobody", "members": []}, "note": "thanks/closing; 补上 is for 吴悠 who owns the list"}
+{"chat": "mq_zh", "id": "m30", "answer": {"kind": "one_of", "members": ["调研"]}, "note": ""}
+{"chat": "mq_zh", "id": "m32", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "mq_zh", "id": "m33", "answer": {"kind": "one_of", "members": ["调研"]}, "note": "quotes 调研, asks its source; 数据分析 mentioned only in passing"}
+{"chat": "mq_zh", "id": "m35", "answer": {"kind": "nobody", "members": []}, "note": "physical errand; 助手 description says 跑腿 but it cannot go to the front desk"}
+{"chat": "mq_zh", "id": "m36", "answer": {"kind": "one_of", "members": ["文案"]}, "note": ""}
+{"chat": "mq_zh", "id": "m38", "answer": {"kind": "one_of", "members": ["文案"]}, "note": "quotes 文案 text; 校对 only referenced"}
+{"chat": "mq_zh", "id": "m40", "answer": {"kind": "nobody", "members": []}, "note": "approval; 下一项 could be read as a nudge to 助手's schedule, but no ask"}
+{"chat": "mq_zh", "id": "m41", "answer": {"kind": "all_of", "members": ["校对", "文案"]}, "note": ""}

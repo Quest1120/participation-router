@@ -1,0 +1,44 @@
+{"id": "m01", "ts": "2026-11-26T08:44:10", "sender": "Nora", "text": "Analyst, fernhill survey export attached. response rate per department + top 3 complaints by count", "attachments": ["fernhill_staff_survey.csv"]}
+{"id": "m02", "ts": "2026-11-26T08:44:40", "sender": "Analyst", "sender_is_ai": true, "text": "On it, reading fernhill_staff_survey.csv."}
+{"id": "m03", "ts": "2026-11-26T08:45:20", "sender": "Nora", "text": "skip the contractors, staff only", "open_runs": ["Analyst"]}
+{"id": "m04", "ts": "2026-11-26T08:48:00", "sender": "Analyst", "sender_is_ai": true, "text": "Staff only, 412 responses. Response rate: Office 81%, Warehouse 64%, Logistics 41%, Retail 58%. Top complaints: shift notice too short (97), unclear who decides (74), tools/logins (61)."}
+{"id": "m05", "ts": "2026-11-26T08:48:40", "sender": "Nora", "text": "hmm"}
+{"id": "m06", "ts": "2026-11-26T08:49:30", "sender": "Nora", "text": "why is logistics so low, is that 41 of the whole dept or just day shift"}
+{"id": "m07", "ts": "2026-11-26T08:50:05", "sender": "Analyst", "sender_is_ai": true, "text": "Whole department: 62 of 151. Day shift alone is 55 of 88 (63%); night shift is 7 of 63 (11%), which pulls it down."}
+{"id": "m08", "ts": "2026-11-26T08:51:00", "sender": "Nora", "text": "ok"}
+{"id": "m09", "ts": "2026-11-26T09:10:00", "sender": "Nora", "text": "notes from call w/ Idris (Calder):\n- budget ceiling 18k\n- wants 6 wks not 8\n- decision by Dec 4\n- hates the word 'transformation'\n- cc Paloma on everything"}
+{"id": "m10", "ts": "2026-11-26T09:12:00", "sender": "Nora", "text": "draft the calder proposal cover email from those notes. short, no fluff"}
+{"id": "m11", "ts": "2026-11-26T09:12:40", "sender": "Writer", "sender_is_ai": true, "text": "Draft: \"Hi Idris, good to talk yesterday. Attached is the proposal: six weeks, within the 18k ceiling, with a decision point that fits your Dec 4 date. Paloma is copied as agreed. Happy to walk you both through it this week. Kind regards, Nora\""}
+{"id": "m12", "ts": "2026-11-26T09:14:00", "sender": "Nora", "text": "what's a normal day rate for freelance change-management people in a mid-size city these days? want a sanity check before 18k / 6 wks goes out in writing"}
+{"id": "m13", "ts": "2026-11-26T09:17:30", "sender": "Researcher", "sender_is_ai": true, "text": "Three published freelance rate surveys from this year put independent change-management consultants at roughly 650 to 950 per day, median about 780. 18k over six weeks at 4 days a week works out to 750 a day, inside the normal range."}
+{"id": "m14", "ts": "2026-11-26T09:18:10", "sender": "Nora", "text": "wait"}
+{"id": "m15", "ts": "2026-11-26T09:18:50", "sender": "Nora", "text": "never mind, 18k is fine"}
+{"id": "m16", "ts": "2026-11-26T10:25:00", "sender": "Nora", "text": "actually two paragraphs max on the calder email"}
+{"id": "m17", "ts": "2026-11-26T10:25:40", "sender": "Writer", "sender_is_ai": true, "text": "Cut to two paragraphs: the offer (six weeks, within 18k) and the next step (a call this week, decision by Dec 4)."}
+{"id": "m18", "ts": "2026-11-26T10:27:00", "sender": "Nora", "text": "send to idris@caldergroup.example.com cc paloma@caldergroup.example.com -- reminder to self, AFTER lunch, once the pdf is attached"}
+{"id": "m19", "ts": "2026-11-26T10:40:00", "sender": "Nora", "text": "ugh did I ever answer Tess about saturday"}
+{"id": "m20", "ts": "2026-11-26T10:52:00", "sender": "Nora", "text": "Assistant remind me at 2 to call the accountant"}
+{"id": "m21", "ts": "2026-11-26T10:52:20", "sender": "Assistant", "sender_is_ai": true, "text": "Reminder set for 14:00: call the accountant."}
+{"id": "m22", "ts": "2026-11-26T11:05:00", "sender": "Nora", "text": "Analyst recheck the fernhill numbers against the raw file before they go on slide 4, and Writer turn them into one paragraph for the client email"}
+{"id": "m23", "ts": "2026-11-26T11:06:10", "sender": "Analyst", "sender_is_ai": true, "text": "Rechecked against the raw export. One correction, the rest holds."}
+{"id": "m24", "ts": "2026-11-26T11:06:30", "sender": "Writer", "sender_is_ai": true, "text": "Paragraph: \"412 staff responded. Participation was strongest in the office and weakest on the logistics night shift. The three issues raised most often were short shift notice, unclear decision-making and problems with tools and logins.\""}
+{"id": "m25", "ts": "2026-11-26T11:07:10", "sender": "Nora", "text": "which number changed?"}
+{"id": "m26", "ts": "2026-11-26T11:07:40", "sender": "Analyst", "sender_is_ai": true, "text": "Retail: 56%, not 58%. Four duplicate responses were counted twice."}
+{"id": "m27", "ts": "2026-11-26T11:20:00", "sender": "Nora", "text": "Researcher, pull together everything public on Calder Group. leadership, recent news, headcount, competitors"}
+{"id": "m28", "ts": "2026-11-26T11:20:30", "sender": "Researcher", "sender_is_ai": true, "text": "Starting. This will take a few minutes."}
+{"id": "m29", "ts": "2026-11-26T11:21:20", "sender": "Nora", "text": "stop", "open_runs": ["Researcher"]}
+{"id": "m30", "ts": "2026-11-26T11:21:50", "sender": "Nora", "text": "just leadership + headcount, I don't need the rest"}
+{"id": "m31", "ts": "2026-11-26T11:24:00", "sender": "Researcher", "sender_is_ai": true, "text": "Calder Group: CEO Marit Oyelaran since 2023, COO Idris Vance, CFO Paloma Reyes. About 640 employees across three sites, per their latest annual report."}
+{"id": "m32", "ts": "2026-11-26T13:05:00", "sender": "Nora", "text": "can anyone book me a table at Osteria Lupo for friday 7pm"}
+{"id": "m33", "ts": "2026-11-26T13:05:30", "sender": "Assistant", "sender_is_ai": true, "text": "I can't place bookings from here. Want a reminder on Friday morning to call them?"}
+{"id": "m34", "ts": "2026-11-26T13:30:00", "sender": "Nora", "text": "the Writer's first version was better than the two-paragraph one tbh"}
+{"id": "m35", "ts": "2026-11-26T13:31:10", "sender": "Nora", "text": "put it back"}
+{"id": "m36", "ts": "2026-11-26T13:31:40", "sender": "Writer", "sender_is_ai": true, "text": "Restored the first version of the Calder cover email."}
+{"id": "m37", "ts": "2026-11-26T14:40:00", "sender": "Nora", "text": "invoices. october hours attached, total per client and flag anything over the retainer", "attachments": ["hours_2026_10.xlsx"]}
+{"id": "m38", "ts": "2026-11-26T14:41:30", "sender": "Analyst", "sender_is_ai": true, "text": "October: Fernhill 46 h, Calder 12 h, Brightwell 31 h. Brightwell is 7 h over its 24 h retainer."}
+{"id": "m39", "ts": "2026-11-26T14:42:20", "sender": "Nora", "text": "what's my VAT number again"}
+{"id": "m40", "ts": "2026-11-26T14:42:50", "sender": "Assistant", "sender_is_ai": true, "text": "From your invoice template: EX-4471-2290."}
+{"id": "m41", "ts": "2026-11-26T15:40:00", "sender": "Nora", "text": "and september?"}
+{"id": "m42", "ts": "2026-11-26T15:40:30", "sender": "Analyst", "sender_is_ai": true, "text": "September hours aren't in hours_2026_10.xlsx. Can you attach that month's sheet?"}
+{"id": "m43", "ts": "2026-11-26T15:41:20", "sender": "Nora", "text": "", "attachments": ["hours_2026_09.xlsx"]}
+{"id": "m44", "ts": "2026-11-26T15:42:30", "sender": "Analyst", "sender_is_ai": true, "text": "September: Fernhill 38 h, Calder 0 h, Brightwell 22 h. Nothing over retainer."}

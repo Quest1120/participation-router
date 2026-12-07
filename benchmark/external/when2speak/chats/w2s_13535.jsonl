@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_1", "text": "You can open the Control Panel and then go to System It should give you all the details there"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_2", "text": "Right, and if youre using Windows, it will say something like 64-bit Operating System if thats what your system is"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_0", "text": "I see, but does having a 64-bit or 32-bit system make a difference for daily tasks"}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_1", "text": "Absolutely, a 64-bit system can handle more RAM and generally performs better with modern software"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_2", "text": "Yeah, especially if youre planning to run applications that require a lot of memory, like video editing software or games"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_0", "text": "Makes sense, I remember something about processors too Does the type of processor indicate if it's 64-bit"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_1", "text": "Typically, modern processors, especially from manufacturers like AMD or Intel, support 64-bit"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_0", "text": "What if the invoice doesn't say anything about 64-bit"}

@@ -1,0 +1,50 @@
+{
+ "people": [
+  "Nadia",
+  "Owen",
+  "Carmen"
+ ],
+ "ai_members": [
+  {
+   "name": "Captain",
+   "handle": "captain",
+   "description": "the team's general assistant; plans, summarises and coordinates work",
+   "default": true
+  },
+  {
+   "name": "Market Analyst",
+   "handle": "market",
+   "description": "researches markets, competitors and pricing"
+  },
+  {
+   "name": "Customer Insights",
+   "handle": "insights",
+   "description": "synthesises customer interviews, surveys and feedback"
+  },
+  {
+   "name": "Designer",
+   "handle": "designer",
+   "description": "makes posters, page layouts and visual assets"
+  },
+  {
+   "name": "Data Analyst",
+   "handle": "data",
+   "description": "works with spreadsheets, product metrics and charts"
+  },
+  {
+   "name": "Product Manager",
+   "handle": "pm",
+   "description": "scopes features, priorities and roadmap trade-offs"
+  },
+  {
+   "name": "Developer",
+   "handle": "dev",
+   "description": "estimates and explains engineering work"
+  },
+  {
+   "name": "Operations Expert",
+   "handle": "ops",
+   "description": "support load, rollout and process questions"
+  }
+ ]
+}

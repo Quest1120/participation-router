@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_1", "text": "Maybe it's a cookie problem Try disabling the cookie settings and see"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_0", "text": "Nope Tried that too and it's the same story I'm starting to think it might be because we're both trying to access the same site from the same computer"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_1", "text": "That shouldn't really affect it unless the site has some strange single session or IP-based restrictions"}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_0", "text": "But think about it maybe the server gets confused seeing login requests from the same IP within a short time"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_1", "text": "I guess but that would be a pretty poor design for a social networking site"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "AGENT", "text": "In fact sites like hi5 dot com use session cookies to manage user logins which allow multiple users to sign in from the same browser without interference However if you're experiencing issues it could be related to how your individual profiles are set up or a specific technical glitch unrelated to sharing the same IP address", "sender_is_ai": true}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_0", "text": "Really I thought it might be an IP block or something [AGENT] can you elaborate"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_1", "text": "Yeah that sounds off I've never had issues like that even in shared office spaces"}

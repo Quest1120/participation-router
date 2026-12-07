@@ -1,0 +1,35 @@
+{
+ "people": [
+  "老周",
+  "林悦",
+  "吴姐"
+ ],
+ "ai_members": [
+  {
+   "name": "助手",
+   "handle": "助手",
+   "description": "公司的通用助手",
+   "default": true
+  },
+  {
+   "name": "文案",
+   "handle": "文案",
+   "description": "写标题、推送、短信和话术"
+  },
+  {
+   "name": "设计师",
+   "handle": "设计师",
+   "description": "做海报、主图、详情页排版"
+  },
+  {
+   "name": "数据分析",
+   "handle": "数据分析",
+   "description": "处理订单表格、算数据、做图表"
+  },
+  {
+   "name": "客服",
+   "handle": "客服",
+   "description": "整理客户咨询、起草售后回复和自动回复"
+  }
+ ]
+}

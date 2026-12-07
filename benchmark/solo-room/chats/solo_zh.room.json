@@ -1,0 +1,28 @@
+{
+ "people": [
+  "周岚"
+ ],
+ "ai_members": [
+  {
+   "name": "Assistant",
+   "handle": "assistant",
+   "description": "工作区的通用助手，什么都能问",
+   "default": true
+  },
+  {
+   "name": "小数",
+   "handle": "小数",
+   "description": "数据分析：看表格、算数、出图表"
+  },
+  {
+   "name": "阿文",
+   "handle": "阿文",
+   "description": "文案：写 listing、邮件、广告语"
+  },
+  {
+   "name": "阿画",
+   "handle": "阿画",
+   "description": "设计：做主图、海报、修图"
+  }
+ ]
+}

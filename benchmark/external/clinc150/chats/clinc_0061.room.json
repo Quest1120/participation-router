@@ -1,0 +1,53 @@
+{
+ "people": [
+  "User"
+ ],
+ "ai_members": [
+  {
+   "name": "Assistant",
+   "handle": "assistant",
+   "description": "the general assistant: small talk, questions about itself, its own settings, and anything no other member covers",
+   "default": true
+  },
+  {
+   "name": "Banker",
+   "handle": "banker",
+   "description": "bank accounts: balances, transfers, bills and minimum payments, transactions, interest rates, PINs, routing numbers, checks, fraud, frozen or blocked accounts"
+  },
+  {
+   "name": "Cards",
+   "handle": "cards",
+   "description": "credit cards: limits, APR, rewards, lost, damaged or declined cards, replacements and expiry, applications, credit score, international fees"
+  },
+  {
+   "name": "Chef",
+   "handle": "chef",
+   "description": "food and eating out: recipes, ingredients and substitutes, nutrition, cooking times, how long food keeps, meal ideas, restaurant suggestions, reviews, wait times and reservations"
+  },
+  {
+   "name": "Home",
+   "handle": "home",
+   "description": "running the household: shopping and to-do lists, reminders, calendar, smart-home devices, music and playlists, placing and tracking orders"
+  },
+  {
+   "name": "Driver",
+   "handle": "driver",
+   "description": "car and getting around: fuel, tires, oil changes, maintenance, jump starts, mileage, traffic, directions and distances, current location, ride hailing"
+  },
+  {
+   "name": "Travel",
+   "handle": "travel",
+   "description": "trips abroad: flights, hotels, car rental, visas, vaccines, luggage, plug types, time zones, travel alerts and notices, places to visit, exchange rates, translation"
+  },
+  {
+   "name": "Tools",
+   "handle": "tools",
+   "description": "quick tools: time, date, weather, timers, alarms, calculator, unit conversion, definitions, spelling, coin flips and dice, calls and texts, finding the phone, sharing location"
+  },
+  {
+   "name": "HR",
+   "handle": "hr",
+   "description": "work and pay: paid time off, holidays, meetings, payday, direct deposit, taxes and tax forms, income, insurance, retirement accounts"
+  }
+ ]
+}

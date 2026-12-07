@@ -1,0 +1,60 @@
+{
+ "what": "Per test set, how many person messages have a different rule outcome (which rule settles it and whom it picks, or 'needs judge') before and after the rule 3 change, and the ids of those that do. Rules only, no model call. A message counts as changed when either the outcome or the members picked differ.",
+ "code_before": "9a4c04e",
+ "code_after": "e8b6336",
+ "how": "Each message decided with participation_router.router.decide(msg, room, history_before(msg, history)), history being every earlier message of its chat, chats loaded with scoring.load_chats.",
+ "sets": {
+  "chats": {
+   "name": "practice chats",
+   "chats": 4,
+   "person_messages": 38,
+   "quoting": 3,
+   "changed": 0,
+   "changed_ids": []
+  },
+  "benchmark/capability-library/chats": {
+   "name": "capability-library cases",
+   "chats": 5,
+   "person_messages": 126,
+   "quoting": 1,
+   "changed": 0,
+   "changed_ids": []
+  },
+  "benchmark/solo-room/chats": {
+   "name": "one-person chats",
+   "chats": 3,
+   "person_messages": 76,
+   "quoting": 0,
+   "changed": 0,
+   "changed_ids": []
+  },
+  "benchmark/names-and-quotes/chats": {
+   "name": "names-and-quotes cases",
+   "chats": 5,
+   "person_messages": 117,
+   "quoting": 36,
+   "changed": 14,
+   "changed_ids": [
+    "mm_agency m23: rule 3 ['Analyst'] -> needs judge",
+    "mm_agency m40: rule 3 ['Writer'] -> needs judge",
+    "mm_zh m14: rule 3 ['数据分析'] -> needs judge",
+    "mq_studio m06: rule 3 ['Writer'] -> needs judge",
+    "mq_studio m12: rule 3 ['Writer'] -> needs judge",
+    "mq_studio m19: rule 3 ['Analyst'] -> needs judge",
+    "mq_studio m27: rule 3 ['Analyst'] -> needs judge",
+    "mq_studio m33: rule 3 ['Researcher'] -> needs judge",
+    "mq_studio m39: rule 3 ['Writer'] -> needs judge",
+    "mq_zh m11: rule 3 ['文案'] -> needs judge",
+    "mq_zh m13: rule 3 ['文案'] -> needs judge",
+    "mq_zh m30: rule 3 ['助手'] -> needs judge",
+    "mq_zh m36: rule 3 ['校对'] -> needs judge",
+    "mq_zh m41: rule 3 ['数据分析'] -> needs judge"
+   ]
+  }
+ },
+ "other_sets_total": {
+  "person_messages": 240,
+  "quoting": 4,
+  "changed": 0
+ }
+}

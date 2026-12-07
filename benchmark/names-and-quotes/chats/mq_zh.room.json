@@ -1,0 +1,35 @@
+{
+ "people": [
+  "周岚",
+  "陈浩",
+  "吴悠"
+ ],
+ "ai_members": [
+  {
+   "name": "助手",
+   "handle": "助手",
+   "description": "团队的通用助手，排期、整理、跑腿",
+   "default": true
+  },
+  {
+   "name": "调研",
+   "handle": "调研",
+   "description": "查招标公告、行业资料和同类案例"
+  },
+  {
+   "name": "文案",
+   "handle": "文案",
+   "description": "写方案、说明和各类文字稿"
+  },
+  {
+   "name": "数据分析",
+   "handle": "数据分析",
+   "description": "处理表格、报价测算和图表"
+  },
+  {
+   "name": "校对",
+   "handle": "校对",
+   "description": "检查错字、口径不一致和清单漏项"
+  }
+ ]
+}

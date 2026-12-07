@@ -1,0 +1,8 @@
+{
+  "people": ["Maya", "Tom"],
+  "ai_members": [
+    {"name": "Assistant", "handle": "assistant", "description": "the workspace's default assistant", "default": true},
+    {"name": "Research Agent", "handle": "research", "description": "finds and summarises sources"},
+    {"name": "Analyst", "handle": "analyst", "description": "analyses data and builds forecasts"}
+  ]
+}

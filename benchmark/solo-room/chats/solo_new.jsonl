@@ -1,0 +1,46 @@
+{"id": "m01", "ts": "2026-11-26T09:12:05", "sender": "Marta", "text": "hello?"}
+{"id": "m02", "ts": "2026-11-26T09:12:15", "sender": "Assistant", "sender_is_ai": true, "text": "Hi Marta, welcome! I'm the Assistant, the general helper here. Analyst, Writer and Researcher are in this chat too. What would you like to get done?"}
+{"id": "m03", "ts": "2026-11-26T09:13:10", "sender": "Marta", "text": "ok so what can you actually do"}
+{"id": "m04", "ts": "2026-11-26T09:13:25", "sender": "Assistant", "sender_is_ai": true, "text": "Between us: answer questions, crunch spreadsheets and sales numbers, write emails and posts, and look things up online. Just say what you need in plain words, or drop a file in."}
+{"id": "m05", "ts": "2026-11-26T09:14:30", "sender": "Marta", "text": "hmm ok. let me think"}
+{"id": "m06", "ts": "2026-11-26T09:21:00", "sender": "Marta", "text": "so i run a small plant shop and sales have been weird since october, dont really know why"}
+{"id": "m07", "ts": "2026-11-26T09:21:20", "sender": "Analyst", "sender_is_ai": true, "text": "I can dig into that. Can you share a sales export from your till or shop system (csv or excel), ideally August to now?"}
+{"id": "m08", "ts": "2026-11-26T09:23:40", "sender": "Marta", "text": "", "attachments": ["fernhouse_sales_aug-nov.csv"]}
+{"id": "m09", "ts": "2026-11-26T09:23:55", "sender": "Analyst", "sender_is_ai": true, "text": "Got it, reading fernhouse_sales_aug-nov.csv now."}
+{"id": "m10", "ts": "2026-11-26T09:24:15", "sender": "Marta", "text": "oh and ignore the gift cards, those arent real sales", "open_runs": ["Analyst"]}
+{"id": "m11", "ts": "2026-11-26T09:26:50", "sender": "Analyst", "sender_is_ai": true, "text": "Done, gift cards excluded. In-store weekday sales are down 22% since the week of Oct 12. Weekends are flat and online orders are up about 6%. So the dip is weekday walk-ins only."}
+{"id": "m12", "ts": "2026-11-26T09:27:30", "sender": "Marta", "text": "huh. oct 12 is when the roadworks started on our street"}
+{"id": "m13", "ts": "2026-11-26T09:27:50", "sender": "Analyst", "sender_is_ai": true, "text": "That fits the data: the drop starts that exact week and only hits weekday walk-ins, which is what blocked street access would do."}
+{"id": "m14", "ts": "2026-11-26T09:29:10", "sender": "Marta", "text": "can someone write something for our regulars about this? like we're still open, back entrance on Mill Lane"}
+{"id": "m15", "ts": "2026-11-26T09:29:40", "sender": "Writer", "sender_is_ai": true, "text": "Draft: \"Dear valued customers, please be advised that Fernhouse remains open during the ongoing roadworks. Access is available via our rear entrance on Mill Lane. We appreciate your continued patronage.\""}
+{"id": "m16", "ts": "2026-11-26T09:31:00", "sender": "Marta", "text": "too formal. we're a plant shop not a bank lol"}
+{"id": "m17", "ts": "2026-11-26T09:31:25", "sender": "Writer", "sender_is_ai": true, "text": "Fair! Try: \"Yes, the street's a mess. No, we haven't closed! Sneak in through the back door on Mill Lane, the plants miss you. 🌿\""}
+{"id": "m18", "ts": "2026-11-26T09:40:00", "sender": "Marta", "text": "whats the difference between you three.. four? who do i ask for what"}
+{"id": "m19", "ts": "2026-11-26T09:40:20", "sender": "Assistant", "sender_is_ai": true, "text": "Analyst for numbers and spreadsheets, Writer for anything that needs wording, Researcher for looking things up, me for everything else. You can just ask and the right one picks it up, or type @ and a name (like @analyst) to pick one yourself."}
+{"id": "m20", "ts": "2026-11-26T09:41:30", "sender": "Marta", "text": "so i just type @writer and then the thing?"}
+{"id": "m21", "ts": "2026-11-26T09:41:40", "sender": "Assistant", "sender_is_ai": true, "text": "Exactly. @ plus the name, then your request, all in one message."}
+{"id": "m22", "ts": "2026-11-26T09:42:10", "sender": "Marta", "text": "@researcher is there a grant or something for shops hit by roadworks? we're in Aldbury district"}
+{"id": "m23", "ts": "2026-11-26T09:44:30", "sender": "Researcher", "sender_is_ai": true, "text": "Yes: Aldbury District runs a Business Disruption Relief scheme, up to 2,500 for shops that can show a sales drop of 15% or more during council works. Applications close Dec 11. Form: https://aldbury.example.com/disruption-relief"}
+{"id": "m24", "ts": "2026-11-26T09:46:20", "sender": "Marta", "text": "@writer can you help me fill in the application? and @analyst i think they'll want the numbers"}
+{"id": "m25", "ts": "2026-11-26T09:46:45", "sender": "Analyst", "sender_is_ai": true, "text": "Summary table for the form is in fernhouse_weekday_sales_summary.xlsx: weekly in-store sales, 8 weeks before vs 6 weeks since Oct 12."}
+{"id": "m26", "ts": "2026-11-26T09:47:20", "sender": "Writer", "sender_is_ai": true, "text": "Draft answers for sections 1 to 3 (business details, impact, amount requested) are in relief_application_draft.docx. I used the 22% figure in the impact section."}
+{"id": "m27", "ts": "2026-11-26T09:48:00", "sender": "Marta", "text": "wait is the 22% with or without gift cards"}
+{"id": "m28", "ts": "2026-11-26T09:48:15", "sender": "Analyst", "sender_is_ai": true, "text": "Without. Gift cards are excluded everywhere, including the summary table."}
+{"id": "m29", "ts": "2026-11-26T10:20:00", "sender": "Marta", "text": "", "attachments": ["IMG_4471.jpg"]}
+{"id": "m30", "ts": "2026-11-26T10:20:35", "sender": "Marta", "text": "thats the sign the council put up outside. can it go in the application somewhere"}
+{"id": "m31", "ts": "2026-11-26T10:21:00", "sender": "Writer", "sender_is_ai": true, "text": "Yes, section 4 asks for supporting evidence. I've added IMG_4471.jpg there with a one-line caption in relief_application_draft.docx."}
+{"id": "m32", "ts": "2026-11-26T10:23:00", "sender": "Marta", "text": "unrelated but how do i add Dee (my business partner) to this chat"}
+{"id": "m33", "ts": "2026-11-26T10:23:15", "sender": "Assistant", "sender_is_ai": true, "text": "Open the member list at the top of the chat, choose Invite, and enter her email. She'll see the whole history once she joins."}
+{"id": "m34", "ts": "2026-11-26T10:24:10", "sender": "Marta", "text": "thanks assistant"}
+{"id": "m35", "ts": "2026-11-26T10:31:00", "sender": "Marta", "text": "note to self: order more 12cm terracotta before friday"}
+{"id": "m36", "ts": "2026-11-26T10:44:00", "sender": "Marta", "text": "the analyst thing was honestly more useful than my accountant"}
+{"id": "m37", "ts": "2026-11-26T10:45:20", "sender": "Marta", "text": "analyst can you do the same breakdown but by product category"}
+{"id": "m38", "ts": "2026-11-26T10:45:35", "sender": "Analyst", "sender_is_ai": true, "text": "On it, working from the same csv."}
+{"id": "m39", "ts": "2026-11-26T10:45:50", "sender": "Marta", "text": "actually never mind, the csv doesnt even have categories. forget it", "open_runs": ["Analyst"]}
+{"id": "m40", "ts": "2026-11-26T10:47:00", "sender": "Marta", "text": "@analyst can you make the regulars message shorter, for instagram"}
+{"id": "m41", "ts": "2026-11-26T10:47:15", "sender": "Analyst", "sender_is_ai": true, "text": "That one is Writer's message, and wording is more their thing than mine. Did you mean to ask Writer?"}
+{"id": "m42", "ts": "2026-11-26T10:47:40", "sender": "Marta", "text": "oops yes meant writer"}
+{"id": "m43", "ts": "2026-11-26T10:48:05", "sender": "Writer", "sender_is_ai": true, "text": "Instagram version: \"Roadworks out front, plants out back. 🌿 We're open! Use the Mill Lane door.\""}
+{"id": "m44", "ts": "2026-11-26T10:49:30", "sender": "Marta", "text": "ok last thing. remind me what the grant deadline was?"}
+{"id": "m45", "ts": "2026-11-26T10:49:45", "sender": "Researcher", "sender_is_ai": true, "text": "Dec 11. Applications close that day."}
+{"id": "m46", "ts": "2026-11-26T10:51:00", "sender": "Marta", "text": "great. thanks everyone, this was way better than i expected. closing the laptop, back tomorrow"}

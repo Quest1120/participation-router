@@ -1,0 +1,7 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_0", "text": "My cancer doctor ordered an IGG test when I told him about having a persistent upper respiratory infection"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_1", "text": "That sounds a bit unusual since an IGG test is quite specific What are they looking for with that test"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "AGENT", "text": "An IGG test measures the levels of immunoglobulins which are essentially antibodies in your blood This can indicate how your immune system is responding to pathogens including how it has responded in the past and how it is currently responding", "sender_is_ai": true}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_0", "text": "Oh I see so it checks the antibody levels Does that mean they suspect my immune system might be compromised"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_1", "text": "It might be one of the reasons such tests are often conducted to assess if there is a chronic infection or an immune deficiency going on"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_0", "text": "But why IGG What does that specifically tell the doctor"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_1", "text": "IGG is the most common type of antibody found in the blood and other body fluids It protects against bacterial and viral infections so by measuring its level the doctor can get an idea of your immune system's memory and current defensive capacity"}

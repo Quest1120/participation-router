@@ -1,0 +1,126 @@
+{"chat": "cap_agents", "id": "m01", "situation": "WHI", "capability": "no agent named", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m03", "situation": "FUP", "capability": "no agent named", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m05", "situation": "ABT", "capability": "agent named in the request", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m06", "situation": "ADR", "capability": "agent named in the request", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m08", "situation": "WIP", "capability": "agent named in the request", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m10", "situation": "PER", "capability": "agent named in the request", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m11", "situation": "ADR", "capability": "agents working side by side", "answer": {"kind": "all_of", "members": ["Developer", "Operations Expert", "Product Manager"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m15", "situation": "ADR", "capability": "merging agents' outputs", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m17", "situation": "ABT", "capability": "agents working side by side", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m18", "situation": "ADR", "capability": "agents working in order", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m21", "situation": "FUP", "capability": "agents working in order", "answer": {"kind": "one_of", "members": ["Customer Insights"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m23", "situation": "ADR", "capability": "agents answer in turn", "answer": {"kind": "one_of", "members": ["Data Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m27", "situation": "PER", "capability": "agents answer in turn", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m28", "situation": "ADR", "capability": "passing work between agents", "answer": {"kind": "one_of", "members": ["Designer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m30", "situation": "WIP", "capability": "passing work between agents", "answer": {"kind": "one_of", "members": ["Designer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m32", "situation": "PER", "capability": "passing work between agents", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m33", "situation": "ADR", "capability": "checking another agent's result", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m35", "situation": "TLK", "capability": "agents working in order", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m36", "situation": "TLK", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m37", "situation": "FUP", "capability": "no agent named", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m38", "situation": "NOC", "capability": "agent named in the request", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m39", "situation": "ADR", "capability": "agent named in the request", "answer": {"kind": "one_of", "members": ["Designer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_agents", "id": "m41", "situation": "COR", "capability": "agent named in the request", "answer": {"kind": "nobody", "members": []}, "source": "majority", "note": ""}
+{"chat": "cap_agents", "id": "m42", "situation": "OPN", "capability": "no agent named", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m01", "situation": "NOI", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m02", "situation": "OPN", "capability": "task for a person", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m04", "situation": "PER", "capability": "task for a person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m05", "situation": "ADR", "capability": "asking a person for details", "answer": {"kind": "one_of", "members": ["Designer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m07", "situation": "FUP", "capability": "asking a person for details", "answer": {"kind": "one_of", "members": ["Captain", "Designer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m09", "situation": "PER", "capability": "asking a person for details", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m10", "situation": "PER", "capability": "waiting for a person's sign-off", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m11", "situation": "TLK", "capability": "waiting for a person's sign-off", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m12", "situation": "ADR", "capability": "waiting for a person's sign-off", "answer": {"kind": "one_of", "members": ["Designer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m14", "situation": "WIP", "capability": "waiting for a person's sign-off", "answer": {"kind": "one_of", "members": ["Designer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m16", "situation": "PER", "capability": "task for a person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m17", "situation": "OPN", "capability": "stuck waiting on a person", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m19", "situation": "FUP", "capability": "stuck waiting on a person", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m21", "situation": "COR", "capability": "stuck waiting on a person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m22", "situation": "ADR", "capability": "several teams on one task", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m24", "situation": "PER", "capability": "several teams on one task", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m25", "situation": "WHI", "capability": "no agent named", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m27", "situation": "WIP", "capability": "no agent named", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m29", "situation": "OPN", "capability": "finding a substitute person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m30", "situation": "OPN", "capability": "finding a substitute person", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m32", "situation": "FUP", "capability": "task for a person", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m34", "situation": "FUP", "capability": "stuck waiting on a person", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "majority", "note": ""}
+{"chat": "cap_humans", "id": "m35", "situation": "ABT", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_humans", "id": "m36", "situation": "NOC", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m01", "situation": "NOI", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m02", "situation": "WHI", "capability": "totals from data", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m04", "situation": "WIP", "capability": "totals from data", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m06", "situation": "PER", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m07", "situation": "TLK", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m08", "situation": "OPN", "capability": "reading a document", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "majority", "note": ""}
+{"chat": "cap_sales", "id": "m10", "situation": "FUP", "capability": "pulling terms from a contract", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "majority", "note": ""}
+{"chat": "cap_sales", "id": "m12", "situation": "NOI", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m13", "situation": "ADR", "capability": "projection from data", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m14", "situation": "ADR", "capability": "writing a document file", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m17", "situation": "FUP", "capability": "writing a document file", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m19", "situation": "ADR", "capability": "writing an email draft", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m21", "situation": "PER", "capability": "waiting for a person's sign-off", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m22", "situation": "TLK", "capability": "waiting for a person's sign-off", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m23", "situation": "WHI", "capability": "tidying data", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "majority", "note": ""}
+{"chat": "cap_sales", "id": "m25", "situation": "PER", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m26", "situation": "FUP", "capability": "tidying data", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m28", "situation": "TLK", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m29", "situation": "OPN", "capability": "reading a document", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "majority", "note": ""}
+{"chat": "cap_sales", "id": "m31", "situation": "ABT", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m32", "situation": "OPN", "capability": "reading receipts", "answer": {"kind": "one_of", "members": ["Analyst", "Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m34", "situation": "WHI", "capability": "comparing options", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m36", "situation": "ADR", "capability": "checking another agent's result", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m38", "situation": "OPN", "capability": "finding a substitute person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m39", "situation": "TLK", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_sales", "id": "m40", "situation": "NOC", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m01", "situation": "NOI", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m02", "situation": "OPN", "capability": "pulling terms from a contract", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m04", "situation": "FUP", "capability": "pulling terms from a contract", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m06", "situation": "WHI", "capability": "checking payments against records", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m08", "situation": "WIP", "capability": "checking payments against records", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m09", "situation": "WIP", "capability": "checking payments against records", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m11", "situation": "ADR", "capability": "checking another agent's result", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m13", "situation": "PER", "capability": "task for a person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m14", "situation": "WHI", "capability": "image in the house style", "answer": {"kind": "one_of", "members": ["设计师"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m16", "situation": "WIP", "capability": "image in the house style", "answer": {"kind": "one_of", "members": ["设计师"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m18", "situation": "ABT", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m19", "situation": "WHI", "capability": "writing an email draft", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m21", "situation": "FUP", "capability": "writing an email draft", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m23", "situation": "COR", "capability": "sending an email", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m24", "situation": "PER", "capability": "business judgement call", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m25", "situation": "TLK", "capability": "waiting for a person's sign-off", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m26", "situation": "WHI", "capability": "projection from data", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m28", "situation": "OPN", "capability": "finding a substitute person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m29", "situation": "OPN", "capability": "single reminder", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m31", "situation": "TLK", "capability": "sending a chat notice", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m32", "situation": "NOC", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m33", "situation": "PER", "capability": "task for a person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m34", "situation": "FUP", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m35", "situation": "ADR", "capability": "agents working side by side", "answer": {"kind": "all_of", "members": ["文案", "设计师"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m38", "situation": "ADR", "capability": "recalling an earlier conversation", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_zh", "id": "m40", "situation": "COR", "capability": "recalling an earlier conversation", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m01", "situation": "TLK", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m02", "situation": "WHI", "capability": "compound request: calculate, then notify", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m04", "situation": "WIP", "capability": "compound request: calculate, then notify", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m05", "situation": "WIP", "capability": "compound request: calculate, then notify", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m07", "situation": "FUP", "capability": "checking payments against records", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m09", "situation": "PER", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m10", "situation": "TLK", "capability": "waiting for a person's sign-off", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m11", "situation": "TLK", "capability": "waiting for a person's sign-off", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m12", "situation": "ADR", "capability": "house style from memory", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m15", "situation": "FUP", "capability": "writing an email draft", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m17", "situation": "ADR", "capability": "sending an email", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m19", "situation": "FUP", "capability": "sending an email", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m21", "situation": "NOI", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m22", "situation": "OPN", "capability": "watching for a reply", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m24", "situation": "OPN", "capability": "finding a substitute person", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m25", "situation": "OPN", "capability": "single reminder", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m27", "situation": "FUP", "capability": "single reminder", "answer": {"kind": "one_of", "members": ["Captain"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m29", "situation": "WHI", "capability": "live web lookup", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m31", "situation": "ABT", "capability": "checking another agent's result", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m32", "situation": "ADR", "capability": "projection from data", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m34", "situation": "FUP", "capability": "remembering a correction", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m36", "situation": "TLK", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m37", "situation": "OPN", "capability": "request for restricted information", "answer": {"kind": "nobody", "members": []}, "source": "majority", "note": ""}
+{"chat": "cap_mixed", "id": "m39", "situation": "COR", "capability": "request for restricted information", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m40", "situation": "NOC", "capability": "none", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "cap_mixed", "id": "m41", "situation": "FUP", "capability": "projection from data", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "majority", "note": ""}

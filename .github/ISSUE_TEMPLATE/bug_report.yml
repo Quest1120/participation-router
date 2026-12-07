@@ -1,0 +1,45 @@
+name: Bug report
+description: A crash, a wrong output from a command, or behaviour that differs from the documentation.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a message that was routed to the wrong member (or should have been left alone), use the
+        "Wrong routing decision" template instead. Do not report security problems here: see SECURITY.md.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you ran, what you got, and what you expected. Paste the full error output if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The shortest command or script that shows the problem.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: Output of `git rev-parse --short HEAD`, or the installed package version.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python version and operating system
+      placeholder: Python 3.12, Ubuntu 24.04
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Judge model and endpoint type if a judge was used (never paste an API key), adapter name if one was involved.
+    validations:
+      required: false

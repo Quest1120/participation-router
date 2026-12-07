@@ -1,0 +1,30 @@
+{
+ "people": [
+  "Priya",
+  "Marcus",
+  "Jonah"
+ ],
+ "ai_members": [
+  {
+   "name": "Assistant",
+   "handle": "assistant",
+   "description": "the team's general assistant and coordinator",
+   "default": true
+  },
+  {
+   "name": "Writer",
+   "handle": "writer",
+   "description": "writes copy, emails and briefs"
+  },
+  {
+   "name": "Analyst",
+   "handle": "analyst",
+   "description": "works with spreadsheets, numbers and reports"
+  },
+  {
+   "name": "Designer",
+   "handle": "designer",
+   "description": "makes layouts, images and slides"
+  }
+ ]
+}

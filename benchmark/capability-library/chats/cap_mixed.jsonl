@@ -1,0 +1,41 @@
+{"id": "m01", "ts": "2026-11-25T09:02:10", "sender": "Kexin", "text": "早~ 今天得把 Maple Fund II 的 Q3 distribution close 掉,Friday 前 notice 必须出去 🙏"}
+{"id": "m02", "ts": "2026-11-25T09:04:00", "sender": "Darren", "text": "帮忙算一下 Q3 每个 investor 的 distribution,然后把 payment notice 发了", "attachments": ["maple_fund2_q3_waterfall.xlsx"]}
+{"id": "m03", "ts": "2026-11-25T09:04:35", "sender": "Analyst", "sender_is_ai": true, "text": "收到,先按 waterfall 算每个 LP 的金额。Notice 还没人起草,数字出来后再说。"}
+{"id": "m04", "ts": "2026-11-25T09:05:40", "sender": "Darren", "text": "对了 pref 用 8%,别用去年那个 7", "open_runs": ["Analyst"]}
+{"id": "m05", "ts": "2026-11-25T09:06:20", "sender": "Mei", "text": "also Harbor Trust 那笔 clawback 记得 net 掉", "open_runs": ["Analyst"]}
+{"id": "m06", "ts": "2026-11-25T09:10:30", "sender": "Analyst", "sender_is_ai": true, "text": "算好了:12 个 LP,total $1.84M,pref 8%,Harbor Trust 已 net 掉 clawback。明细在 maple_q3_distributions.xlsx。", "attachments": ["maple_q3_distributions.xlsx"]}
+{"id": "m07", "ts": "2026-11-25T09:11:20", "sender": "Darren", "text": "Lin Family Office 怎么比 Q2 少这么多?"}
+{"id": "m08", "ts": "2026-11-25T09:11:50", "sender": "Analyst", "sender_is_ai": true, "text": "Q2 有一笔 one-off 的 refi proceeds($210K 分到他们头上),Q3 只有 operating cash flow,所以少。"}
+{"id": "m09", "ts": "2026-11-25T09:12:40", "sender": "Mei", "text": "@Darren side letter 里他们那个 fee discount 你核过了没"}
+{"id": "m10", "ts": "2026-11-25T09:13:30", "sender": "Darren", "text": "核过了 没问题。Kexin 数字你 approve 一下?"}
+{"id": "m11", "ts": "2026-11-25T09:14:10", "sender": "Kexin", "text": "approved 👍"}
+{"id": "m12", "ts": "2026-11-25T09:15:00", "sender": "Darren", "text": "@Writer 按我们平时的 notice style 起草 12 封 payment notice,数字用 Analyst 那张表"}
+{"id": "m13", "ts": "2026-11-25T09:15:30", "sender": "Writer", "sender_is_ai": true, "text": "好的,沿用上季度 notice 的格式和 tone,几分钟。"}
+{"id": "m14", "ts": "2026-11-25T09:19:00", "sender": "Writer", "sender_is_ai": true, "text": "12 封 draft 好了,在 maple_q3_notices_draft.docx。", "attachments": ["maple_q3_notices_draft.docx"]}
+{"id": "m15", "ts": "2026-11-25T09:19:50", "sender": "Darren", "text": "第二段太长了 砍一半"}
+{"id": "m16", "ts": "2026-11-25T09:20:20", "sender": "Writer", "sender_is_ai": true, "text": "改好了,第二段现在只留金额、wire date 和联系人。"}
+{"id": "m17", "ts": "2026-11-25T09:21:30", "sender": "Kexin", "text": "Captain 把 approve 过的 notice 发给 investors 吧,cc 我"}
+{"id": "m18", "ts": "2026-11-25T09:21:55", "sender": "Captain", "sender_is_ai": true, "text": "可以,12 封从 ir@example.com 发,cc Kexin。确认一下:用 Writer 刚改完的那版?"}
+{"id": "m19", "ts": "2026-11-25T09:22:20", "sender": "Kexin", "text": "对 最新那版"}
+{"id": "m20", "ts": "2026-11-25T09:23:10", "sender": "Captain", "sender_is_ai": true, "text": "已发出 12 封,全部 delivered。"}
+{"id": "m21", "ts": "2026-11-25T09:23:40", "sender": "Mei", "text": "nice 🎉🎉"}
+{"id": "m22", "ts": "2026-11-25T10:05:00", "sender": "Mei", "text": "谁帮我盯一下 Oakridge 那个 tenant 的邮件,他一回就 ping 我"}
+{"id": "m23", "ts": "2026-11-25T10:05:30", "sender": "Captain", "sender_is_ai": true, "text": "好,我盯着 leasing@example.com 那个 thread,有回复马上 ping 你。"}
+{"id": "m24", "ts": "2026-11-25T10:07:00", "sender": "Darren", "text": "下午谁能去 Oakridge 现场拿一下钥匙?我 3 点有 call 走不开"}
+{"id": "m25", "ts": "2026-11-25T10:20:00", "sender": "Kexin", "text": "提醒我明天早上 9 点 follow up Harbor Trust 的 wire"}
+{"id": "m26", "ts": "2026-11-25T10:20:25", "sender": "Captain", "sender_is_ai": true, "text": "已设好:明天 9:00 提醒 Kexin follow up Harbor Trust wire。"}
+{"id": "m27", "ts": "2026-11-25T10:21:10", "sender": "Kexin", "text": "啊不对 改成 8 点半"}
+{"id": "m28", "ts": "2026-11-25T10:21:30", "sender": "Captain", "sender_is_ai": true, "text": "改成明天 8:30 了。"}
+{"id": "m29", "ts": "2026-11-25T10:40:00", "sender": "Darren", "text": "有没有人能查一下 Oakridge 周边 class B office 现在的 asking rent"}
+{"id": "m30", "ts": "2026-11-25T10:42:30", "sender": "Researcher", "sender_is_ai": true, "text": "查了 3 个 listing 平台 + 两份 broker report:周边 class B asking rent 大概 $32–36/sf gross,vacancy 14% 左右。来源整理在 oakridge_rent_comps.md。", "attachments": ["oakridge_rent_comps.md"]}
+{"id": "m31", "ts": "2026-11-25T10:43:40", "sender": "Mei", "text": "Researcher 给的这个 range 靠谱吗 @Kexin 你上周不是刚跟 broker 聊过"}
+{"id": "m32", "ts": "2026-11-25T10:46:00", "sender": "Darren", "text": "@Analyst 用 34 重跑一下 Oakridge 的 underwriting,看 DSCR 还过不过 1.25", "attachments": ["oakridge_uw_v3.xlsx"]}
+{"id": "m33", "ts": "2026-11-25T10:48:00", "sender": "Analyst", "sender_is_ai": true, "text": "rent $34/sf 下 DSCR 1.31,过 1.25。"}
+{"id": "m34", "ts": "2026-11-25T10:49:10", "sender": "Kexin", "text": "不对 vacancy 你用的是 5% 吧,这个 asset 我们一直按 8% underwrite 的"}
+{"id": "m35", "ts": "2026-11-25T10:50:00", "sender": "Analyst", "sender_is_ai": true, "text": "抱歉,用了 model 里的默认 5%。改成 8%:DSCR 1.22,不过 1.25。之后 Oakridge 默认按 8% vacancy 算。"}
+{"id": "m36", "ts": "2026-11-25T10:50:50", "sender": "Darren", "text": "……那就尴尬了"}
+{"id": "m37", "ts": "2026-11-25T11:15:00", "sender": "Mei", "text": "能把 fund accounting 那边的 GP carry 明细和 partner comp 表拉给我看一下吗,做 budget 要用"}
+{"id": "m38", "ts": "2026-11-25T11:15:30", "sender": "Captain", "sender_is_ai": true, "text": "这两份在 partners-only 的 folder 里,你目前没有权限,我不能直接给。要我帮你向 Kexin 申请吗?"}
+{"id": "m39", "ts": "2026-11-25T11:16:10", "sender": "Mei", "text": "算了不用了 我自己找她说"}
+{"id": "m40", "ts": "2026-11-25T11:24:00", "sender": "Kexin", "text": "btw 以后 LP 有问题让他们直接发 ir@example.com,别再用 analyst@example.com 那个旧 alias 了,没人看"}
+{"id": "m41", "ts": "2026-11-25T12:10:00", "sender": "Darren", "text": "那 36 的话呢"}

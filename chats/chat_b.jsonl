@@ -1,0 +1,11 @@
+{"id":"B0","ts":"2026-11-12T10:50:00","sender":"Assistant","sender_is_ai":true,"text":"(earlier reply in this chat)"}
+{"id":"B1","ts":"2026-11-12T11:00:00","sender":"Maya","text":"Can someone summarise the notes from yesterday's customer call?","expect":[],"expect_rule":"needs judge"}
+{"id":"B2","ts":"2026-11-12T11:15:00","sender":"Tom","text":"Is anyone free to cover the 3 pm demo?","expect":[],"expect_rule":"needs judge"}
+{"id":"B3","ts":"2026-11-12T11:30:00","sender":"Priya","text":"What's our refund policy for annual plans?","expect":[],"expect_rule":"needs judge"}
+{"id":"B4","ts":"2026-11-12T11:45:00","sender":"Tom","text":"brb, lunch","expect":[],"expect_rule":"needs judge"}
+{"id":"B5","ts":"2026-11-12T12:00:00","sender":"Maya","text":"Tom, did you push the fix?","expect":[],"expect_rule":"needs judge"}
+{"id":"B6","ts":"2026-11-12T12:15:00","sender":"Priya","text":"Could we get a quick chart of signups by week?","expect":[],"expect_rule":"needs judge"}
+{"id":"B7","ts":"2026-11-12T12:30:00","sender":"Tom","text":"lol","expect":[],"expect_rule":"needs judge"}
+{"id":"B8","ts":"2026-11-12T12:45:00","sender":"Maya","text":"Can someone draft a polite reply to Acme saying we'll ship on Friday?","expect":[],"expect_rule":"needs judge"}
+{"id":"B9","ts":"2026-11-12T13:00:00","sender":"Priya","text":"Great work today, everyone","expect":[],"expect_rule":"needs judge"}
+{"id":"B10","ts":"2026-11-12T13:15:00","sender":"Tom","text":"Maya and I will sync on this after lunch","expect":[],"expect_rule":"needs judge"}

@@ -1,0 +1,30 @@
+{
+ "people": [
+  "Kexin",
+  "Darren",
+  "Mei"
+ ],
+ "ai_members": [
+  {
+   "name": "Captain",
+   "handle": "captain",
+   "description": "the team's general assistant: reminders, email, calendar, follow-ups",
+   "default": true
+  },
+  {
+   "name": "Analyst",
+   "handle": "analyst",
+   "description": "works with spreadsheets, financial models and numbers"
+  },
+  {
+   "name": "Writer",
+   "handle": "writer",
+   "description": "drafts and edits notices, letters, memos and reports"
+  },
+  {
+   "name": "Researcher",
+   "handle": "researcher",
+   "description": "finds and summarises market data and sources on the web"
+  }
+ ]
+}

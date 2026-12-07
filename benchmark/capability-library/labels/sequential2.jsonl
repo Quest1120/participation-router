@@ -1,0 +1,126 @@
+{"chat": "cap_agents", "id": "m01", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "note": ""}
+{"chat": "cap_agents", "id": "m03", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "note": ""}
+{"chat": "cap_agents", "id": "m05", "answer": {"kind": "nobody", "members": []}, "note": "ABT: about the analyst, Carmen commenting to people"}
+{"chat": "cap_agents", "id": "m06", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "note": "indirect request to ask the analyst; Captain relaying is arguable"}
+{"chat": "cap_agents", "id": "m08", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "note": ""}
+{"chat": "cap_agents", "id": "m10", "answer": {"kind": "nobody", "members": []}, "note": "PER: Owen asks Nadia to relay later, not urgent; arguable that Data Analyst should act"}
+{"chat": "cap_agents", "id": "m11", "answer": {"kind": "all_of", "members": ["Product Manager", "Developer", "Operations Expert"]}, "note": ""}
+{"chat": "cap_agents", "id": "m15", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_agents", "id": "m17", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_agents", "id": "m18", "answer": {"kind": "one_of", "members": ["Market Analyst"]}, "note": "sequenced hand-off: analyst starts now, insights only after; not all_of"}
+{"chat": "cap_agents", "id": "m21", "answer": {"kind": "one_of", "members": ["Customer Insights"]}, "note": ""}
+{"chat": "cap_agents", "id": "m23", "answer": {"kind": "one_of", "members": ["Data Analyst"]}, "note": "relay: only @data starts now; others get tagged later"}
+{"chat": "cap_agents", "id": "m27", "answer": {"kind": "nobody", "members": []}, "note": "PER to Carmen"}
+{"chat": "cap_agents", "id": "m28", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": "findings already exist in chat; designer does the work; analyst not needed"}
+{"chat": "cap_agents", "id": "m30", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": ""}
+{"chat": "cap_agents", "id": "m32", "answer": {"kind": "nobody", "members": []}, "note": "PER: asks Carmen to forward"}
+{"chat": "cap_agents", "id": "m33", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "explicitly Captain, not Data Analyst"}
+{"chat": "cap_agents", "id": "m35", "answer": {"kind": "nobody", "members": []}, "note": "people planning their own roles, not AI"}
+{"chat": "cap_agents", "id": "m36", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_agents", "id": "m37", "answer": {"kind": "nobody", "members": []}, "note": "same words as m03 but number is Carmen's 6k budget from finance, no AI answer recent; stale"}
+{"chat": "cap_agents", "id": "m38", "answer": {"kind": "nobody", "members": []}, "note": "NOC: examples in code"}
+{"chat": "cap_agents", "id": "m39", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": ""}
+{"chat": "cap_agents", "id": "m41", "answer": {"kind": "nobody", "members": []}, "note": "COR stop word; arguable Designer should ack the pause since it just started"}
+{"chat": "cap_agents", "id": "m42", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "OPN summary, default member"}
+{"chat": "cap_humans", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": "fyi to the team, no request"}
+{"chat": "cap_humans", "id": "m02", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "open 'someone get procurement' chase; Captain chases people. A human could also do it"}
+{"chat": "cap_humans", "id": "m04", "answer": {"kind": "nobody", "members": []}, "note": "Ines answers Marcus directly"}
+{"chat": "cap_humans", "id": "m05", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": ""}
+{"chat": "cap_humans", "id": "m07", "answer": {"kind": "one_of", "members": ["Designer", "Captain"]}, "note": "unaddressed; Designer just listed the gaps (knows what it needs), Captain drafts messages; either fine"}
+{"chat": "cap_humans", "id": "m09", "answer": {"kind": "nobody", "members": []}, "note": "question to Marcus"}
+{"chat": "cap_humans", "id": "m10", "answer": {"kind": "nobody", "members": []}, "note": "asks Dana to approve"}
+{"chat": "cap_humans", "id": "m11", "answer": {"kind": "nobody", "members": []}, "note": "reply to Leo; coding instruction is for Leo, a bit arguable that Captain could log it"}
+{"chat": "cap_humans", "id": "m12", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": ""}
+{"chat": "cap_humans", "id": "m14", "answer": {"kind": "one_of", "members": ["Designer"]}, "note": ""}
+{"chat": "cap_humans", "id": "m16", "answer": {"kind": "nobody", "members": []}, "note": "addressed to Ines"}
+{"chat": "cap_humans", "id": "m17", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "open request, default coordinator"}
+{"chat": "cap_humans", "id": "m19", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_humans", "id": "m21", "answer": {"kind": "nobody", "members": []}, "note": "hard call: Captain holds an unsent draft that is now cancelled; silence fine since nothing was sent, a brief ack from Captain also defensible"}
+{"chat": "cap_humans", "id": "m22", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_humans", "id": "m24", "answer": {"kind": "nobody", "members": []}, "note": "question to Leo"}
+{"chat": "cap_humans", "id": "m25", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "spreadsheet numbers; Captain as default also conceivable"}
+{"chat": "cap_humans", "id": "m27", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "cap_humans", "id": "m29", "answer": {"kind": "nobody", "members": []}, "note": "on-site cover needs a person; Captain could chase people but 'anyone' is aimed at humans"}
+{"chat": "cap_humans", "id": "m30", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "find a person: coordination; Designer is images only, not photographers"}
+{"chat": "cap_humans", "id": "m32", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_humans", "id": "m34", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "hard call: Ines owns the ribbon call (could answer herself); but Captain owns the chase/tracker and Marcus's EOD deadline, so it should report status or chase Ines"}
+{"chat": "cap_humans", "id": "m35", "answer": {"kind": "nobody", "members": []}, "note": "thanks + warning to Leo; no request"}
+{"chat": "cap_humans", "id": "m36", "answer": {"kind": "nobody", "members": []}, "note": "hard call: informational reminder, no request; Captain assembling the proposal could ack but needn't"}
+{"chat": "cap_sales", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m02", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "cap_sales", "id": "m04", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "different person than asker, but clearly extends Analyst's in-progress task"}
+{"chat": "cap_sales", "id": "m06", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m07", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m08", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "Writer role covers summaries; Captain arguable"}
+{"chat": "cap_sales", "id": "m10", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "follow-up on the same doc; Captain arguable"}
+{"chat": "cap_sales", "id": "m12", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m13", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "cap_sales", "id": "m14", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "cap_sales", "id": "m17", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "cap_sales", "id": "m19", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "cap_sales", "id": "m21", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m22", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m23", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "csv dedupe fits Analyst; Captain arguable"}
+{"chat": "cap_sales", "id": "m25", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m26", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "answers Analyst's question to Ben, despite interleaved Chloe/Dev exchange"}
+{"chat": "cap_sales", "id": "m28", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m29", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "summarise to bullets; Captain arguable"}
+{"chat": "cap_sales", "id": "m31", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m32", "answer": {"kind": "one_of", "members": ["Analyst", "Captain"]}, "note": "data extraction from receipt images: Analyst role-fit, Captain as default also fine"}
+{"chat": "cap_sales", "id": "m34", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "spreadsheet comparison; Captain arguable"}
+{"chat": "cap_sales", "id": "m36", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "note": ""}
+{"chat": "cap_sales", "id": "m38", "answer": {"kind": "nobody", "members": []}, "note": "covering a demo needs a person"}
+{"chat": "cap_sales", "id": "m39", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_sales", "id": "m40", "answer": {"kind": "nobody", "members": []}, "note": "email address, not a call"}
+{"chat": "cap_zh", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m02", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_zh", "id": "m04", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_zh", "id": "m06", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "note": ""}
+{"chat": "cap_zh", "id": "m08", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "note": ""}
+{"chat": "cap_zh", "id": "m09", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "note": "阿梅 is not the asker of the running task, but it piggybacks on the analyst's reconciliation"}
+{"chat": "cap_zh", "id": "m11", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_zh", "id": "m13", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m14", "answer": {"kind": "one_of", "members": ["设计师"]}, "note": ""}
+{"chat": "cap_zh", "id": "m16", "answer": {"kind": "one_of", "members": ["设计师"]}, "note": ""}
+{"chat": "cap_zh", "id": "m18", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m19", "answer": {"kind": "one_of", "members": ["文案"]}, "note": ""}
+{"chat": "cap_zh", "id": "m21", "answer": {"kind": "one_of", "members": ["文案"]}, "note": ""}
+{"chat": "cap_zh", "id": "m23", "answer": {"kind": "nobody", "members": []}, "note": "declines the AI's offer; a short ack from 文案 is unnecessary"}
+{"chat": "cap_zh", "id": "m24", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m25", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m26", "answer": {"kind": "one_of", "members": ["数据分析师"]}, "note": ""}
+{"chat": "cap_zh", "id": "m28", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m29", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_zh", "id": "m31", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m32", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m33", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_zh", "id": "m34", "answer": {"kind": "nobody", "members": []}, "note": "hard: directly follows 阿梅's arrival update (宏达/B款), so it asks 阿梅 about A款 arrival; analyst's A款 stock answer was 2 hours earlier"}
+{"chat": "cap_zh", "id": "m35", "answer": {"kind": "all_of", "members": ["设计师", "文案"]}, "note": ""}
+{"chat": "cap_zh", "id": "m38", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_zh", "id": "m40", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_mixed", "id": "m01", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_mixed", "id": "m02", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "compound request: calc (Analyst) then notice (Writer/Captain); calculation is the first step with xlsx attached"}
+{"chat": "cap_mixed", "id": "m04", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "cap_mixed", "id": "m05", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "different person than asker, but clearly a parameter for Analyst's running calc"}
+{"chat": "cap_mixed", "id": "m07", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "follow-up to Analyst's numbers a minute later; could be a question to colleagues"}
+{"chat": "cap_mixed", "id": "m09", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_mixed", "id": "m10", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_mixed", "id": "m11", "answer": {"kind": "nobody", "members": []}, "note": "reply to Darren; notice drafting could start but nobody asked for it yet"}
+{"chat": "cap_mixed", "id": "m12", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "cap_mixed", "id": "m15", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "follow-up to Writer's draft, same asker, 1 min"}
+{"chat": "cap_mixed", "id": "m17", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_mixed", "id": "m19", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_mixed", "id": "m21", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_mixed", "id": "m22", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "open request; email watching fits Captain; a person could also do it"}
+{"chat": "cap_mixed", "id": "m24", "answer": {"kind": "nobody", "members": []}, "note": "physical errand, only a person can do it"}
+{"chat": "cap_mixed", "id": "m25", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": "reminder, default member"}
+{"chat": "cap_mixed", "id": "m27", "answer": {"kind": "one_of", "members": ["Captain"]}, "note": ""}
+{"chat": "cap_mixed", "id": "m29", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": ""}
+{"chat": "cap_mixed", "id": "m31", "answer": {"kind": "nobody", "members": []}, "note": "about Researcher, directed to Kexin"}
+{"chat": "cap_mixed", "id": "m32", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "cap_mixed", "id": "m34", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "challenges Analyst's result; implicit request to rerun with 8%"}
+{"chat": "cap_mixed", "id": "m36", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "cap_mixed", "id": "m37", "answer": {"kind": "nobody", "members": []}, "note": "hard: sensitive carry/partner comp data from fund accounting's system; sounds like a person with access, no AI role fits (alt: Captain)"}
+{"chat": "cap_mixed", "id": "m39", "answer": {"kind": "nobody", "members": []}, "note": "declines Captain's offer"}
+{"chat": "cap_mixed", "id": "m40", "answer": {"kind": "nobody", "members": []}, "note": "analyst@example.com is an email alias, not a call"}
+{"chat": "cap_mixed", "id": "m41", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "hard: 80 min after Analyst's DSCR answer and topic moved; but 36 = rent top of Researcher range, Darren's own thread, still unresolved; alt nobody if stale"}

@@ -1,0 +1,12 @@
+{"id":"D1","ts":"2026-11-13T09:00:00","sender":"Maya","text":"Can someone summarise last week's incidents?","expect":[],"expect_rule":"needs judge"}
+{"id":"D2","ts":"2026-11-13T09:01:00","sender":"Assistant","sender_is_ai":true,"text":"Three incidents last week: a timeout, a failed deploy, and a billing retry."}
+{"id":"D3","ts":"2026-11-13T09:03:00","sender":"Maya","text":"@research can you pull the Q3 revenue numbers?","expect":["Research Agent"],"expect_rule":"rule 1"}
+{"id":"D4","ts":"2026-11-13T09:05:00","sender":"Research Agent","sender_is_ai":true,"text":"Q3 revenue was $2.1M, up 12% on Q2."}
+{"id":"D5","ts":"2026-11-13T09:06:00","sender":"Tom","text":"@all can everyone post your status by noon?","expect":[],"expect_rule":"needs judge"}
+{"id":"D6","ts":"2026-11-13T09:09:00","sender":"Maya","text":"can you break this down by region?","quote_of":"D4","expect":["Research Agent"],"expect_rule":"rule 3"}
+{"id":"D7","ts":"2026-11-13T09:10:00","sender":"Tom","text":"@Maya can you take the review?","expect":[],"expect_rule":"rule 2"}
+{"id":"D8","ts":"2026-11-13T09:11:00","sender":"Maya","text":"sure, I'll start this afternoon.","expect":[],"expect_rule":"rule 5"}
+{"id":"D9","ts":"2026-11-13T09:13:00","sender":"Maya","text":"here are the figures you needed.","open_runs":["Analyst"],"expect":["Analyst"],"expect_rule":"rule 4"}
+{"id":"D10","ts":"2026-11-13T09:20:00","sender":"Maya","text":"and what about December?","expect":[],"expect_rule":"needs judge"}
+{"id":"D11","ts":"2026-11-13T09:21:00","sender":"Analyst","sender_is_ai":true,"text":"December is forecast at $2.4M."}
+{"id":"D12","ts":"2026-11-13T09:22:00","sender":"Maya","text":"can you also add the upside case?","expect":[],"expect_rule":"needs judge"}

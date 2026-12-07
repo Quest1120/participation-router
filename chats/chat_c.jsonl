@@ -1,0 +1,12 @@
+{"id":"C1","ts":"2026-11-12T10:00:00","sender":"Maya","text":"@research find three recent reports on warehouse robot adoption","expect":["Research Agent"],"expect_rule":"rule 1"}
+{"id":"C2","ts":"2026-11-12T10:04:00","sender":"Research Agent","sender_is_ai":true,"text":"Three reports. Adoption rose 18% in 2025 ..."}
+{"id":"C3","ts":"2026-11-12T10:06:00","sender":"Tom","text":"Where does the 18% come from?","quote_of":"C2","expect":["Research Agent"],"expect_rule":"rule 3"}
+{"id":"C4","ts":"2026-11-12T10:08:00","sender":"Maya","text":"@analyst chart unit sales by region from this file","attachments":["orders_10k.xlsx"],"expect":["Analyst"],"expect_rule":"rule 1"}
+{"id":"C5","ts":"2026-11-12T10:09:00","sender":"Maya","text":"use Q3 only","open_runs":["Analyst"],"expect":["Analyst"],"expect_rule":"rule 4"}
+{"id":"C6","ts":"2026-11-12T10:12:00","sender":"Analyst","sender_is_ai":true,"text":"the chart, and North sold the most units in Q3 ..."}
+{"id":"C7","ts":"2026-11-12T10:13:00","sender":"Maya","text":"and as a share of the total?","expect":[],"expect_rule":"needs judge"}
+{"id":"C8","ts":"2026-11-12T10:30:00","sender":"Tom","text":"Could someone pull the latest pricing pages of our two main competitors?","expect":[],"expect_rule":"needs judge"}
+{"id":"C9","ts":"2026-11-12T10:45:00","sender":"Tom","text":"Maya, can you check the chart before I send it to the board?","expect":[],"expect_rule":"needs judge"}
+{"id":"C10","ts":"2026-11-12T10:46:00","sender":"Maya","text":"@Tom looks good, send it","expect":[],"expect_rule":"rule 2"}
+{"id":"C11","ts":"2026-11-12T10:47:00","sender":"Tom","text":"sending now","expect":[],"expect_rule":"rule 5"}
+{"id":"C12","ts":"2026-11-12T11:00:00","sender":"Maya","text":"@all we ship on Friday. @analyst please update the forecast, and @research add sources to the brief","expect":["Analyst","Research Agent"],"expect_rule":"rule 1"}

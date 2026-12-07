@@ -1,0 +1,117 @@
+{"chat": "mm_agency", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m02", "situation": "A", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m07", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m08", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m09", "situation": "B", "answer": {"kind": "one_of", "members": ["Assistant", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m12", "situation": "other", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m14", "situation": "other", "answer": {"kind": "one_of", "members": ["Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m16", "situation": "C", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m19", "situation": "A", "answer": {"kind": "all_of", "members": ["Assistant", "Designer", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m23", "situation": "D", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m25", "situation": "E", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m26", "situation": "F", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m27", "situation": "A", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m32", "situation": "E", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m34", "situation": "B", "answer": {"kind": "one_of", "members": ["Analyst", "Assistant"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m36", "situation": "other", "answer": {"kind": "one_of", "members": ["Designer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m38", "situation": "C", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m40", "situation": "D", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m42", "situation": "F", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m43", "situation": "A", "answer": {"kind": "all_of", "members": ["Assistant", "Designer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m46", "situation": "E", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m47", "situation": "G", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_agency", "id": "m50", "situation": "A", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m02", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m03", "situation": "A", "answer": {"kind": "all_of", "members": ["Data Analyst", "Support Agent"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m06", "situation": "B", "answer": {"kind": "one_of", "members": ["Copy Writer", "Reviewer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m08", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m09", "situation": "C", "answer": {"kind": "one_of", "members": ["Data Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m11", "situation": "other", "answer": {"kind": "one_of", "members": ["Support Agent"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m13", "situation": "A", "answer": {"kind": "all_of", "members": ["Copy Writer", "Reviewer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m16", "situation": "D", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m18", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m19", "situation": "A", "answer": {"kind": "all_of", "members": ["Copy Writer", "Data Analyst", "Support Agent"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m23", "situation": "E", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m24", "situation": "E", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m25", "situation": "E", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m26", "situation": "D", "answer": {"kind": "one_of", "members": ["Copy Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m28", "situation": "B", "answer": {"kind": "one_of", "members": ["Assistant", "Support Agent"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m30", "situation": "F", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m31", "situation": "C", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m33", "situation": "other", "answer": {"kind": "one_of", "members": ["Reviewer"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m35", "situation": "G", "answer": {"kind": "all_of", "members": ["Data Analyst", "Support Agent"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m38", "situation": "A", "answer": {"kind": "all_of", "members": ["Copy Writer", "Data Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mm_store", "id": "m41", "situation": "A", "answer": {"kind": "all_of", "members": ["Data Analyst", "Support Agent"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m02", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m03", "situation": "A", "answer": {"kind": "all_of", "members": ["数据分析", "文案"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m06", "situation": "F", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m07", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m08", "situation": "B", "answer": {"kind": "one_of", "members": ["助手", "设计师"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m10", "situation": "C", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m12", "situation": "other", "answer": {"kind": "one_of", "members": ["设计师"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m14", "situation": "D", "answer": {"kind": "one_of", "members": ["助手"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m16", "situation": "E", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m17", "situation": "A", "answer": {"kind": "all_of", "members": ["数据分析", "文案"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m20", "situation": "C", "answer": {"kind": "one_of", "members": ["客服"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m22", "situation": "A", "answer": {"kind": "all_of", "members": ["客服", "设计师"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m25", "situation": "E", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m26", "situation": "D", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m28", "situation": "F", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m29", "situation": "B", "answer": {"kind": "one_of", "members": ["数据分析", "文案"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m31", "situation": "C", "answer": {"kind": "one_of", "members": ["数据分析"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m33", "situation": "A", "answer": {"kind": "all_of", "members": ["助手", "客服"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m36", "situation": "G", "answer": {"kind": "all_of", "members": ["文案", "设计师"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m39", "situation": "E", "answer": {"kind": "one_of", "members": ["助手"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m41", "situation": "D", "answer": {"kind": "one_of", "members": ["客服"]}, "source": "majority", "note": ""}
+{"chat": "mm_zh", "id": "m43", "situation": "A", "answer": {"kind": "all_of", "members": ["数据分析", "文案"]}, "source": "agreed", "note": ""}
+{"chat": "mm_zh", "id": "m46", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m02", "situation": "other", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m04", "situation": "other", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m06", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Editor"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m08", "situation": "other", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m10", "situation": "other", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m12", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m13", "situation": "Q1", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m15", "situation": "Q1", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m17", "situation": "Q3", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m19", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m20", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m21", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m22", "situation": "Q5", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m24", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m25", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m27", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m29", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m30", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m31", "situation": "Q5", "answer": {"kind": "one_of", "members": ["Researcher"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m33", "situation": "Q2", "answer": {"kind": "one_of", "members": ["Analyst"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m35", "situation": "Q3", "answer": {"kind": "one_of", "members": ["Writer"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m37", "situation": "Q1", "answer": {"kind": "one_of", "members": ["Editor"]}, "source": "agreed", "note": ""}
+{"chat": "mq_studio", "id": "m39", "situation": "Q7", "answer": {"kind": "all_of", "members": ["Analyst", "Editor"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m01", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m02", "situation": "other", "answer": {"kind": "one_of", "members": ["调研"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m04", "situation": "other", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m08", "situation": "other", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m09", "situation": "Q1", "answer": {"kind": "one_of", "members": ["调研"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m11", "situation": "Q2", "answer": {"kind": "one_of", "members": ["校对"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m13", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m14", "situation": "Q1", "answer": {"kind": "one_of", "members": ["校对"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m16", "situation": "other", "answer": {"kind": "one_of", "members": ["数据分析"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m19", "situation": "Q2", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m21", "situation": "Q5", "answer": {"kind": "one_of", "members": ["助手"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m23", "situation": "Q1", "answer": {"kind": "one_of", "members": ["助手"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m25", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m26", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m27", "situation": "Q5", "answer": {"kind": "one_of", "members": ["校对"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m29", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m30", "situation": "Q2", "answer": {"kind": "one_of", "members": ["调研"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m32", "situation": "Q4", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m33", "situation": "Q3", "answer": {"kind": "one_of", "members": ["调研"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m35", "situation": "other", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m36", "situation": "Q2", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m38", "situation": "Q3", "answer": {"kind": "one_of", "members": ["文案"]}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m40", "situation": "Q6", "answer": {"kind": "nobody", "members": []}, "source": "agreed", "note": ""}
+{"chat": "mq_zh", "id": "m41", "situation": "Q7", "answer": {"kind": "all_of", "members": ["文案", "校对"]}, "source": "agreed", "note": ""}

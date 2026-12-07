@@ -1,0 +1,7 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_0", "text": "I can chat on Yahoo just fine I can see that Java is working, I've updated the version I dont know what else to do"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_1", "text": "Sounds like youve tried almost everything Have you checked if there might be some sort of browser issue or something blocking PageBuilder from loading"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_0", "text": "Yeah, I thought about that Ive tried it on both Firefox and Chrome, still no luck"}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_1", "text": "Hmm maybe theres an issue with the pop-up settings Sometimes those old programs were real finicky about popups"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "AGENT", "text": "That could be it, especially with older web tools like PageBuilder often you need to manually allow pop-ups as they can be blocked by default in modern browsers", "sender_is_ai": true}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_0", "text": "Oh, thats a good point I dont think Ive checked the pop-up settings at all"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_1", "text": "You should definitely give that a try Just hold down the ctrl button when you click to open PageBuilder That should override the pop-up blocker for that instance"}

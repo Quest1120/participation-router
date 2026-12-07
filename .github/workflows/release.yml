@@ -1,0 +1,83 @@
+name: Release
+
+# Publishes to PyPI when a v* tag is pushed, and at no other time.
+#
+# It uses PyPI trusted publishing (OpenID Connect): there is no API token and no repository secret.
+# Before the first release, a PyPI trusted publisher has to be set up for this repository with
+# workflow "release.yml" and environment "pypi". Until then the publish job fails and uploads nothing,
+# so this file is safe to merge first. Adding required reviewers to the "pypi" environment in the
+# repository settings makes every release wait for an approval.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and check
+    if: github.repository == 'Quest1120/participation-router'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Build sdist and wheel
+        run: |
+          python -m pip install build twine
+          python -m build
+      - name: Check the package metadata
+        run: twine check --strict dist/*
+      - name: The tag matches the package version
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          python - <<'PY'
+          import glob, os
+
+          (wheel,) = glob.glob("dist/*.whl")
+          version = os.path.basename(wheel).split("-")[1]
+          tag = os.environ["TAG"]
+          if tag != "v" + version:
+              raise SystemExit(f"tag {tag} does not match the package version {version} (expected v{version})")
+          print(f"{tag} matches {version}")
+          PY
+      - name: Install the wheel and run the console scripts
+        run: |
+          python -m venv "$RUNNER_TEMP/wheel-venv"
+          "$RUNNER_TEMP/wheel-venv/bin/python" -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          wheel-venv/bin/participation-router --help
+          wheel-venv/bin/room-benchmark --help
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    name: Publish to PyPI
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/project/participation-router/
+    permissions:
+      id-token: write # trusted publishing; the job has no other permission and checks out no code
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3

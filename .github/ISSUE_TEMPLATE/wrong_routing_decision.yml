@@ -1,0 +1,80 @@
+name: Wrong routing decision
+description: The router chose the wrong AI member, replied when it should have stayed silent, or stayed silent when it should have replied.
+labels: ["routing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please give a minimal chat that reproduces the decision, in the repository's chat format (README, "Chat files").
+        Replace real names, companies and message text with invented ones before posting; keep the structure
+        (who speaks, timing, @-mentions, quotes) the same.
+  - type: textarea
+    id: room
+    attributes:
+      label: Room file
+      description: The people and AI members in the room (`<name>.room.json`).
+      render: json
+      placeholder: |
+        {
+          "people": ["Maya", "Tom"],
+          "ai_members": [
+            {"name": "Assistant", "handle": "assistant", "description": "the team's general assistant", "default": true}
+          ]
+        }
+    validations:
+      required: true
+  - type: textarea
+    id: messages
+    attributes:
+      label: Messages
+      description: The fewest messages that still show the problem, one JSON object per line (`<name>.jsonl`). Timestamps matter - several rules depend on them.
+      render: json
+      placeholder: |
+        {"id": "m01", "ts": "2026-11-18T09:00:00", "sender": "Maya", "text": "@Tom can you send the checklist?"}
+        {"id": "m02", "ts": "2026-11-18T09:00:40", "sender": "Tom", "text": "sure, one sec"}
+    validations:
+      required: true
+  - type: input
+    id: message-id
+    attributes:
+      label: Which message was decided wrongly
+      placeholder: m02
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Decision you got
+      description: The replying members and the rule or judge outcome, for example the line printed by `participation-router <chat>`.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Decision you expected, and why
+      description: Which AI members should reply (or nobody), as a sensible teammate would want the room to behave.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How the router was run
+      options:
+        - Rules only (no judge)
+        - With a judge model
+    validations:
+      required: true
+  - type: input
+    id: judge
+    attributes:
+      label: Judge model, if one was used
+      description: Model name and endpoint type. Never paste an API key.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: Output of `git rev-parse --short HEAD`, or the installed package version.
+    validations:
+      required: true

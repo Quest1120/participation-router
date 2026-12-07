@@ -1,0 +1,35 @@
+{
+ "people": [
+  "Maren",
+  "Jonas",
+  "Tess"
+ ],
+ "ai_members": [
+  {
+   "name": "Assistant",
+   "handle": "assistant",
+   "description": "the studio's general assistant",
+   "default": true
+  },
+  {
+   "name": "Researcher",
+   "handle": "researcher",
+   "description": "digs through interviews, sources and competitor material"
+  },
+  {
+   "name": "Writer",
+   "handle": "writer",
+   "description": "drafts proposal text, summaries and sections"
+  },
+  {
+   "name": "Analyst",
+   "handle": "analyst",
+   "description": "works with budgets, spreadsheets and numbers"
+  },
+  {
+   "name": "Editor",
+   "handle": "editor",
+   "description": "tightens, cuts and proofreads drafts"
+  }
+ ]
+}

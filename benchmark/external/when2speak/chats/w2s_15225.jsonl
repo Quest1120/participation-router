@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_0", "text": "How do I check if my laptop is wireless enabled or not"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "AGENT", "text": "If your Dell 1200 is like most in its series it likely doesnt come with built-in wireless You will usually find this information in the system settings or device manager where it lists your network adapters", "sender_is_ai": true}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_1", "text": "Ah that makes sense Thanks [AGENT]"}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_3", "text": "Assuming it doesnt have wireless youll either need a USB wireless adapter or a card that fits in your PC card slot Both should be relatively easy to install"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_4", "text": "Once you sort that out youll need a router Do you know what type of internet youll be using Like is it more internet heavy usage or just casual browsing"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_0", "text": "Mostly for school work and some streaming"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_5", "text": "For that kind of usage a basic G router should work but if youre sharing with many people or have multiple devices a more powerful router might be a better choice"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_2", "text": "And dont forget security Make sure whatever router you get supports at least WPA2 encryption to keep your connections secure"}

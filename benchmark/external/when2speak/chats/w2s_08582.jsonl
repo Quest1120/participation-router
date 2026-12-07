@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_0", "text": "I was in the hospital for 4 days"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_1", "text": "That sounds rough How did you find the post-surgery care particularly with pain management"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_0", "text": "Honestly, it was okay but I was surprised they didnt use ice or anything to manage the swelling after my surgery"}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_2", "text": "Thats unusual, isnt it I thought ice and keeping the limb elevated was standard procedure to reduce swelling"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_1", "text": "Exactly, and from what Ive read, elevation helps decrease the blood flow to the area which should technically reduce swelling"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_0", "text": "Yes, but none of that was part of my care I kept wondering if there was a reason they ignored such basic steps"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "AGENT", "text": "The normal practice after such surgeries involves techniques like ice application to control swelling and promote healing Not using these might be due to specific medical reasons that the attending physician would consider essential based on the individual patient's condition", "sender_is_ai": true}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_1", "text": "Hmm, sounds like it depends a lot on the specific scenario then"}

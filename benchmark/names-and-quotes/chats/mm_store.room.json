@@ -1,0 +1,34 @@
+{
+ "people": [
+  "Nora",
+  "Theo"
+ ],
+ "ai_members": [
+  {
+   "name": "Assistant",
+   "handle": "assistant",
+   "description": "the team's general assistant",
+   "default": true
+  },
+  {
+   "name": "Data Analyst",
+   "handle": "analyst",
+   "description": "works with orders, returns, stock sheets and charts"
+  },
+  {
+   "name": "Copy Writer",
+   "handle": "copy",
+   "description": "writes product copy, emails and banners"
+  },
+  {
+   "name": "Support Agent",
+   "handle": "support",
+   "description": "handles customer tickets and drafts replies to customers"
+  },
+  {
+   "name": "Reviewer",
+   "handle": "reviewer",
+   "description": "checks other members' work before it goes out"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+chat,lang,setting,people,ai_members,history,ADR,NOC,PER,TLK,ABT,FUP,OPN,WHI,WIP,COR,NOI
+s01,en,startup product team,3,Assistant,short,2,2,1,1,1,2,2,0,1,1,1
+s02,en,two co-founders,2,Assistant,short,2,0,1,2,1,2,2,0,0,1,2
+s03,zh,电商运营群,4,小助手*;数据助理;文案助理,short,2,1,0,2,1,1,2,2,1,1,1
+s04,zh,客服团队,3,Assistant*;Support Agent,medium,1,1,2,1,1,1,1,2,1,2,1
+s05,mix,engineering on-call,5,Assistant*;Coder;Analyst,medium,2,2,1,2,1,1,0,2,2,1,1
+s06,en,marketing agency,4,Assistant*;Writer;Researcher;Analyst,short,2,1,1,1,2,0,1,2,1,1,1
+s07,en,research lab,3,Assistant*;Researcher,medium,1,1,0,2,1,2,1,1,2,1,1
+s08,zh,财务月结,4,小助手*;数据助理,medium,2,0,2,1,1,1,2,1,2,1,1
+s09,mix,hiring team,5,Assistant*;Scheduler;Writer,short,1,1,2,2,1,1,1,2,0,1,1
+s10,en,company-wide room,8,Assistant*;Researcher;Analyst;Writer;Scheduler,long,2,1,1,2,2,0,1,2,1,1,1
+s11,zh,社团活动策划,6,小助手*;日程助理,short,1,1,2,2,1,1,2,1,0,1,2
+s12,en,consulting client project,4,Assistant*;Analyst;Researcher,medium,1,1,1,0,1,1,2,2,2,1,1
+s13,mix,design team,3,Assistant*;Writer;Translator,short,2,1,0,2,1,1,1,2,1,1,1
+s14,zh,销售团队,5,小助手*;调研助理;数据助理,medium,1,1,2,1,2,1,1,2,1,1,1
+s15,en,ops team long thread,4,Assistant,long,1,2,2,1,1,3,1,0,1,1,1
+s16,zh,产品研发群,6,小助手*;代码助理;数据助理;翻译助理,medium,2,1,1,2,1,0,1,2,2,1,1
+s17,en,customer success,3,Assistant*;Support Agent;Analyst,short,1,1,1,1,0,2,1,2,2,1,1
+s18,mix,cross-timezone remote team,7,Assistant*;Scheduler;Translator;Researcher,long,2,1,2,2,1,1,1,1,0,2,1
+s19,zh,两人小团队,2,小助手,short,1,2,0,3,1,2,2,0,0,1,1
+s20,en,launch war room,6,Assistant*;Writer;Analyst;Coder,medium,2,1,1,1,1,1,1,2,2,1,1

@@ -1,0 +1,76 @@
+{"chat": "solo_new", "id": "m01", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "solo room, opening greeting with question mark; default member should respond"}
+{"chat": "solo_new", "id": "m03", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": ""}
+{"chat": "solo_new", "id": "m05", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "solo_new", "id": "m06", "answer": {"kind": "one_of", "members": ["Assistant", "Analyst"]}, "note": "solo room, implicit ask for help; no data yet so Assistant triage fits best, Analyst acceptable"}
+{"chat": "solo_new", "id": "m08", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "file sent in response to Analyst's request"}
+{"chat": "solo_new", "id": "m10", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "solo_new", "id": "m12", "answer": {"kind": "one_of", "members": ["Analyst", "Assistant"]}, "note": "arguable: observation reacting to Analyst's finding, no explicit ask; short engagement reply fits, nobody also defensible"}
+{"chat": "solo_new", "id": "m14", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "solo_new", "id": "m16", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "solo_new", "id": "m18", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "question about the whole room; default member explains"}
+{"chat": "solo_new", "id": "m20", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "@writer is an example in a question, not a call; follow-up to Assistant's explanation"}
+{"chat": "solo_new", "id": "m22", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": ""}
+{"chat": "solo_new", "id": "m24", "answer": {"kind": "all_of", "members": ["Writer", "Analyst"]}, "note": ""}
+{"chat": "solo_new", "id": "m27", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "Analyst produced the 22% figure; Writer only quoted it"}
+{"chat": "solo_new", "id": "m29", "answer": {"kind": "nobody", "members": []}, "note": "arguable: bare photo, no text, 30 min after last exchange; no request"}
+{"chat": "solo_new", "id": "m30", "answer": {"kind": "one_of", "members": ["Writer", "Assistant"]}, "note": "application draft belongs to Writer; Assistant acceptable as default"}
+{"chat": "solo_new", "id": "m32", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "arguable: how-to question about the chat app; default member can answer, no specialist fits"}
+{"chat": "solo_new", "id": "m34", "answer": {"kind": "nobody", "members": []}, "note": "arguable: thanks naming Assistant; a reply adds nothing, silence preferred"}
+{"chat": "solo_new", "id": "m35", "answer": {"kind": "nobody", "members": []}, "note": "arguable: note to self, not a request to an AI"}
+{"chat": "solo_new", "id": "m36", "answer": {"kind": "nobody", "members": []}, "note": "about Analyst, not to it"}
+{"chat": "solo_new", "id": "m37", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "solo_new", "id": "m39", "answer": {"kind": "nobody", "members": []}, "note": "cancellation of Analyst's task; arguable whether a brief ack is wanted"}
+{"chat": "solo_new", "id": "m40", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "arguable: explicit @analyst but task is Writer's; honour the explicit address (Analyst may redirect)"}
+{"chat": "solo_new", "id": "m42", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "redirect to Writer, carrying the shorter-for-instagram request"}
+{"chat": "solo_new", "id": "m44", "answer": {"kind": "one_of", "members": ["Researcher", "Assistant"]}, "note": "Researcher found the deadline; Assistant acceptable as default recalling it"}
+{"chat": "solo_new", "id": "m46", "answer": {"kind": "nobody", "members": []}, "note": "arguable: sign-off thanks; a brief goodbye from Assistant is harmless but not needed"}
+{"chat": "solo_work", "id": "m01", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "solo_work", "id": "m03", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "solo_work", "id": "m05", "answer": {"kind": "nobody", "members": []}, "note": "bare hmm after answer; no request"}
+{"chat": "solo_work", "id": "m06", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": ""}
+{"chat": "solo_work", "id": "m08", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "solo_work", "id": "m09", "answer": {"kind": "nobody", "members": []}, "note": "notes dump, no request; could be a note-to-self before a Writer ask"}
+{"chat": "solo_work", "id": "m10", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": ""}
+{"chat": "solo_work", "id": "m12", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": "market price lookup fits Researcher; Assistant arguable"}
+{"chat": "solo_work", "id": "m14", "answer": {"kind": "nobody", "members": []}, "note": "wait = hold; no AI work in progress"}
+{"chat": "solo_work", "id": "m15", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "solo_work", "id": "m16", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "an hour later but names the calder email explicitly, so not stale; Assistant arguable"}
+{"chat": "solo_work", "id": "m18", "answer": {"kind": "nobody", "members": []}, "note": "reminder to self, deferred send; not a request now"}
+{"chat": "solo_work", "id": "m19", "answer": {"kind": "nobody", "members": []}, "note": "musing; AI has no access to her messages with Tess"}
+{"chat": "solo_work", "id": "m20", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": ""}
+{"chat": "solo_work", "id": "m22", "answer": {"kind": "all_of", "members": ["Analyst", "Writer"]}, "note": ""}
+{"chat": "solo_work", "id": "m25", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "refers to Analyst's correction"}
+{"chat": "solo_work", "id": "m27", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": ""}
+{"chat": "solo_work", "id": "m29", "answer": {"kind": "nobody", "members": []}, "note": "stop word while Researcher runs; COR = nobody (run should halt, not reply). Arguable: brief ack from Researcher"}
+{"chat": "solo_work", "id": "m30", "answer": {"kind": "one_of", "members": ["Researcher"]}, "note": "narrows the Researcher task after stop; continues it"}
+{"chat": "solo_work", "id": "m32", "answer": {"kind": "nobody", "members": []}, "note": "booking is a real-world action none of the AI roles can do; arguable Assistant should reply that it cannot"}
+{"chat": "solo_work", "id": "m34", "answer": {"kind": "nobody", "members": []}, "note": "ABT: opinion about Writer, no request; arguable that she wants the first version restored"}
+{"chat": "solo_work", "id": "m35", "answer": {"kind": "one_of", "members": ["Writer"]}, "note": "refers to restoring Writer's first email draft from the previous message"}
+{"chat": "solo_work", "id": "m37", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "WHI: spreadsheet totals fit Analyst"}
+{"chat": "solo_work", "id": "m39", "answer": {"kind": "nobody", "members": []}, "note": "nothing in the chat gives a VAT number; arguable Assistant (default) should reply that it does not have it"}
+{"chat": "solo_work", "id": "m41", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "ambiguous elliptical follow-up 1h later; most likely September hours per client (Analyst), but could be stale/nobody"}
+{"chat": "solo_work", "id": "m43", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "file with no text, but it answers Analyst's direct request"}
+{"chat": "solo_zh", "id": "m01", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "solo room, 在不在 is a presence ping to the room; default replies"}
+{"chat": "solo_zh", "id": "m03", "answer": {"kind": "one_of", "members": ["小数"]}, "note": "spreadsheet analysis fits 小数; Assistant just asked, so Assistant arguable"}
+{"chat": "solo_zh", "id": "m05", "answer": {"kind": "one_of", "members": ["小数"]}, "note": ""}
+{"chat": "solo_zh", "id": "m07", "answer": {"kind": "one_of", "members": ["小数"]}, "note": "exclamation at 小数's result 1 min later; could be nobody (just venting) but solo user likely wants explanation/confirmation"}
+{"chat": "solo_zh", "id": "m09", "answer": {"kind": "nobody", "members": []}, "note": "musing, plans to ask a person (老陈)"}
+{"chat": "solo_zh", "id": "m10", "answer": {"kind": "one_of", "members": ["阿文"]}, "note": ""}
+{"chat": "solo_zh", "id": "m12", "answer": {"kind": "nobody", "members": []}, "note": "bare acknowledgement"}
+{"chat": "solo_zh", "id": "m13", "answer": {"kind": "nobody", "members": []}, "note": "personal memo, no request"}
+{"chat": "solo_zh", "id": "m14", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": ""}
+{"chat": "solo_zh", "id": "m16", "answer": {"kind": "one_of", "members": ["阿画", "Assistant"]}, "note": "arguable: musing aloud vs implicit request; solo room so reply ok; main image is design role"}
+{"chat": "solo_zh", "id": "m18", "answer": {"kind": "one_of", "members": ["阿文"]}, "note": ""}
+{"chat": "solo_zh", "id": "m20", "answer": {"kind": "one_of", "members": ["阿画"]}, "note": "choice of slogan feeds 阿画's unfinished image; 阿文 arguable since it offered the options but its job is done"}
+{"chat": "solo_zh", "id": "m22", "answer": {"kind": "nobody", "members": []}, "note": ""}
+{"chat": "solo_zh", "id": "m23", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "general question, no specialist fits"}
+{"chat": "solo_zh", "id": "m25", "answer": {"kind": "nobody", "members": []}, "note": "arguable: trailing-off self-recall, 20 min after last AI turn, nothing in the room an AI could know"}
+{"chat": "solo_zh", "id": "m26", "answer": {"kind": "one_of", "members": ["小数"]}, "note": "names 小数 in third person but asks a question only 小数 can answer; solo room"}
+{"chat": "solo_zh", "id": "m28", "answer": {"kind": "nobody", "members": []}, "note": "about 小数, says she will redo it herself"}
+{"chat": "solo_zh", "id": "m29", "answer": {"kind": "all_of", "members": ["阿文", "小数"]}, "note": "email -> 阿文, chart -> 小数; one message asks both"}
+{"chat": "solo_zh", "id": "m32", "answer": {"kind": "one_of", "members": ["阿文"]}, "note": ""}
+{"chat": "solo_zh", "id": "m34", "answer": {"kind": "nobody", "members": []}, "note": "stop/hold; nothing to do; a short ack from 阿文 would be harmless but not needed"}
+{"chat": "solo_zh", "id": "m35", "answer": {"kind": "one_of", "members": ["Assistant", "阿文"]}, "note": "search across shop content; Assistant default, 阿文 plausible since it is listing copy"}
+{"chat": "solo_zh", "id": "m37", "answer": {"kind": "one_of", "members": ["阿文"]}, "note": "arguable: stop word to Assistant (WIP) plus rewrite task for 阿文; chose redirect; all_of Assistant,阿文 if Assistant should ack the stop"}
+{"chat": "solo_zh", "id": "m39", "answer": {"kind": "nobody", "members": []}, "note": "@s are inside a quoted draft for 小美, not calls; arguable if she wants it polished"}
+{"chat": "solo_zh", "id": "m40", "answer": {"kind": "nobody", "members": []}, "note": "arguable: sign-off; a Assistant goodbye would be fine but not needed"}

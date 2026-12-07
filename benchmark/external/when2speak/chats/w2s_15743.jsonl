@@ -1,0 +1,8 @@
+{"id": "t1", "ts": "2026-06-10T12:00:00", "sender": "Speaker_4", "text": "Maybe, but remember corporate environments theyre notorious for clinging to legacy systems Maybe theres a forum or a knowledge base with similar cases"}
+{"id": "t2", "ts": "2026-06-10T12:01:00", "sender": "Speaker_0", "text": "Forums and knowledge bases are fine but they take time to sift through Is there a quicker way to pinpoint the issue"}
+{"id": "t3", "ts": "2026-06-10T12:02:00", "sender": "Speaker_1", "text": "We haven’t really considered a simple misconfiguration or even a browser bug specific to IE6"}
+{"id": "t4", "ts": "2026-06-10T12:03:00", "sender": "Speaker_2", "text": "A browser bug in IE6? Shocking"}
+{"id": "t5", "ts": "2026-06-10T12:04:00", "sender": "Speaker_3", "text": "Sarcasm aside, he might be onto something It could be something overlooked because nobody expects anything to work perfectly in IE6"}
+{"id": "t6", "ts": "2026-06-10T12:05:00", "sender": "Speaker_4", "text": "Speaking of overlooked, has anyone checked if theres an update or patch we missed for IE6 that addresses this Certainly, theres something out there"}
+{"id": "t7", "ts": "2026-06-10T12:06:00", "sender": "Speaker_0", "text": "Updates for IE6 Youre optimistic"}
+{"id": "t8", "ts": "2026-06-10T12:07:00", "sender": "Speaker_1", "text": "Hang on, does anyone remember the exact process the client uses to initiate the download Weve been assuming its straightforward, but what if theres a specific trigger weve missed"}

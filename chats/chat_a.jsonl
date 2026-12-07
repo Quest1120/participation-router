@@ -1,0 +1,10 @@
+{"id":"A1","ts":"2026-11-12T09:00:00","sender":"Maya","text":"@Assistant what's on the roadmap for December?","expect":["Assistant"],"expect_rule":"rule 1"}
+{"id":"A2","ts":"2026-11-12T09:01:00","sender":"Assistant","sender_is_ai":true,"text":"December: SSO, the audit log and faster search."}
+{"id":"A3","ts":"2026-11-12T09:02:00","sender":"Maya","text":"and January?","expect":[],"expect_rule":"needs judge"}
+{"id":"A4","ts":"2026-11-12T09:05:00","sender":"Tom","text":"@Maya can you send me the launch checklist?","expect":[],"expect_rule":"rule 2"}
+{"id":"A5","ts":"2026-11-12T09:06:00","sender":"Maya","text":"sure, sending it now","expect":[],"expect_rule":"rule 5"}
+{"id":"A6","ts":"2026-11-12T09:07:00","sender":"Tom","text":"thanks!","expect":[],"expect_rule":"rule 5"}
+{"id":"A7","ts":"2026-11-12T09:30:00","sender":"Priya","text":"Is SSO really landing in December?","quote_of":"A2","expect":["Assistant"],"expect_rule":"rule 3"}
+{"id":"A8","ts":"2026-11-12T09:32:00","sender":"Tom","text":"@all standup moves to 10:30 tomorrow","expect":[],"expect_rule":"needs judge"}
+{"id":"A9","ts":"2026-11-12T09:40:00","sender":"Maya","text":"To ask Assistant something, type `@Assistant` and your question","expect":[],"expect_rule":"needs judge"}
+{"id":"A10","ts":"2026-11-12T09:41:00","sender":"Tom","text":"got it, thanks","expect":[],"expect_rule":"needs judge"}

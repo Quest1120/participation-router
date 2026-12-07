@@ -1,0 +1,125 @@
+{
+ "what": "Figures in the write-up that are counted from the saved run files of this folder rather than read from their tables. No model was called.",
+ "model_time": "A decision 'with model time' is one whose recorded time (times_ms) is over 50 ms. In every file these decisions took 0.89 s or more and all others under 4 ms, and their number equals the file's saved model_calls, so each is one model call.",
+ "rules_only_check": "For each saved run, the messages where some run's decision does not fit the rules of a commit run again without a model: the commit's rules settle the message but the run called the model or picked other members, or they send it to the judge but the run did not call the model. 0 means every decision fits that commit.",
+ "quotes_never_settle_subset": "The lines of labels/gold.jsonl for the person messages that have a quote_of: 36 messages.",
+ "judge_prompts_on_non_quoting_messages": {
+  "messages": 81,
+  "sent_to_judge": 73,
+  "same_prompt_at_9a4c04e_and_e8b6336": 81,
+  "how": "Prompts captured with a side call that records the prompt and returns an error, no model."
+ },
+ "runs": {
+  "before-deepseek.json": {
+   "runs": 3,
+   "messages": 117,
+   "model_calls_saved": 231,
+   "decisions_with_model_time": 231,
+   "fastest_with_model_time_ms": 934,
+   "slowest_without_ms": 3.84,
+   "quoting_messages": 36,
+   "quoting_decisions_with_model_time": 12,
+   "A_and_G": {
+    "decisions": 54,
+    "missed_per_run": [
+     6,
+     5,
+     6
+    ],
+    "error_per_run": [
+     0,
+     1,
+     0
+    ]
+   },
+   "rules_only_check": {
+    "9a4c04e": {
+     "messages_that_differ": 0
+    },
+    "e8b6336": {
+     "messages_that_differ": 14
+    }
+   }
+  },
+  "after-deepseek.json": {
+   "runs": 3,
+   "messages": 117,
+   "model_calls_saved": 273,
+   "decisions_with_model_time": 273,
+   "fastest_with_model_time_ms": 897,
+   "slowest_without_ms": 1.42,
+   "quoting_messages": 36,
+   "quoting_decisions_with_model_time": 54,
+   "A_and_G": {
+    "decisions": 54,
+    "missed_per_run": [
+     4,
+     3,
+     3
+    ],
+    "error_per_run": [
+     0,
+     0,
+     0
+    ]
+   },
+   "rules_only_check": {
+    "9a4c04e": {
+     "messages_that_differ": 14
+    },
+    "e8b6336": {
+     "messages_that_differ": 0
+    }
+   }
+  },
+  "names-anywhere-deepseek.json": {
+   "runs": 3,
+   "messages": 117,
+   "model_calls_saved": 291,
+   "decisions_with_model_time": 291,
+   "fastest_with_model_time_ms": 904,
+   "slowest_without_ms": 1.04,
+   "quoting_messages": 36,
+   "quoting_decisions_with_model_time": 72,
+   "A_and_G": {
+    "decisions": 54,
+    "missed_per_run": [
+     3,
+     4,
+     7
+    ],
+    "error_per_run": [
+     0,
+     0,
+     0
+    ]
+   },
+   "rules_only_check": {
+    "9a4c04e": {
+     "messages_that_differ": 20
+    },
+    "e8b6336": {
+     "messages_that_differ": 6
+    }
+   }
+  },
+  "quotes-never-settle-deepseek.json": {
+   "runs": 3,
+   "messages": 36,
+   "model_calls_saved": 105,
+   "decisions_with_model_time": 105,
+   "fastest_with_model_time_ms": 918,
+   "slowest_without_ms": 0.74,
+   "quoting_messages": 36,
+   "quoting_decisions_with_model_time": 105,
+   "rules_only_check": {
+    "9a4c04e": {
+     "messages_that_differ": 32
+    },
+    "e8b6336": {
+     "messages_that_differ": 18
+    }
+   }
+  }
+ }
+}

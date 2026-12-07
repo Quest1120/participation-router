@@ -1,0 +1,29 @@
+{"chat": "chat_a", "id": "A1", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_a", "id": "A3", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_a", "id": "A4", "situation": "PER", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_a", "id": "A5", "situation": "TLK", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_a", "id": "A6", "situation": "TLK", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_a", "id": "A7", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_a", "id": "A8", "situation": "ADR", "answer": {"kind": "nobody", "members": []}, "note": "first written answer said Assistant replies; changed to nobody on 11-12 (an @all announcement wants no reply)"}
+{"chat": "chat_a", "id": "A9", "situation": "NOC", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_a", "id": "A10", "situation": "TLK", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B1", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B2", "situation": "OPN", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B3", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B4", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B5", "situation": "PER", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B6", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B7", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B8", "situation": "OPN", "answer": {"kind": "one_of", "members": ["Assistant"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B9", "situation": "NOI", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_b", "id": "B10", "situation": "TLK", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C1", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Research Agent"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C3", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Research Agent"]}, "note": "quote-reply to Research Agent"}
+{"chat": "chat_c", "id": "C4", "situation": "ADR", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C5", "situation": "WIP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C7", "situation": "FUP", "answer": {"kind": "one_of", "members": ["Analyst"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C8", "situation": "WHI", "answer": {"kind": "one_of", "members": ["Research Agent"]}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C9", "situation": "PER", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C10", "situation": "PER", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C11", "situation": "TLK", "answer": {"kind": "nobody", "members": []}, "note": "right decision written by the authors before the rules"}
+{"chat": "chat_c", "id": "C12", "situation": "ADR", "answer": {"kind": "all_of", "members": ["Analyst", "Research Agent"]}, "note": "all_of: both named members act"}

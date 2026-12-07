@@ -1,0 +1,31 @@
+{
+ "people": [
+  "周总",
+  "阿梅",
+  "丽姐",
+  "小凯"
+ ],
+ "ai_members": [
+  {
+   "name": "Captain",
+   "handle": "captain",
+   "description": "团队的通用助理：读文件、查资料、提醒、跟进杂事",
+   "default": true
+  },
+  {
+   "name": "数据分析师",
+   "handle": "数据分析师",
+   "description": "处理表格和数字：对账、汇总、预测、出图表"
+  },
+  {
+   "name": "设计师",
+   "handle": "设计师",
+   "description": "做海报、改图，沿用公司以往的视觉风格"
+  },
+  {
+   "name": "文案",
+   "handle": "文案",
+   "description": "写邮件、公告和宣传文案"
+  }
+ ]
+}

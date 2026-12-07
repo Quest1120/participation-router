@@ -1,0 +1,90 @@
+[build-system]
+# 1.27 is the first hatchling that accepts the PEP 639 `license` expression and `license-files` list.
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "participation-router"
+version = "0.1.0.dev1"
+description = "Decide when an AI agent should speak in a chat shared by several people and several AI agents, and which one."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "The participation-router authors" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["multi-agent", "group-chat", "llm", "agents", "routing", "turn-taking", "benchmark"]
+# No "License ::" classifier: PEP 639 does not allow one next to the `license` expression above.
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: Chat",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/Quest1120/participation-router"
+Repository = "https://github.com/Quest1120/participation-router"
+Issues = "https://github.com/Quest1120/participation-router/issues"
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=2.10,<3"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6", "anthropic>=2.10,<3"]
+
+[project.scripts]
+participation-router = "participation_router.replay:main"
+room-benchmark = "participation_router.benchmark:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/participation_router"]
+
+# The sdist carries what a source build and its test run need, and nothing else. Without this list hatchling
+# packs every tracked file: the benchmark corpus, saved runs, labelling sheets and logs. Those stay in the
+# git repository. Two small exceptions, both read by the tests: benchmark/practice (the answers for the
+# practice chats in chats/, also the default labels of `room-benchmark run`) and scripts/official_run.sh.
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/examples",
+    "/chats",
+    "/docs",
+    "/skills",
+    "/benchmark/practice",
+    "/scripts",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/LICENSE",
+    "/NOTICE",
+    "/pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["participation_router"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+known-first-party = ["participation_router"]

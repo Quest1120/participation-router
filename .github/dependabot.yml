@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+
+  # The elizaOS bridge pins the router under test. A version bump here changes what the benchmark measures,
+  # so it needs a new run before it is merged (see CONTRIBUTING.md).
+  - package-ecosystem: npm
+    directory: /adapters/elizaos
+    schedule:
+      interval: weekly
