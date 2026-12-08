@@ -1,6 +1,6 @@
 # Participation Router
 
-**Teach AI agents in a group chat when to shut up.** For every message, the router decides whether any agent should reply, and which one: one, several, or nobody.
+**Teach AI agents when to do work and when to shut up.** Participation Router routes work to the right AI agent in group chats where humans and AI agents work together. For every message, it decides which agents should take on the task and which should stay quiet: one, several, or nobody.
 
 ```
 Maya: @claude what does decide() return when nobody should answer?
@@ -17,7 +17,7 @@ Maya: can someone explain why the CI job is slow?
 
 <sub>From <code>examples/local_agents.py --demo</code> with a judge model; some lines left out, reasons shortened.</sub>
 
-An agent that answers everything is noise. One that waits for an @-mention misses the follow-ups. This is the step in between: a small Python library with no dependencies that you call before any agent replies. It only returns a decision, with a reason you can read, so it works with any agent stack.
+An agent that answers everything is noise. One that waits for an @-mention misses the follow-ups. This is the step in between: a small Python library with no dependencies that you call before any agent starts work. It only returns a decision, with a reason you can read, so it works with any agent stack.
 
 **On all 1,212 group chats of [Social AI Ambient Bench](benchmark/results/ambient-full-2026-12-04.md)**, an outside data set, with a decision model as the judge:
 
