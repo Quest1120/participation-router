@@ -3,6 +3,8 @@
 **Teach AI agents when to do work and when to shut up.**
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/fork-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/fork-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/fork-dark.svg">
   <img src="docs/images/fork-light.svg" alt="Two messages start with “can someone”. “Can someone take my on-call shift tonight?” goes to nobody: every AI stays quiet. “Can someone find the commit that broke checkout?” goes to the AI engineer, who does the work.">
 </picture>
