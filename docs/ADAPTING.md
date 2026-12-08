@@ -5,7 +5,7 @@ This page is for a developer, or a coding agent working for one, who is adding t
 Two things to keep in mind while reading.
 
 - **The model decides the hard cases.** The rules are a cheap first pass. They settle a message only when a structural fact settles it: a mention, a quote, an agent's open work, two people talking to each other. Everything else goes to the judge model.
-- **What the rules are worth on your product has to be measured on your chats.** On chats where people mention and quote a lot, the rules settle a large share with no model call. On chats where they do not, the rules settle almost nothing, and a policy that never replies can score as well as any router (the README's [Results so far](../README.md#results-so-far) has an example of each). Neither can be known in advance.
+- **What the rules are worth on your product has to be measured on your chats.** On chats where people mention and quote a lot, the rules settle a large share with no model call. On chats where they do not, the rules settle almost nothing, and a policy that never replies can score as well as any router ([Results so far](../benchmark/RESULTS.md) has an example of each). Neither can be known in advance.
 
 So the work is not writing new routing rules. It is writing the adapter carefully, then measuring. A step-by-step version of this page for a coding agent is in [`skills/participation-router-integration/SKILL.md`](../skills/participation-router-integration/SKILL.md), and a runnable adapter to copy is [`examples/adapter_template.py`](../examples/adapter_template.py).
 

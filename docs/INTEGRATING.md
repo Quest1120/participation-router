@@ -98,7 +98,7 @@ Two more fields are set only when the decision model's answer is the one used (s
 
 There is one exception. When the room's one person is writing with nobody else around (`signals["solo_person"]`), an unsure verdict or a `"a person"` answer goes to the room's default member instead, and `signals["fallback_used"]` is set. Errors and unparsable replies still end in nobody.
 
-To log decisions, `build_record(msg, room, history, decision, judge=verdict)` builds a `DecisionRecord`, and `record_to_dict(record, **your_columns)` turns it into a row. See the README's [Decision records](../README.md#decision-records).
+To log decisions, `build_record(msg, room, history, decision, judge=verdict)` builds a `DecisionRecord`, and `record_to_dict(record, **your_columns)` turns it into a row. See [Decision records](REFERENCE.md#decision-records).
 
 ## 4. The judge's model call and API keys
 
@@ -174,7 +174,7 @@ The router doesn't care what an AI member is. To route between agents you alread
 
 Whatever any person in the room types ends up in the prompt of the agent you run. Treat chat text as untrusted input: an agent that acts on a shared chat should have only the permissions every participant may use, with its tools sandboxed.
 
-[`examples/local_agents.py`](../examples/local_agents.py) does exactly this in a terminal, with Claude Code (`claude -p`) and the Codex CLI (`codex exec`) as the two AI members. The examples aren't in the installed package, so run it from a clone (see the README's [Install](../README.md#install)). `--run` starts the real agents in the current directory with their own default permissions, so try it in a scratch checkout.
+[`examples/local_agents.py`](../examples/local_agents.py) does exactly this in a terminal, with Claude Code (`claude -p`) and the Codex CLI (`codex exec`) as the two AI members. The examples aren't in the installed package, so run it from a clone (see [the README](../README.md#example)). `--run` starts the real agents in the current directory with their own default permissions, so try it in a scratch checkout.
 
 ```bash
 python examples/local_agents.py --demo                    # a scripted chat; prints each decision, runs nothing
