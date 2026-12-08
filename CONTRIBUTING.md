@@ -29,7 +29,7 @@ step, with no minimum). Run them locally before opening a pull request:
 ruff check .                       # lint; rules and line length are in pyproject.toml
 pytest -q                          # unit tests
 participation-router chats/        # replay the practice chats against their expected decisions
-python examples/quickstart.py      # the README example runs
+python examples/quickstart.py      # the quickstart example runs
 python examples/local_agents.py --demo   # the local agents example runs
 room-benchmark check               # once the scored chats are published: they are well formed and match the coverage plan
 room-benchmark run                 # the benchmark runs on the practice chats, rules only
@@ -57,7 +57,8 @@ installs the pinned elizaOS packages (`npm ci` in `adapters/elizaos`) and runs `
 ## Reporting a wrong routing decision
 
 Use the "Wrong routing decision" issue template. The most useful report is a minimal chat in the repository's
-chat format (a room file and a few message lines, described in the README under "Chat files") together with the
+chat format (a room file and a few message lines, described in
+[Chat files](docs/REFERENCE.md#chat-files)) together with the
 decision you got and the decision you expected. Replace real names and real message text with invented ones
 before posting.
 
@@ -65,8 +66,8 @@ before posting.
 
 The practice chats in `chats/` are for development: the router may be tuned against them.
 
-1. Add `chats/<name>.room.json` and `chats/<name>.jsonl` in the format described in the README under
-   "Chat files".
+1. Add `chats/<name>.room.json` and `chats/<name>.jsonl` in the format described under
+   [Chat files](docs/REFERENCE.md#chat-files).
 2. Give each person's message an `expect` (the AI members who should reply; `[]` for none) and, where it
    matters, an `expect_rule` (`rule 1` to `rule 5`, or `needs judge`).
 3. Add the right answer for each person's message to `benchmark/practice/labels.jsonl`, in the label format
@@ -81,7 +82,7 @@ The rules live in `decide` in `src/participation_router/router.py`; the signals 
 1. Add unit tests in `tests/test_participation_router.py` for the new behaviour, including a case where the
    rule must not fire.
 2. Add or extend a practice chat that exercises it.
-3. Update the rule table in `README.md`, and `docs/JUDGE.md` if the change affects what is handed to the judge.
+3. Update the rule table in [`docs/HOW_IT_DECIDES.md`](docs/HOW_IT_DECIDES.md), and `docs/JUDGE.md` if the change affects what is handed to the judge.
 4. Report the effect on the practice chats (`room-benchmark run`, before and after).
 
 A rule change is developed against the practice chats and the development data only. Do not use the scored chats

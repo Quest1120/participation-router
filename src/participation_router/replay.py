@@ -1,6 +1,6 @@
 """Replay tool: run the router over a scripted chat and print each decision next to its expected.
 
-Reads a room file + one JSON line per message (format: README). Needs no database, runs in CI.
+Reads a room file + one JSON line per message (format: docs/REFERENCE.md). Needs no database, runs in CI.
 AI members' own messages are history/context, never routed. A person's message line may carry
 `expect` (responders) and `expect_rule` for self-checking, and any message line may carry
 `mentions` ({"ai": [...], "people": [...], "everyone": false}): who the message mentions, used
