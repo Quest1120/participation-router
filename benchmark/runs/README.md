@@ -4,8 +4,8 @@ Every benchmark run made so far, as the files `room-benchmark run --save` wrote.
 [`../results/`](../results/) quote numbers from them. With the files here, every number in those write-ups can be
 recomputed without calling a model.
 
-No run on the scored chats (`benchmark/scored`) exists. They are not run until two people have labelled them. One
-count with rule code and no model was made on them on 26 November 2026 and was not saved; it is described in
+No run on the scored chats (`benchmark/scored`) is saved here. They are not to be run until their labels are frozen.
+That was broken: a count on 26 November 2026 and two provisional runs in December 2026 are described in
 [`../README.md`](../README.md).
 
 ## Code versions
@@ -174,8 +174,8 @@ room-benchmark run --chats benchmark/solo-room/chats --labels benchmark/solo-roo
 
 ## Not here
 
-- **The authors' answers for the scored chats** (`benchmark/labels/author.jsonl`). They stay out of the repository
-  until both labellers have finished, so that neither can see them.
+- **The authors' answers for the scored chats** (`benchmark/labels/author.jsonl`). They stay out of the repository,
+  so that a later labeller cannot see them.
 - **The full Ambient dataset.** Only the two 100-scenario samples are kept; see
   [`../external/ambient/README.md`](../external/ambient/README.md) for the source.
 - **API keys.** None of the files contains one.

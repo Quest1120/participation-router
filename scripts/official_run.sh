@@ -6,7 +6,7 @@
 # keychain. Nothing in it is needed to use the benchmark: the portable equivalent is the list of commands
 # under "By hand" below, which `--dry-run` also prints for your paths.
 #
-# The scored chats are published once two people have labelled them and the labels are frozen (see
+# The scored chats are published once their labels are frozen (see
 # benchmark/README.md). In a copy of the repository without benchmark/scored this script says so and stops
 # before step 1; every command below is for once the scored chats are published.
 #
@@ -109,7 +109,7 @@ step() {
 }
 
 if [[ $DRY_RUN -eq 0 ]] && ! compgen -G "$CHATS/*.room.json" >/dev/null; then
-  echo "✗ The scored chats are not in this copy of the repository (no chats in $CHATS): they are published once two people have labelled them and the labels are frozen." >&2
+  echo "✗ The scored chats are not in this copy of the repository (no chats in $CHATS): they are published once their labels are frozen." >&2
   exit 2
 fi
 

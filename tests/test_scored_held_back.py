@@ -35,7 +35,7 @@ def _one_line(capsys, folder: str = "benchmark/scored") -> str:
     assert captured.out == ""
     assert captured.err.count("\n") == 1 and "Traceback" not in captured.err
     for text in ("The scored chats are not in this copy of the repository", f"no chats in {folder}",
-                 "two people have labelled them and the labels are frozen", "--chats <folder>"):
+                 "once their labels are frozen", "--chats <folder>"):
         assert text in captured.err, text
     return captured.err
 

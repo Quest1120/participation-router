@@ -182,7 +182,7 @@ def test_stops_at_once_in_a_copy_of_the_repository_without_the_scored_chats(tmp_
                        cwd=tmp_path, env=env, capture_output=True, text=True)
     assert p.returncode == 2 and p.stdout == ""
     assert "The scored chats are not in this copy of the repository (no chats in benchmark/scored)" in p.stderr
-    assert "the labels are frozen" in p.stderr and p.stderr.count("\n") == 1
+    assert "their labels are frozen" in p.stderr and p.stderr.count("\n") == 1
     assert not (tmp_path / "calls.log").exists()       # no command was run
 
 

@@ -15,6 +15,9 @@ Everything in the repository so far (development from 2026-11-17).
 
 ### Changed
 
+- The benchmark docs now say how the scored chats were labelled: one person per message, compared with the authors'
+  answers, with a maintainer deciding the 26 that differed. They said before that two people would label every message.
+  The docs also record two provisional runs on the scored chats in December 2026, before the labels were frozen.
 - A shorter README with two pictures. The rules, the reference, the comparison with other routers, the status and
   roadmap, the benchmark and the results moved to `docs/HOW_IT_DECIDES.md`, `docs/REFERENCE.md`,
   `docs/COMPARISON.md`, `docs/STATUS.md`, `benchmark/ROOM_BENCHMARK.md` and `benchmark/RESULTS.md`, with links
@@ -112,7 +115,7 @@ Everything in the repository so far (development from 2026-11-17).
 - Room Benchmark: the `room-benchmark` command (`check`, `sheet`, `import`, `agree`, `gold`, `freeze`, `run`,
   `merge`), scoring with five results per message, baseline routers, and 20 scored chats with a coverage plan
   (`benchmark/`). The scored chats themselves are published once their labels are frozen; see "Changed".
-- Tooling to build gold labels from two labellers' answers and to freeze them: `room-benchmark run` refuses to run on the scored chats
+- Tooling to build gold labels from two sets of answers and to freeze them: `room-benchmark run` refuses to run on the scored chats
   until the labels are frozen, unless `--provisional` is given.
 - Adapters that run three open-source routers in the benchmark: Aurelio Semantic Router, Microsoft Agent
   Framework group chat and elizaOS shouldRespond (`participation_router.adapters`, pinned dependencies in
@@ -172,8 +175,8 @@ Everything in the repository so far (development from 2026-11-17).
   host to fill in).
 - Removed `benchmark/runs/charts/practice-vs-ambient.png`, a chart of the superseded 19 November numbers.
 - The scored chats (`benchmark/scored/`), their situation tags (`benchmark/labels/situations.jsonl`) and the
-  labelling sheet and pages generated from them are held back from the repository until two people have labelled
-  the chats and the labels are frozen. `benchmark/README.md` says what is held back and why.
+  labelling sheet and pages generated from them are held back from the repository until
+  the labels are frozen. `benchmark/README.md` says what is held back and why.
 - In a copy of the repository without the scored chats, `room-benchmark check`, `sheet`, `gold` and `freeze`,
   `page` and `import` without `--chats`, and `run`, `profile` and `participation-router` when pointed at
   `benchmark/scored`, print one line that says so and exit with code 2. `run`, `merge` and
@@ -251,7 +254,7 @@ Everything in the repository so far (development from 2026-11-17).
 
 ### Not yet done
 
-- The scored chats are not labelled by two people and frozen yet, so they are not in the repository and there
+- The labels of the scored chats are not frozen yet, so the chats are not in the repository and there
   are no official scored-chat results.
 
 [Unreleased]: https://github.com/Quest1120/participation-router/commits/main

@@ -2,14 +2,15 @@
 
 **Not published yet:** `room-benchmark-blank.csv`, `room-benchmark-label.html` and `room-benchmark-label.en.html`,
 the three files this page describes that are generated from the scored chats. They hold the chats' text, so they
-are held back with the chats until two people have labelled them and the labels are frozen (see
+are held back with the chats until the labels are frozen (see
 [`../../README.md`](../../README.md#not-published-yet)). The two instruction sheets are here. Every command below
 that reads the scored chats is for once the scored chats are published; to make a page for your own chats, use
 `room-benchmark page <file>.html --chats <folder>`.
 
 `room-benchmark-blank.csv` is the blank sheet for labelling the scored chats, exported on 19 November after the
-chats' last edit (`room-benchmark sheet`). Each of the two labellers fills in their own copy and does not look at the
-other's. `标注说明.md` is the instruction sheet (in Chinese; the same text as
+chats' last edit (`room-benchmark sheet`). Each labeller fills in their own copy and does not look at
+anyone else's. For the scored chats two people shared the work, one person per message (see
+[`../../README.md`](../../README.md#gold-labels-and-the-freeze)). `标注说明.md` is the instruction sheet (in Chinese; the same text as
 [`../../LABELLING.zh.md`](../../LABELLING.zh.md)). [`labelling-instructions.md`](labelling-instructions.md) is the
 instruction sheet in English, written for the English labelling page below. The benchmark's own description of the
 rules is in [`../../README.md`](../../README.md#how-to-decide-the-right-answer); do not give that to a labeller in
@@ -19,7 +20,7 @@ What the sheet shows a labeller: every message of every chat in order, AI member
 therefore sees whether an AI member replied after the message they are labelling. See "What the chat files reveal"
 in [`../../README.md`](../../README.md#what-the-chat-files-reveal).
 
-When both copies are filled in (the file and labeller names here are examples):
+When two people label the same chats, for example your own (the file and labeller names here are examples):
 
 ```bash
 room-benchmark import labeller-a.csv labeller-a      # → benchmark/labels/labeller-a.jsonl
