@@ -1,8 +1,8 @@
 # Results so far
 
-Apart from the full Ambient run, everything below is a **development number**. The Room Benchmark's scored chats ([not in the repository yet](ROOM_BENCHMARK.md#the-scored-chats)) have not been
-scored. No router with a model has run on them; rule code with no model was run over them once, on 26 November 2026, to count what a code change altered
-([`benchmark/README.md`](README.md)). The saved runs behind every figure, and the
+Apart from the full Ambient run, everything below is a **development number**. The Room Benchmark's scored chats ([not in the repository yet](ROOM_BENCHMARK.md#the-scored-chats)) have no
+official result. They were run before their labels were frozen, which the rules forbid: what was run, and when, is in
+[`benchmark/README.md`](README.md). No score from those runs is given here. The saved runs behind every figure, and the
 commands that recompute the tables without calling a model, are in [`benchmark/runs/`](runs/README.md).
 
 **Outside data: the full Social AI Ambient Bench** — all 1,212 group chats (16,222 messages, 429 of which need a

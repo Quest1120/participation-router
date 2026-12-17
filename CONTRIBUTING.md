@@ -91,7 +91,7 @@ or a held-out sample to tune it (see below).
 ## Benchmark rules
 
 The scored chats in `benchmark/scored/` are the benchmark's exam. They are held back from the repository until
-two people have labelled them and the labels are frozen, because anyone who reads the chats first cannot label
+their labels are frozen, because anyone who reads the chats first cannot label
 them blind ([`benchmark/README.md`](benchmark/README.md#not-published-yet)). The rules below apply from the day
 they are published. The full rules are in [`benchmark/README.md`](benchmark/README.md); the ones a contributor is
 most likely to meet:
@@ -101,7 +101,7 @@ most likely to meet:
   Do not work around the guard, and do not publish numbers from a `--provisional` run as results.
 - **No router is tuned on the scored chats**, and a scored chat is never edited to change a router's result.
 - **A scored chat is written before any router runs on it**, and chat files have no answer field. No router code
-  runs over the scored chats until their labels are frozen, not even to count; the one time it did is on record in
+  runs over the scored chats until their labels are frozen, not even to count; the times it did are on record in
   `benchmark/README.md`. (The AI
   members' later turns in a chat still show most of the intended answers; see "What the chat files reveal" in
   `benchmark/README.md`.)

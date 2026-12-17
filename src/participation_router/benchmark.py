@@ -6,12 +6,12 @@ seeing a router's decisions on them.
 
 Run:  room-benchmark check benchmark/
 
-After two people have labelled the scored chats blind:
+Once the scored chats are labelled:
       room-benchmark gold labels/a.jsonl labels/b.jsonl          (agreement + disagreements.csv to resolve)
       room-benchmark gold ... --resolutions disagreements.csv    (labels/gold.jsonl)
       room-benchmark freeze                                      (FROZEN.sha256; `check --frozen` verifies it)
 
-The scored chats are published once two people have labelled them and the labels are frozen. In a copy of
+The scored chats are published once their labels are frozen. In a copy of
 the repository without them, a command that reads them says so in one line and exits with code 2; `page`,
 `import` and `run` take --chats <folder> for your own chats.
 """
@@ -664,7 +664,7 @@ _DATA_HINT = (f"room-benchmark reads chats and labels from disk. The benchmark d
 
 
 HELD_BACK = ("✗ The scored chats are not in this copy of the repository (no chats in {folder}): they are published "
-             "once two people have labelled them and the labels are frozen. `room-benchmark page`, `import` and "
+             "once their labels are frozen. `room-benchmark page`, `import` and "
              "`run` work on your own chats with --chats <folder>.")
 
 

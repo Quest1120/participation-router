@@ -7,9 +7,11 @@
 
 Run on {{YYYY-MM-DD}}. {{R}} routers × {{N}} scored messages (20 scored chats, 11 situations), model-calling routers 3 runs each ({{1}} run for the Claude Opus 5.5 ceiling of the open-source routers). Labels: `benchmark/labels/gold.jsonl` ({{N_AGREED}} agreed, {{N_RESOLVED}} resolved, {{N_OPEN}} left open and not scored). Frozen: `benchmark/FROZEN.sha256` ({{UTC time from its header}}).
 
-> **The exam.** The scored chats were written and labelled before any router ran on them, and no router was changed after seeing these results. {{One sentence on the size of one message in points: 1 message = {{100/N}} points.}}
+> **The exam.** The scored chats were written before any router ran on them, and no router was changed after seeing these results. {{One sentence on the size of one message in points: 1 message = {{100/N}} points.}}
 >
-> One exception: before the labels existed, rule code of two versions, with no model, was run over these chats once, to count what a code change altered: 1 decision settled by a rule and 26 judge prompts, of 273 messages ([`review-fixes-2026-11-26.md`](review-fixes-2026-11-26.md); the count was not saved). The counts are all that was looked at, and no router was changed because of them.
+> Runs before the freeze. Before the labels existed, rule code of two versions, with no model, was run over these chats once, to count what a code change altered: 1 decision settled by a rule and 26 judge prompts, of 273 messages ([`review-fixes-2026-11-26.md`](review-fixes-2026-11-26.md); the count was not saved). The counts are all that was looked at, and no router was changed because of them.
+>
+> Two provisional runs followed before the freeze, on 13 and 16 December 2026 (`benchmark/README.md`). Their scores and wrong answers were read, and 19 of the 26 disagreements in the labels were settled after the second.
 
 ## The big table
 
@@ -55,12 +57,12 @@ Every outcome is averaged over the router's runs. Rows: this router, then the op
 
 - {{situation}}: {{router}} {{x%}} vs {{ours}} {{y%}} — {{why}}
 
-## Agreement between the labellers
+## Agreement between the labellers and the authors' answers
 
-- Two labellers ({{labeller A}}, {{labeller B}}; {{each one's relation to the project: did they write rules or chats, had they seen any router's output?}}) labelled all {{N_ALL}} person messages, each without seeing the other's answers, the authors' answers or the situation tags.
-- Both saw the whole of each chat, including the AI members' later messages, which show most of the authors' intended answers (`benchmark/README.md`, "What the chat files reveal"). {{Say here if the sheets were changed to hide those messages.}}
+- One person labelled each of the {{N_ALL}} person messages, without being given the authors' answers or the situation tags: labeller A the 9 English chats (121), labeller B the 11 Chinese or mixed chats (152). {{Each one's relation to the project: did they write rules or chats, had they seen any router's output?}} No message was labelled by two people, so there is no person-to-person agreement figure. The authors' answers were written by a model (Claude).
+- {{Whether each used the page, which hides what follows, or the CSV sheet, which shows the AI members' later messages.}} Those later messages show most of the authors' intended answers (`benchmark/README.md`, "What the chat files reveal").
 - Agreement before discussion: **{{share}}** ({{n_differ}} of {{N_ALL}} differ), from `room-benchmark gold`.
-- Disagreements were settled in `disagreements.csv`: {{N_RESOLVED}} resolved, {{N_OPEN}} left open (not scored).
+- A maintainer settled the disagreements, seeing both answers and a model's suggestion: {{N_RESOLVED}} resolved, {{N_OPEN}} left open (not scored).
 - Where they disagreed most: {{situations with the most disagreements, and a typical example}}.
 
 ## What changed vs the practice results
@@ -101,7 +103,7 @@ scripts/official_run.sh --dry-run    # print every command without running anyth
 
 - **Scripted chats.** The scored chats are written, not recorded from real teams; {{share}} were drafted with a model and edited by hand.
 - **Size.** {{N}} messages; one message is {{100/N}} points, and some situations have only ~22 messages, so per-situation differences under ~10 points are noise.
-- **Label ambiguity.** {{N_OPEN}} messages are open (labellers could not agree) and are not scored; reasonable people disagree on {{e.g. OPN and FUP-when-stale}}.
+- **Label ambiguity.** {{N_OPEN}} messages are open (no decision was reached) and are not scored; reasonable people disagree on {{e.g. OPN and FUP-when-stale}}.
 - **Same authors.** The people who built this router also wrote and labelled the chats; the labelling rules (`benchmark/README.md`) were fixed before any router ran on them.
 - **Ceiling runs.** The Opus rows of the open-source routers ran once, not three times, for cost.
 - {{anything else that went wrong on the day: retries, errors, a rerun}}

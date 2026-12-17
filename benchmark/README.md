@@ -4,21 +4,28 @@ A test standard for rooms with several people and several AI members. Each score
 
 > **Given the room and this new message from a person, which AI members should reply?** "Nobody" is a valid answer.
 
-The scored chats are the benchmark's exam. They are written and labelled **before any router runs on them**, and no router is ever tuned on them. The practice chats in `chats/` are separate and may be used for development.
+The scored chats are the benchmark's exam. They were written before any router ran on them, and no router is ever tuned on them. The rule is that no router runs on them before their labels are frozen; it has been broken, as recorded here. The practice chats in `chats/` are separate and may be used for development.
 
-One exception is on record. On 26 November 2026 the rule code of two versions, with no model and without the
+**Runs before the freeze.** On 26 November 2026 the rule code of two versions, with no model and without the
 answers, was run over the scored chats once, to count what a code change altered: 1 decision settled by a rule and
 26 judge prompts, of 273 messages (see [`results/review-fixes-2026-11-26.md`](results/review-fixes-2026-11-26.md);
-the count was not saved). The counts are all that was looked at, and no router was changed because of them. It is
-not to be repeated: no router code runs over these chats, not even to count, until their labels are frozen. Until
+the count was not saved). The counts are all that was looked at, and no router was changed because of them.
+
+In December 2026 this router (rules only, and rules with a decision model) and the fixed baselines were run over the
+chats twice with `--provisional`: on 13 December over the 121 messages of the English chats, and on 16 December over
+all 273. The scores were seen and this router's wrong answers were read one by one. No router was changed because of them,
+and they must not be used to tune one. 19 of the 26 disagreements in the labels were settled after the second run
+(see [Gold labels and the freeze](#gold-labels-and-the-freeze)). Any official write-up has to say all of this.
+
+This is not to be repeated: no router code runs over these chats, not even to count, until their labels are frozen. Until
 then the only commands that read them are the format check and the labelling tools (`room-benchmark check`,
 `sheet`, `page`, `import`, `gold` and `freeze`), none of which runs a router.
 
 ## Not published yet
 
 The exam exists: 20 scripted chats, 273 person messages, 11 situations. **It is not in the repository yet.** It is
-held back until two people have labelled every message and the labels are frozen, and it will be added then,
-together with the official results.
+held back until the labels are frozen, and it will be added then, together with the official results. Every message
+has been labelled by one person; the labels are not frozen yet.
 
 Why: the chats are scripts, and an AI member's later turn shows most of the authors' intended answers (see
 [What the chat files reveal](#what-the-chat-files-reveal)). Anyone who reads the chats first cannot label them
@@ -79,8 +86,8 @@ benchmark/
   labels/
     situations.jsonl    the situation each person message tests (no answers)
     sheets/             the blank CSV sheet and the two labelling pages (one message at a time)
-    author.jsonl        the chat authors' answers; kept out until human labelling is done
-    <labeller>.jsonl    each human labeller's answers, made without seeing anyone else's
+    author.jsonl        the chat authors' answers; not in the repository
+    <labeller>.jsonl    each human labeller's answers, made without seeing the authors'
     gold.jsonl          the agreed answers; the only labels official results use
 ```
 
@@ -182,9 +189,9 @@ What follows from that:
 - **With the CSV sheet, the labellers do see it.** The sheet lists every message of a chat in order, AI members'
   messages included, so a labeller can see whether an AI member replied next. The labelling page
   (`room-benchmark page`, the one labellers are given) shows a chat one message at a time and hides what follows
-  until the answer is recorded; anyone who decodes the page file can still read the chats. "Blind" in this benchmark means only that the
-  two labellers do not see each other's answers, the authors' answers or the situation tags. It does not mean they
-  label without the script's cue, and their agreement with each other should be read with that in mind.
+  until the answer is recorded; anyone who decodes the page file can still read the chats. "Blind" in this benchmark means only that a
+  labeller is not given the authors' answers, the situation tags or any router's output. It does not mean they
+  label without the script's cue, and their agreement with the authors' answers should be read with that in mind.
 - **"No router is tuned on the scored chats" is a rule the authors follow, not something the files enforce.** The
   freeze below protects the files and labels from later edits; it cannot show what a router's developers looked at.
 
@@ -192,13 +199,25 @@ What follows from that:
 
 These steps happen before the scored chats are published, in a copy that holds them; they are written down so that anyone can see how the gold labels were made, and, once the scored chats are published, verify the freeze with `room-benchmark check --frozen`.
 
-Two people label the scored chats without seeing each other's answers or the authors' (`room-benchmark page`, or `room-benchmark sheet` for the CSV; then `room-benchmark import <file> <name>`). Then:
+**One person labelled each message.** Two people shared the work: one labelled the 9 English chats (121 messages), the other the 11 Chinese or mixed chats (152 messages), each without being given the authors' answers. Their answers were then compared with the authors' answers, which a model (Claude) wrote:
+
+| | Messages | Same answer as the authors | Same on whether any AI member should reply |
+|---|---|---|---|
+| English chats | 121 | 114 (94.2%) | 117 (96.7%) |
+| Chinese or mixed chats | 152 | 133 (87.5%) | 147 (96.7%) |
+| All | 273 | 247 (90.5%) | 264 (96.7%) |
+
+Where the two agreed, that is the answer. A maintainer settled the other 26, seeing both answers and a model's suggestion; none was left open. What this does not show: no message was labelled by two people, so there is no figure for how often two people agree, and the authors' answers are not an independent second opinion.
+
+The plan had been two people on every message. This describes what was done instead.
+
+The commands take two label files, here a person's and the authors':
 
 ```
-room-benchmark gold labels/alice.jsonl labels/bob.jsonl --root benchmark
+room-benchmark gold labels/author.jsonl labels/people.jsonl --root benchmark
 ```
 
-prints their agreement and writes `labels/disagreements.csv` (every message where they differ, with the 3 previous messages as context and both answers) and `labels/gold.jsonl`, with every disagreement still `open`. Fill the `resolution` column (`nobody` | `A` | `A 或 B` | `A 和 B` | `open`) together, then rerun with `--resolutions benchmark/labels/disagreements.csv` (a rerun without it keeps the filled-in columns; a resolution for a message the labellers no longer disagree on is an error). Each line of `gold.jsonl` says where its answer came from: `agreed`, `resolved` or `open` (not scored). It fails, and writes nothing, if either file is missing a person message.
+prints their agreement and writes `labels/disagreements.csv` (every message where they differ, with the 3 previous messages as context and both answers) and `labels/gold.jsonl`, with every disagreement still `open`. Fill the `resolution` column (`nobody` | `A` | `A 或 B` | `A 和 B` | `open`), then rerun with `--resolutions benchmark/labels/disagreements.csv` (a rerun without it keeps the filled-in columns; a resolution for a message the two files no longer disagree on is an error). Each line of `gold.jsonl` says where its answer came from: `agreed`, `resolved` or `open` (not scored). It fails, and writes nothing, if either file is missing a person message.
 
 ```
 room-benchmark freeze --root benchmark           # writes benchmark/FROZEN.sha256
