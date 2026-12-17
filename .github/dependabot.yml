@@ -11,8 +11,10 @@ updates:
       interval: weekly
 
   # The elizaOS bridge pins the router under test. A version bump here changes what the benchmark measures,
-  # so it needs a new run before it is merged (see CONTRIBUTING.md).
+  # so it needs a new run before it is merged (see CONTRIBUTING.md). A limit of 0 turns off version-update
+  # pull requests for this directory; change these pins by hand, together with the new run.
   - package-ecosystem: npm
     directory: /adapters/elizaos
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
